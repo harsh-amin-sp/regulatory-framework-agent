@@ -1,0 +1,38 @@
+{
+  "frameworkId": "us-glba",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314",
+  "excerpts": [
+    {
+      "citation": "314.4(c)(5)",
+      "text": "Implement multi-factor authentication for any individual accessing any information system, unless your Qualified Individual has approved in writing the use of reasonably equivalent or more secure access controls;"
+    },
+    {
+      "citation": "314.4(c)(8)",
+      "text": "Implement policies, procedures, and controls designed to monitor and log the activity of authorized users and detect unauthorized access or use of, or tampering with, customer information by such users."
+    },
+    {
+      "citation": "314.3(b)(3)",
+      "text": "Protect against unauthorized access to or use of such information that could result in substantial harm or inconvenience to any customer."
+    },
+    {
+      "citation": "314.4(c)(1)",
+      "text": "Implementing and periodically reviewing access controls, including technical and, as appropriate, physical controls to:"
+    },
+    {
+      "citation": "Enacting authority",
+      "text": "Federal Trade Commission"
+    }
+  ],
+  "confluenceContentId": "5855675021",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

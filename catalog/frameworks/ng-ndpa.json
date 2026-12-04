@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ng-ndpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://ndpc.gov.ng/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://ndpc.gov.ng/",
+  "excerpts": [],
+  "confluenceContentId": "5856526383",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

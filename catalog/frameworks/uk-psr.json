@@ -1,0 +1,34 @@
+{
+  "frameworkId": "uk-psr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2017/752",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/uksi/2017/752",
+  "excerpts": [
+    {
+      "citation": "Payer or payee's liability for unauthorised payment transactions",
+      "text": "(c)where regulation 100 (authentication) requires the application of strong customer authentication, but the payer's payment service provider does not require strong customer authentication;"
+    },
+    {
+      "citation": "schedule-2-paragraph-7",
+      "text": "A description of the applicant's process for filing, monitoring, tracking and restricting access to sensitive payment data.U.K."
+    },
+    {
+      "citation": "Right of recourse",
+      "text": "Where the liability of a payment service provider (“the first provider”) under regulation 76, 91, 92 or 93 (payment service providers' liability for unauthorised or defective payment transactions) is attributable to another payment service provider or an intermediary, including where there is a failure to use strong customer authentication as required by regulation 100 (authentication), the other payment service provider or intermediary must compensate the first provider for any losses incurred or sums paid pursuant to those regulations."
+    },
+    {
+      "citation": "Authentication",
+      "text": "100.—(1) A payment service provider must apply strong customer authentication where a payment service user—"
+    }
+  ],
+  "confluenceContentId": "5856002632",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

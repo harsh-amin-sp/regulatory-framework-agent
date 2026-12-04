@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ae-pdpl",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws",
+  "excerpts": [],
+  "confluenceContentId": "5855674952",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

@@ -1,0 +1,17 @@
+{
+  "frameworkId": "kr-pipa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.pipc.go.kr/eng/index.do",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855675001",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

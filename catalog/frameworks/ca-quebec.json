@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ca-quebec",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855838913",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

@@ -1,0 +1,22 @@
+{
+  "frameworkId": "uk-mlr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2017/692",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/uksi/2017/692",
+  "excerpts": [
+    {
+      "citation": "[F76Cryptoasset exchange providers and custodian wallet providers",
+      "text": "(b)private cryptographic keys on behalf of its customers in order to hold, store and transfer cryptoassets,"
+    }
+  ],
+  "confluenceContentId": "5856100921",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

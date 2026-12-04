@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ae-adgm",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.adgm.com/operating-in-adgm/doing-business/data-protection",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855871705",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

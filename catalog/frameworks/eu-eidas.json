@@ -1,0 +1,48 @@
+{
+  "frameworkId": "eu-eidas",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1183",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32024R1183.ENG",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/oj/L_202401183.ENG.xhtml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/oj/L_202401183.ENG.xhtml",
+  "excerpts": [
+    {
+      "citation": "Article 5a(5)(c)",
+      "text": "ensure that the relying parties can be authenticated and identified by implementing authentication mechanisms in accordance with Article 5b;"
+    },
+    {
+      "citation": "Article 5a(15)",
+      "text": "It shall remain possible to access public and private services by other existing identification and authentication means."
+    },
+    {
+      "citation": "Article 5b(7)",
+      "text": "Member States shall provide a common mechanism for allowing the identification and authentication of relying parties, as referred to in Article 5a(5), point (c)."
+    },
+    {
+      "citation": "Article 5f(1)",
+      "text": "Where Member States require electronic identification and authentication to access an online service provided by a public sector body, they shall also accept European Digital Identity Wallets that are provided in accordance with this Regulation."
+    },
+    {
+      "citation": "Enacting authority",
+      "text": "THE EUROPEAN PARLIAMENT AND THE COUNCIL OF THE EUROPEAN UNION"
+    }
+  ],
+  "confluenceContentId": "5856002684",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

@@ -1,0 +1,17 @@
+{
+  "frameworkId": "nist-800-53",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final",
+      "tier": "regulator-guidance",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final",
+  "excerpts": [],
+  "confluenceContentId": "5855740526",
+  "versionMessage": "regulator-guidance 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

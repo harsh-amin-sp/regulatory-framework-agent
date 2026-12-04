@@ -1,0 +1,38 @@
+{
+  "frameworkId": "us-cmmc",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-G/part-170",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-G/part-170",
+  "excerpts": [
+    {
+      "citation": "170.4(b)(Operational%20Technology%20(OT))",
+      "text": "Examples include industrial control systems, building management systems, fire control systems, and physical access control mechanisms, as defined in NIST SP 800-160 V2R1 (incorporated by reference, see § 170.2)."
+    },
+    {
+      "citation": "170.24(a)",
+      "text": "The CMMC Scoring Methodology is designed to credit partial implementation only in limited cases (e.g., multi-factor authentication IA.L2-3.5.3)."
+    },
+    {
+      "citation": "170.10(b)(11)",
+      "text": "Ensure separation of duties between individuals involved in testing activities, training activities, and certification activities."
+    },
+    {
+      "citation": "170.24(c)(2)(i)(B)(4)(i)",
+      "text": "Multi-factor authentication (MFA) (CMMC Level 2 security requirement IA.L2-3.5.3) is typically implemented first for remote and privileged users (since these users are both limited in number and more critical) and then for the general user, so three (3) points are subtracted from the maximum score if MFA is implemented only for remote and privileged users."
+    },
+    {
+      "citation": "Enacting authority",
+      "text": "Department of Defense"
+    }
+  ],
+  "confluenceContentId": "5856035784",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

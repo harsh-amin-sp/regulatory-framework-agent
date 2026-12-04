@@ -1,0 +1,22 @@
+{
+  "frameworkId": "in-rbi-out",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+      "tier": "regulator-guidance",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+  "excerpts": [
+    {
+      "citation": "Master Directions",
+      "text": "In addition, multi-factor authentication should be implemented for access to cloud applications."
+    }
+  ],
+  "confluenceContentId": "5855511200",
+  "versionMessage": "regulator-guidance 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

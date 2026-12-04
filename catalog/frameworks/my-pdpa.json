@@ -1,0 +1,17 @@
+{
+  "frameworkId": "my-pdpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.pdp.gov.my/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.pdp.gov.my/",
+  "excerpts": [],
+  "confluenceContentId": "5855445549",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

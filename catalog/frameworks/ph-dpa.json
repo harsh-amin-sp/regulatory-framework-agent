@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ph-dpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.privacy.gov.ph/data-privacy-act/",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856035831",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

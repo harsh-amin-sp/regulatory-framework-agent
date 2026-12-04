@@ -1,0 +1,22 @@
+{
+  "frameworkId": "us-sec-cyber",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-17/chapter-II/part-229/subpart-229.100/section-229.106",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/current/title-17/chapter-II/part-229/subpart-229.100/section-229.106",
+  "excerpts": [
+    {
+      "citation": "Enacting authority",
+      "text": "Securities and Exchange Commission"
+    }
+  ],
+  "confluenceContentId": "5855445568",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

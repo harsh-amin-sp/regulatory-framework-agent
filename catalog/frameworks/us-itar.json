@@ -1,0 +1,17 @@
+{
+  "frameworkId": "us-itar",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-M",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-M",
+  "excerpts": [],
+  "confluenceContentId": "5856591967",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

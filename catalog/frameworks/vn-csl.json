@@ -1,0 +1,17 @@
+{
+  "frameworkId": "vn-csl",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://vanban.chinhphu.vn/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://vanban.chinhphu.vn/",
+  "excerpts": [],
+  "confluenceContentId": "5856100962",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

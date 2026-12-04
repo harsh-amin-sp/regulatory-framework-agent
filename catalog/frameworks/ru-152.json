@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ru-152",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "http://www.kremlin.ru/acts/bank/24154",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "http://www.kremlin.ru/acts/bank/24154",
+  "excerpts": [],
+  "confluenceContentId": "5856395588",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

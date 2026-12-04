@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ca-pcmltfa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/P-24.501/index.html",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://laws-lois.justice.gc.ca/eng/acts/P-24.501/index.html",
+  "excerpts": [],
+  "confluenceContentId": "5855838903",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

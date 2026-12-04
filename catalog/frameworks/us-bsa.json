@@ -1,0 +1,17 @@
+{
+  "frameworkId": "us-bsa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X",
+  "excerpts": [],
+  "confluenceContentId": "5855511210",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

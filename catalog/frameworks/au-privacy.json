@@ -1,0 +1,17 @@
+{
+  "frameworkId": "au-privacy",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.au/C2004A03712/latest/text",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.au/C2004A03712/latest/text",
+  "excerpts": [],
+  "confluenceContentId": "5855904376",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

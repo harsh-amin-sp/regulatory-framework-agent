@@ -1,0 +1,22 @@
+{
+  "frameworkId": "ca-rpaa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/R-7.1/index.html",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/R-7.1/FullText.html",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856493688",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

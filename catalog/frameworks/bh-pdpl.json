@@ -1,0 +1,17 @@
+{
+  "frameworkId": "bh-pdpl",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legalaffairs.gov.bh/",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856526373",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

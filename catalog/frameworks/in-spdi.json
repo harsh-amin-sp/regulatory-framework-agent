@@ -1,0 +1,17 @@
+{
+  "frameworkId": "in-spdi",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.meity.gov.in/writereaddata/files/GSR313E_10511%281%29_0.pdf",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856493668",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

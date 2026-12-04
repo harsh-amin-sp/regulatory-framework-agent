@@ -1,0 +1,17 @@
+{
+  "frameworkId": "eu-psr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://finance.ec.europa.eu/digital-finance/european-approach-payments_en",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855871804",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

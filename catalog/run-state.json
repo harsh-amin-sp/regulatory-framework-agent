@@ -1,8 +1,8 @@
 {
-  "status": "idle",
+  "status": "finished",
   "inProgressFrameworkId": "",
-  "lastFinishedFrameworkId": "",
-  "finishedInBatch": 0,
+  "lastFinishedFrameworkId": "za-popia",
+  "finishedInBatch": 4,
   "batchSize": 12,
-  "updatedAt": ""
+  "updatedAt": "2026-12-04"
 }

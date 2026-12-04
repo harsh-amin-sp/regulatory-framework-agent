@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ca-c27",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.parl.ca/legisinfo/en/bill/44-1/c-27",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855445529",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

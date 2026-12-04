@@ -1,0 +1,17 @@
+{
+  "frameworkId": "us-nydfs",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.dfs.ny.gov/industry_guidance/regulations/cybersecurity",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855871785",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

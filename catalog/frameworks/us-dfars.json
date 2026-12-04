@@ -1,0 +1,22 @@
+{
+  "frameworkId": "us-dfars",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-48/chapter-2/subchapter-H/part-252/section-252.204-7012",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/current/title-48/chapter-2/subchapter-H/part-252/section-252.204-7012",
+  "excerpts": [
+    {
+      "citation": "Enacting authority",
+      "text": "Department of Defense"
+    }
+  ],
+  "confluenceContentId": "5856068142",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

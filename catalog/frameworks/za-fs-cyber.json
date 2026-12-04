@@ -1,0 +1,17 @@
+{
+  "frameworkId": "za-fs-cyber",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.fsca.co.za/",
+      "tier": "regulator-guidance",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.fsca.co.za/",
+  "excerpts": [],
+  "confluenceContentId": "5856002741",
+  "versionMessage": "regulator-guidance 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

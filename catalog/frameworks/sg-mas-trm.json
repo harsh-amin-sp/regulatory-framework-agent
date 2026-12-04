@@ -1,0 +1,22 @@
+{
+  "frameworkId": "sg-mas-trm",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+      "tier": "regulator-guidance",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+  "excerpts": [
+    {
+      "citation": "FAQs on Two-Factor Authentication for Online Financial Services Platforms",
+      "text": "Provides guidance to financial institutions operating online trading and investment platforms on the use of Two-factor authentication to protect online customer accounts against unauthorised access."
+    }
+  ],
+  "confluenceContentId": "5856068182",
+  "versionMessage": "regulator-guidance 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

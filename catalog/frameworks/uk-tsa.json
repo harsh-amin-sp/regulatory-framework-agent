@@ -1,0 +1,26 @@
+{
+  "frameworkId": "uk-tsa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2021/31",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/ukpga/2021/31",
+  "excerpts": [
+    {
+      "citation": "“105ADuty to take security measures",
+      "text": "(b)any unauthorised access to, interference with or exploitation of the network or service or anything that enables such access, interference or exploitation;"
+    },
+    {
+      "citation": "Enacting authority",
+      "text": "Be it enacted by the Queen’s most Excellent Majesty"
+    }
+  ],
+  "confluenceContentId": "5856002644",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

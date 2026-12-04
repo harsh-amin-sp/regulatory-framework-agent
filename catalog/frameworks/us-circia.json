@@ -1,0 +1,17 @@
+{
+  "frameworkId": "us-circia",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2471",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856591927",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

@@ -1,0 +1,22 @@
+{
+  "frameworkId": "ca-alberta",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.qp.alberta.ca/documents/Acts/P06P5.pdf",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.qp.alberta.ca/documents/Acts/P06P5.pdf",
+  "excerpts": [
+    {
+      "citation": "Opened page",
+      "text": "2003 cP-6.5 s33;2009 c50 s24 Protection of information 34 An organization must protect personal information that is in its custody or under its control by making reasonable security arrangements against such risks as unauthorized access, collection, use, disclosure, copying, modification, disposal or destruction."
+    }
+  ],
+  "confluenceContentId": "5856100942",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}
