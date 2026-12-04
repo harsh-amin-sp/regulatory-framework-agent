@@ -1,0 +1,26 @@
+{
+  "frameworkId": "uk-nis",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2018/506",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/uksi/2018/506",
+  "excerpts": [
+    {
+      "citation": "Relevant digital service providers",
+      "text": "The requirement to notify in paragraph (3) applies only if the RDSP has access to information which enables it to assess whether the impact of an incident is substantial."
+    },
+    {
+      "citation": "Power of inspection",
+      "text": "(b)take appropriate and proportionate measures to ensure that any material, document, information or equipment removed in accordance with paragraph (5)(d) is kept secure from unauthorised access, interference and physical damage."
+    }
+  ],
+  "confluenceContentId": "5855904366",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

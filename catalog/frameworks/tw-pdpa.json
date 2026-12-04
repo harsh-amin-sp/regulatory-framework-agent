@@ -1,0 +1,17 @@
+{
+  "frameworkId": "tw-pdpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=I0050021",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855740516",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

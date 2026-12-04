@@ -1,0 +1,17 @@
+{
+  "frameworkId": "gh-dpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.dataprotection.org.gh/",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856002751",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

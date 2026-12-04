@@ -1,0 +1,17 @@
+{
+  "frameworkId": "au-soci",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.au/C2018A00029/latest/text",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.au/C2018A00029/latest/text",
+  "excerpts": [],
+  "confluenceContentId": "5856559169",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

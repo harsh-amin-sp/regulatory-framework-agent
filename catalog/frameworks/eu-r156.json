@@ -1,0 +1,17 @@
+{
+  "frameworkId": "eu-r156",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://unece.org/transport/vehicle-regulations",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855806230",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

@@ -1,0 +1,43 @@
+{
+  "frameworkId": "eu-psd2",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32015L2366.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/celex/32015L2366.ENG",
+  "excerpts": [
+    {
+      "citation": "Article 74(2)",
+      "text": "Where the payer’s payment service provider does not require strong customer authentication, the payer shall not bear any financial losses unless the payer has acted fraudulently."
+    },
+    {
+      "citation": "Article 5(1)(g)",
+      "text": "a description of the process in place to file, monitor, track and restrict access to sensitive payment data;"
+    },
+    {
+      "citation": "Article 92(1)",
+      "text": "That shall include compensation where any of the payment service providers fail to use strong customer authentication."
+    },
+    {
+      "citation": "Article 97(1)",
+      "text": "Member States shall ensure that a payment service provider applies strong customer authentication where the payer:"
+    },
+    {
+      "citation": "Enacting authority",
+      "text": "THE EUROPEAN PARLIAMENT AND THE COUNCIL OF THE EUROPEAN UNION"
+    }
+  ],
+  "confluenceContentId": "5855904386",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

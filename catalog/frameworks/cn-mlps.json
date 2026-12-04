@@ -1,0 +1,17 @@
+{
+  "frameworkId": "cn-mlps",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.tc260.org.cn/",
+      "tier": "regulator-guidance",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855904356",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

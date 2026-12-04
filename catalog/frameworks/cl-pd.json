@@ -1,0 +1,17 @@
+{
+  "frameworkId": "cl-pd",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.bcn.cl/leychile/",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856591977",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

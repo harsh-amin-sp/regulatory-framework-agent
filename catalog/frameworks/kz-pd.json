@@ -1,0 +1,17 @@
+{
+  "frameworkId": "kz-pd",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://adilet.zan.kz/",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856591917",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

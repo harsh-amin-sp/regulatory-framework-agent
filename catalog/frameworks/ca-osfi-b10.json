@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ca-osfi-b10",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/outsourcing-business-activities-functions-and-processes",
+      "tier": "regulator-guidance",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856559179",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

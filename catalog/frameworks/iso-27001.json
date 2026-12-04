@@ -1,0 +1,26 @@
+{
+  "frameworkId": "iso-27001",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.iso.org/standard/27001",
+      "tier": "regulator-guidance",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.iso.org/standard/27001",
+  "excerpts": [
+    {
+      "citation": "Confidentiality principle",
+      "text": "Only the right people can access the information held by the organization."
+    },
+    {
+      "citation": "Enacting authority",
+      "text": "jointly published by ISO and the International Electrotechnical Commission (IEC)"
+    }
+  ],
+  "confluenceContentId": "5855838883",
+  "versionMessage": "regulator-guidance 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

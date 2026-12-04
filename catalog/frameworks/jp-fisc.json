@@ -1,0 +1,17 @@
+{
+  "frameworkId": "jp-fisc",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.fisc.or.jp/",
+      "tier": "regulator-guidance",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856002654",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

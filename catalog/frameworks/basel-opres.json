@@ -1,0 +1,17 @@
+{
+  "frameworkId": "basel-opres",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.bis.org/bcbs/publ/d516.htm",
+      "tier": "regulator-guidance",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.bis.org/bcbs/publ/d516.htm",
+  "excerpts": [],
+  "confluenceContentId": "5856002614",
+  "versionMessage": "regulator-guidance 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

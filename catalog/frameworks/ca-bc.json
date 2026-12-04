@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ca-bc",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856002664",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ae-ia",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.tdra.gov.ae/",
+      "tier": "regulator-guidance",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855871715",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

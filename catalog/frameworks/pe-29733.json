@@ -1,0 +1,17 @@
+{
+  "frameworkId": "pe-29733",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243470-29733",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856166570",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

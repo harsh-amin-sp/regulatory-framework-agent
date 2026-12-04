@@ -1,0 +1,22 @@
+{
+  "frameworkId": "us-ccpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?lawCode=CIV&division=3.&title=1.81.5.&part=4.&chapter=&article=",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?lawCode=CIV&division=3.&title=1.81.5.&part=4.&chapter=&article=",
+  "excerpts": [
+    {
+      "citation": "1798.100(e)",
+      "text": "A business that collects a consumer’s personal information shall implement reasonable security procedures and practices appropriate to the nature of the personal information to protect the personal information from unauthorized or illegal access, destruction, use, modification, or disclosure in accordance with Section 1798.81.5."
+    }
+  ],
+  "confluenceContentId": "5856002674",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

@@ -1,0 +1,30 @@
+{
+  "frameworkId": "uk-osa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/50",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/ukpga/2023/50",
+  "excerpts": [
+    {
+      "citation": "Category 1 services",
+      "text": "(3)A duty, in relation to a decision by a provider to take down content or to restrict access to it, to make a dedicated and expedited complaints procedure available to a person who considers the content to be journalistic content and who is—"
+    },
+    {
+      "citation": "214APower to require providers of internet services to prevent or restrict access by children to internet services",
+      "text": "(b)to restrict access by relevant children to specified internet services which they provide, or to specified functionalities or other features of such services."
+    },
+    {
+      "citation": "Enacting authority",
+      "text": "Be it enacted by the King’s most Excellent Majesty"
+    }
+  ],
+  "confluenceContentId": "5856035774",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

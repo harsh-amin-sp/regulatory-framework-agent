@@ -1,0 +1,17 @@
+{
+  "frameworkId": "in-rbi-it",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12569",
+      "tier": "regulator-guidance",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12569",
+  "excerpts": [],
+  "confluenceContentId": "5855478222",
+  "versionMessage": "regulator-guidance 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

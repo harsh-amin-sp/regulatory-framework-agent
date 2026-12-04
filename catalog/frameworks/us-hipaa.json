@@ -1,0 +1,38 @@
+{
+  "frameworkId": "us-hipaa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164",
+  "excerpts": [
+    {
+      "citation": "164.312(a)(1)",
+      "text": "Implement technical policies and procedures for electronic information systems that maintain electronic protected health information to allow access only to those persons or software programs that have been granted access rights as specified in § 164.308(a)(4)."
+    },
+    {
+      "citation": "164.312(d)",
+      "text": "Implement procedures to verify that a person or entity seeking access to electronic protected health information is the one claimed."
+    },
+    {
+      "citation": "164.308(a)(1)(ii)(D)",
+      "text": "Implement procedures to regularly review records of information system activity, such as audit logs, access reports, and security incident tracking reports."
+    },
+    {
+      "citation": "164.308(a)(5)(ii)(D)",
+      "text": "(D) Password management (Addressable). Procedures for creating, changing, and safeguarding passwords."
+    },
+    {
+      "citation": "Enacting authority",
+      "text": "Department of Health and Human Services"
+    }
+  ],
+  "confluenceContentId": "5856068152",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

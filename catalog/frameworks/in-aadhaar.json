@@ -1,0 +1,17 @@
+{
+  "frameworkId": "in-aadhaar",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://uidai.gov.in/en/about-uidai/legal-framework.html",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855838864",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

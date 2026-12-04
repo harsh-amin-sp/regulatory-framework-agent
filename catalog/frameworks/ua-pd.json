@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ua-pd",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://zakon.rada.gov.ua/laws/show/2297-17",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856068118",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

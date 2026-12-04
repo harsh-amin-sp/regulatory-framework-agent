@@ -1,0 +1,17 @@
+{
+  "frameworkId": "th-pdpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.pdpc.or.th/",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855871725",
+  "versionMessage": "verification-pending 2026-12-04",
+  "updatedAt": "2026-12-04"
+}

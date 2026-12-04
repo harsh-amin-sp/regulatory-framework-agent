@@ -1,0 +1,22 @@
+{
+  "frameworkId": "uk-pecr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2003/2426",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/uksi/2003/2426",
+  "excerpts": [
+    {
+      "citation": "[F40Storing information in the terminal equipment of a subscriber or user",
+      "text": "6.—(1) Subject to Schedule A1, a person must not store information, or gain access to information stored, in the terminal equipment of a subscriber or user."
+    }
+  ],
+  "confluenceContentId": "5856362875",
+  "versionMessage": "official-text 2026-12-04",
+  "updatedAt": "2026-12-04"
+}
