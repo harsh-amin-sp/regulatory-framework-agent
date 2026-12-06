@@ -1,0 +1,17 @@
+{
+  "frameworkId": "uk-smcr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.fca.org.uk/firms/senior-managers-certification-regime",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856362905",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

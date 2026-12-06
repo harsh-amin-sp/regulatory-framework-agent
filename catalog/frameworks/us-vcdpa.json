@@ -1,0 +1,17 @@
+{
+  "frameworkId": "us-vcdpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://law.lis.virginia.gov/vacodepopularnames/virginia-consumer-data-protection-act/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856068162",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,17 @@
+{
+  "frameworkId": "hk-spm",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.hkma.gov.hk/eng/regulatory-resources/regulatory-guides/by-subject/supervisory-policy-manual/",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856068212",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

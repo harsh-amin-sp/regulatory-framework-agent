@@ -1,0 +1,17 @@
+{
+  "frameworkId": "iso-27001",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.iso.org/standard/27001",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855838883",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

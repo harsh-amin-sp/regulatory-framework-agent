@@ -1,0 +1,47 @@
+{
+  "frameworkId": "us-itar",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-M",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-22.xml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-22.xml",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Senate and House of Representatives"
+    },
+    {
+      "citation": "Background",
+      "text": "Table 1 to § 5.3 Subject matter Office Address Access to Information and Records Bureau of Administration Office of Information Programs and Services (IPS), U.S."
+    },
+    {
+      "citation": "§ 9.4",
+      "text": "(1) Top Secret shall be applied to information the unauthorized disclosure of which reasonably could be expected to cause exceptionally grave damage to the national security that the original classification authority is able to identify or describe."
+    },
+    {
+      "citation": "42 FR 46516, Sept. 16, 1977; 42 FR 57687, Nov. 4, 1977, unless otherwise noted.",
+      "text": "(a) Section 1 of E.O. 11932, August 4, 1976 directs that information and material obtained pursuant to the International Energy Program and which requires protection against unauthorized disclosure in the interest of the national defense or foreign relations of the United States shall be classified pursuant to Executive Order 11652."
+    },
+    {
+      "citation": "§ 16.2",
+      "text": "(4) The Foreign Service Grievance Board established hereunder shall have authority to ensure that no copy of the determination of the agency head or designee to reject a Grievance Board recommendation, no notation of the failure of the Grievance Board to find for the grievant, and no notation that a proceeding is pending or has been held, shall be entered in the personnel records of the grievant (unless by order of the Grievance Board as a remedy for the grievance) or those of any other officer or employee connected the grievance."
+    },
+    {
+      "citation": "§ 21.1",
+      "text": "(c) The Director General of the Foreign Service and Director of Personnel (“Director General”) shall be the designee of the Under Secretary for Management with respect to determinations under paragraphs (a) and (b) of this section in cases which involve:"
+    }
+  ],
+  "confluenceContentId": "5856591967",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

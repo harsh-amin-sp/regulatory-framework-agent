@@ -1,0 +1,17 @@
+{
+  "frameworkId": "qa-pdppl",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.motc.gov.qa/",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856526402",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,42 @@
+{
+  "frameworkId": "eu-amld6",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/1640/oj/eng",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/eli/dir/2024/1640/oj/eng",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Background",
+      "text": "(124) The rights of access to data by the data subject are applicable to the personal data processed for the purpose of this Directive."
+    },
+    {
+      "citation": "Article 10",
+      "text": "The indication referred to in the second subparagraph of this paragraph shall be visible to any person or entity granted access to the information contained in the central registers pursuant to Articles 11 and 12, and shall remain in place until the targeted financial sanctions are lifted."
+    },
+    {
+      "citation": "Article 11",
+      "text": "By 10 October 2026, Member States shall notify to the Commission the list of competent authorities and self-regulatory bodies and the categories of obliged entities that were granted access to the central registers and the type of information available to obliged entities."
+    },
+    {
+      "citation": "Article 12",
+      "text": "In addition to the categories identified under the first subparagraph, Member States shall also ensure that other persons who are able to demonstrate a legitimate interest with respect to the purpose of preventing and combating money laundering, its predicate offences and terrorist financing, are granted access to beneficial ownership information on a case-by-case basis."
+    },
+    {
+      "citation": "Article 13",
+      "text": "Where entities in charge of central registers decide to grant access to beneficial ownership information, they shall issue a certificate granting access for 3 years."
+    }
+  ],
+  "confluenceContentId": "5855871735",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

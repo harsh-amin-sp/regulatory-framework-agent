@@ -1,0 +1,47 @@
+{
+  "frameworkId": "us-cmmc",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-G/part-170",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-08-17/title-32.xml?part=170",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-08-17/title-32.xml?part=170",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "National Institute of Standards and Technology"
+    },
+    {
+      "citation": "Background",
+      "text": "(xx) CA.L3-3.12.1e Conduct penetration testing at least annually or when significant security changes are made to the system, leveraging automated scanning tools and ad hoc tests using subject matter experts."
+    },
+    {
+      "citation": "§ 170.8",
+      "text": "(12) Ensure that all information about individuals is encrypted and protected in all Accreditation Body information systems and databases."
+    },
+    {
+      "citation": "§ 170.9",
+      "text": "(11) Ensure that all personally identifiable information (PII) is encrypted and protected in all C3PAO information systems and databases."
+    },
+    {
+      "citation": "§ 170.10",
+      "text": "(11) Ensure separation of duties between individuals involved in testing activities, training activities, and certification activities."
+    },
+    {
+      "citation": "§ 170.14",
+      "text": "(xxiii) SI.L3-3.14.3e Ensure that specialized assets including IoT, IIoT, OT, GFE, Restricted Information Systems, and test equipment are included in the scope of the specified enhanced security requirements or are segregated in purpose-specific networks."
+    }
+  ],
+  "confluenceContentId": "5856035784",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

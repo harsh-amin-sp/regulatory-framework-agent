@@ -1,0 +1,17 @@
+{
+  "frameworkId": "uk-opres",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-policy-statement",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855478251",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,39 @@
+{
+  "frameworkId": "basel-opres",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.bis.org/bcbs/publ/d516.htm",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Monetary Authority of Singapore"
+    },
+    {
+      "citation": "Background",
+      "text": "In other countries, the board has a broader competence in that it lays down the general framework for the management of the bank."
+    },
+    {
+      "citation": "4 Principles for Operational Resilience",
+      "text": "Owing to these differences, the terms “board of directors” and “senior management” are used in this paper not to identify the segregated legal liability in corporate governance practices but rather to label two-tiered decisionmaking functions within a bank in general."
+    },
+    {
+      "citation": "8 Principles for Operational Resilience",
+      "text": "Banks should have a documented ICT policy, including cyber security, which stipulates governance and oversight requirements, risk ownership and accountability, ICT security measures (eg access controls, critical information asset protection, identity management), periodic evaluation and monitoring of cyber security controls, and incident response, as well as business continuity and disaster recovery plans."
+    }
+  ],
+  "confluenceContentId": "5856002614",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

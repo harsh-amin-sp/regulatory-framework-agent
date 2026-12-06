@@ -1,0 +1,17 @@
+{
+  "frameworkId": "sg-csa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://sso.agc.gov.sg/Act/CA2018",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856559219",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,41 @@
+{
+  "frameworkId": "uk-mlr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2017/692",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/enacted/data.htm",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/made/data.htm",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/data.xml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/uksi/2017/692",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Background",
+      "text": "(15) For the purpose of this regulation, in the case of a taxable relevant trust which is a collective investment scheme, a reference to the trustees of a taxable relevant trust includes a reference to the manager or operator of the collective investment scheme."
+    }
+  ],
+  "confluenceContentId": "5856100921",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

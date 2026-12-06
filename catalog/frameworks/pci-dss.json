@@ -1,0 +1,22 @@
+{
+  "frameworkId": "pci-dss",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.pcisecuritystandards.org/document_library/",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://docs-prv.pcisecuritystandards.org/PCI%20DSS/Standard/PCI-DSS-v4_0_1.pdf",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856002693",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

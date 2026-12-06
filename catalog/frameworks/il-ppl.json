@@ -1,0 +1,17 @@
+{
+  "frameworkId": "il-ppl",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.gov.il/en/departments/the_privacy_protection_authority",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856591887",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

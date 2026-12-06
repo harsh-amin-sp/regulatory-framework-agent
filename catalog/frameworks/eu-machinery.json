@@ -1,0 +1,30 @@
+{
+  "frameworkId": "eu-machinery",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1230",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1230",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Background",
+      "text": "(6) Regulation (EC) No 765/2008 of the European Parliament and of the Council ( 4 ) lays down rules on the accreditation of conformity assessment bodies, and the general principles of the CE marking."
+    },
+    {
+      "citation": "Article 30",
+      "text": "A conformity assessment body, its top-level management and the personnel responsible for carrying out the conformity assessment tasks shall not be the designer, manufacturer, supplier, importer, distributor, installer, purchaser, owner, user or maintainer of machinery or related products that they assess, nor shall it fulfil any of those roles in relation to partly completed machinery that has been incorporated into the assessed product or be the representative of any of those parties."
+    }
+  ],
+  "confluenceContentId": "5856526422",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

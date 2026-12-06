@@ -1,0 +1,17 @@
+{
+  "frameworkId": "nz-privacy",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.govt.nz/act/public/2020/0031/latest/LMS23223.html",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856591957",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

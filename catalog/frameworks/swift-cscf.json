@@ -1,0 +1,17 @@
+{
+  "frameworkId": "swift-cscf",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.swift.com/myswift/customer-security-programme-csp",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855511288",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

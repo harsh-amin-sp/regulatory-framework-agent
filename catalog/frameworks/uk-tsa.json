@@ -1,0 +1,41 @@
+{
+  "frameworkId": "uk-tsa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2021/31",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2021/31/enacted/data.htm",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2021/31/made/data.htm",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2021/31/data.xml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/ukpga/2021/31",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "present Parliament assembled"
+    },
+    {
+      "citation": "Background",
+      "text": "Opening Options Different options to open legislation in order to view more content on screen at once Explanatory Notes Text created by the government department responsible for the subject matter of the Act to explain what the Act sets out to achieve and to make the Act accessible to readers who are not legally qualified."
+    }
+  ],
+  "confluenceContentId": "5856002644",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

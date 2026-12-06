@@ -1,0 +1,47 @@
+{
+  "frameworkId": "us-bsa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-06/title-31.xml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-06/title-31.xml",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Department of Health and Human Services"
+    },
+    {
+      "citation": "Background",
+      "text": "To the extent possible, requesters should include specific information that may assist a component in identifying the requested records, such as the date, title or name, author, recipient, subject matter of the record, case number, file designation, or reference number."
+    },
+    {
+      "citation": "§ 1.22",
+      "text": "(i) System managers, with the approval of the head of their offices within a component, shall establish administrative and physical controls, consistent with Department regulations in this part, to insure the protection of records systems from unauthorized access or disclosure and from physical damage or destruction."
+    },
+    {
+      "citation": "§ 15.737",
+      "text": "Official documents, records and papers of the Department shall be admissible in evidence without the production of an officer or employee to authenticate them."
+    },
+    {
+      "citation": "§ 17.150",
+      "text": "The plan shall at a minimum— (1) Identify physical obstacles in the agency's facilities that limit the physical accessibility of its programs or activities to individuals with handicaps;"
+    },
+    {
+      "citation": "§ 20.225",
+      "text": "(b) Second, within 30 calendar days of learning about an employee's conviction, you must either_ (1) Take appropriate personnel action against the employee, up to and including termination, consistent with the requirements of the Rehabilitation Act of 1973 (29 U.S.C. 794), as amended; or (2) Require the employee to participate satisfactorily in a drug abuse assistance or rehabilitation program approved for these purposes by a Federal, State or local health, law enforcement, or other appropriate agency."
+    }
+  ],
+  "confluenceContentId": "5855511210",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

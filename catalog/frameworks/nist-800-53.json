@@ -1,0 +1,22 @@
+{
+  "frameworkId": "nist-800-53",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://doi.org/10.6028/NIST.SP.800-53r5",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855740526",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

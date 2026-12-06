@@ -1,0 +1,30 @@
+{
+  "frameworkId": "eu-dsa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Background",
+      "text": "Business users, consumers and other users are considered to be ‘recipients of the service’ for the purpose of this Regulation."
+    },
+    {
+      "citation": "Article 85",
+      "text": "Other competent authorities may be granted access to this system where necessary for them to carry out the tasks conferred to them in accordance with this Regulation."
+    }
+  ],
+  "confluenceContentId": "5855675011",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

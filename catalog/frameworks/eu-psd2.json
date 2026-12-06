@@ -1,0 +1,42 @@
+{
+  "frameworkId": "eu-psd2",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Background",
+      "text": "(25) This Directive lays down rules on the execution of payment transactions where the funds are electronic money as defined in Directive 2009/110/EC."
+    },
+    {
+      "citation": "Article 10",
+      "text": "(b) funds shall be covered by an insurance policy or some other comparable guarantee from an insurance company or a credit institution, which does not belong to the same group as the payment institution itself, for an amount equivalent to that which would have been segregated in the absence of the insurance policy or other comparable guarantee, payable in the event that the payment institution is unable to meet its financial obligations."
+    },
+    {
+      "citation": "Article 69",
+      "text": "For the purposes of point (a) of paragraph 1, the payment service user shall, in particular, as soon as in receipt of a payment instrument, take all reasonable steps to keep its personalised security credentials safe."
+    },
+    {
+      "citation": "Article 70",
+      "text": "The payment service provider shall bear the risk of sending a payment instrument or any personalised security credentials relating to it to the payment service user."
+    },
+    {
+      "citation": "Article 72",
+      "text": "Member States shall require that, where a payment service user denies having authorised an executed payment transaction or claims that the payment transaction was not correctly executed, it is for the payment service provider to prove that the payment transaction was authenticated, accurately recorded, entered in the accounts and not affected by a technical breakdown or some other deficiency of the service provided by the payment service provider."
+    }
+  ],
+  "confluenceContentId": "5855904386",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

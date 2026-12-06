@@ -1,0 +1,31 @@
+{
+  "frameworkId": "us-ferpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-16/title-34.xml?part=99",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-16/title-34.xml?part=99",
+  "excerpts": [
+    {
+      "citation": "Background",
+      "text": "The purpose of this part is to set out requirements for the protection of privacy of parents and students under section 444 of the General Education Provisions Act, as amended."
+    },
+    {
+      "citation": "§ 99.31",
+      "text": "An educational agency or institution that does not use physical or technological access controls must ensure that its administrative policy for controlling access to education records is effective and that it remains in compliance with the legitimate educational interest requirement in paragraph (a)(1)(i)(A) of this section."
+    }
+  ],
+  "confluenceContentId": "5855511249",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

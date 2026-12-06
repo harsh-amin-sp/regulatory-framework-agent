@@ -1,0 +1,39 @@
+{
+  "frameworkId": "in-certin",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.cert-in.org.in/Directions70B.jsp",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.cert-in.org.in/PDF/CyberSecurityFrameworkGuideline_for_space.pdf",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.cert-in.org.in/PDF/CyberSecurityFrameworkGuideline_for_space.pdf",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "National Institute of Standards and Technology"
+    },
+    {
+      "citation": "12 List of Annexures 41",
+      "text": "• Hardware, firmware, and cryptographic modules must be certified as per recognized standards (e.g., FIPS 140-3, Common Criteria, ISO/IEC 27001, ECSS-E-ST-80C)."
+    },
+    {
+      "citation": "27001 A.9)",
+      "text": "Incident Detection • Monitoring & Logging: All ground, space, and user segment systems shall implement continuous monitoring of network traffic, system logs, and security events through Security Information and Event Management (SIEM) tools or equivalent frameworks."
+    },
+    {
+      "citation": "PR.DS",
+      "text": "NIST Cybersecurity Framework – Protect: Data Security (PR.DS) Implement post-quantum secure cryptographic algorithms in a phased rollout as suggested by Indian Computer Emergency Response Team (CERT-In) i."
+    }
+  ],
+  "confluenceContentId": "5856068108",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

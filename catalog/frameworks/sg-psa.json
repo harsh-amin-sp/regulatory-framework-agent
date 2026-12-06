@@ -1,0 +1,17 @@
+{
+  "frameworkId": "sg-psa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://sso.agc.gov.sg/Act/PSA2019",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856395616",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

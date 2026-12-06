@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ch-finma-out",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.finma.ch/en/documentation/circulars/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856068172",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

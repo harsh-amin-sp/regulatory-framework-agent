@@ -1,0 +1,31 @@
+{
+  "frameworkId": "us-glba",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-18/title-16.xml?part=314",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-18/title-16.xml?part=314",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Securities and Exchange Commission"
+    },
+    {
+      "citation": "§ 314.4",
+      "text": "(2) You shall periodically perform additional risk assessments that reexamine the reasonably foreseeable internal and external risks to the security, confidentiality, and integrity of customer information that could result in the unauthorized disclosure, misuse, alteration, destruction, or other compromise of such information, and reassess the sufficiency of any safeguards in place to control these risks."
+    }
+  ],
+  "confluenceContentId": "5855675021",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

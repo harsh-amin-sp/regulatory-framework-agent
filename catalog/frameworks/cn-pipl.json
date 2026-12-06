@@ -1,0 +1,17 @@
+{
+  "frameworkId": "cn-pipl",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.gov.cn/xinwen/2021-08/20/content_5632486.htm",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856362855",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

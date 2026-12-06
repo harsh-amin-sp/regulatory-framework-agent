@@ -1,0 +1,17 @@
+{
+  "frameworkId": "kr-ismsp",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://isms.kisa.or.kr/main/ispims/intro/",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855871755",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

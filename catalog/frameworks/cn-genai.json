@@ -1,0 +1,17 @@
+{
+  "frameworkId": "cn-genai",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855740506",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

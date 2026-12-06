@@ -1,0 +1,17 @@
+{
+  "frameworkId": "eg-pdpl",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.cca.gov.eg/",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856100911",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,30 @@
+{
+  "frameworkId": "in-rbi-out",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Reserve Bank of India"
+    },
+    {
+      "citation": "Background",
+      "text": "Appendix III provides an indicative (but not exhaustive) list of a) Services/ Activities not considered under “Outsourcing of IT Services” for the purpose of this Master Direction and b) Vendors / Entities who are not considered as Third-Party Service Provider (TPSP) for the purpose of this Master Direction."
+    },
+    {
+      "citation": "[INFO GAP]",
+      "text": "Access to data at RE’s location / data centre by service providers shall be on need-to-know basis, with appropriate controls to prevent security breaches and/or data misuse."
+    }
+  ],
+  "confluenceContentId": "5855511200",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

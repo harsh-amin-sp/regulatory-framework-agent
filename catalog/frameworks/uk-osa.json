@@ -1,0 +1,41 @@
+{
+  "frameworkId": "uk-osa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/50",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/50/enacted/data.htm",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/50/made/data.htm",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/50/data.xml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/ukpga/2023/50",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "present Parliament assembled"
+    },
+    {
+      "citation": "Background",
+      "text": "Schedule 10 makes provision about fees chargeable to providers of regulated services in connection with OFCOM’s recovery of costs incurred before the first day of the initial charging year."
+    }
+  ],
+  "confluenceContentId": "5856035774",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

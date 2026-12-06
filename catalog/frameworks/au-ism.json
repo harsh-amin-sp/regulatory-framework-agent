@@ -1,0 +1,17 @@
+{
+  "frameworkId": "au-ism",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/ism",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856624657",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}
