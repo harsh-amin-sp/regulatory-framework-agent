@@ -1,0 +1,41 @@
+{
+  "frameworkId": "uk-fsma-2023",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/29",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/29/enacted/data.htm",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/29/made/data.htm",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/29/data.xml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/ukpga/2023/29",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "present Parliament assembled"
+    },
+    {
+      "citation": "Background",
+      "text": "Schedule 8 makes provision about the provision of cash deposit and withdrawal services in the United Kingdom or a part of the United Kingdom."
+    }
+  ],
+  "confluenceContentId": "5856591897",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

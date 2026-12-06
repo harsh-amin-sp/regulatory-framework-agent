@@ -1,0 +1,17 @@
+{
+  "frameworkId": "co-1581",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856035764",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

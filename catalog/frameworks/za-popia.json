@@ -1,0 +1,17 @@
+{
+  "frameworkId": "za-popia",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.gov.za/documents/protection-personal-information-act",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.gov.za/documents/protection-personal-information-act",
+  "excerpts": [],
+  "confluenceContentId": "5856559229",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,17 @@
+{
+  "frameworkId": "my-rmit",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.bnm.gov.my/policy-documents",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856035803",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

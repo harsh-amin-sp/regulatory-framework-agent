@@ -1,0 +1,17 @@
+{
+  "frameworkId": "sa-pdpl",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://sdaia.gov.sa/en/SDAIA/about/Pages/PersonalDataProtectionLaw.aspx",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855740554",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,22 @@
+{
+  "frameworkId": "au-cps230",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.apra.gov.au/operational-risk-management",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.apra.gov.au/operational-risk-management",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Prudential Regulation Authority"
+    }
+  ],
+  "confluenceContentId": "5856166530",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

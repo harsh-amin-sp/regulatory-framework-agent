@@ -1,0 +1,17 @@
+{
+  "frameworkId": "us-cjis",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.fbi.gov/services/cjis/cjis-security-policy-resource-center",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855445539",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

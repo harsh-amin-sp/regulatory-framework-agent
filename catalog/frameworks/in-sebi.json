@@ -1,0 +1,22 @@
+{
+  "frameworkId": "in-sebi",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.sebi.gov.in/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.sebi.gov.in/",
+  "excerpts": [
+    {
+      "citation": "[INFO GAP]",
+      "text": "Securities and Exchange Board of India सेबी की वेबसाइट पर आपका स्वागत है Welcome to website of Securities and Exchange Board of India वेबसाइट देखने के लिए अपनी पसंदीदा भाषा चुनें Select your preferred language to access the website हिन्दी English Click here to make payment of SEBI Fees Click here to make payment to SEBI IPEF Authenticate Document Issued by SEBI What's New View All SEBI-NISM Research Conference- Technology, Trust, and Transition: Securities Markets Reimagined for a Digital Future- February 10-12,2027."
+    }
+  ],
+  "confluenceContentId": "5856068132",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,17 @@
+{
+  "frameworkId": "uy-18331",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.impo.com.uy/bases/leyes/18331-2008",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.impo.com.uy/bases/leyes/18331-2008",
+  "excerpts": [],
+  "confluenceContentId": "5856362935",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

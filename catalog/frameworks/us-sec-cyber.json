@@ -1,0 +1,35 @@
+{
+  "frameworkId": "us-sec-cyber",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-17/chapter-II/part-229/subpart-229.100/section-229.106",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-30/title-17.xml?part=229",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-30/title-17.xml?part=229",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Securities and Exchange Commission"
+    },
+    {
+      "citation": "Background",
+      "text": "The term “disagreements” as used in this Item shall be interpreted broadly, to include any difference of opinion concerning any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure which (if not resolved to the satisfaction of the former accountant) would have caused it to make reference to the subject matter of the disagreement in connection with its report."
+    },
+    {
+      "citation": "§ 229.1402",
+      "text": "If disclosure regarding foreign activities is required pursuant to Item 1401(d) of this subpart, the information required by paragraphs (a), (b) and (c) of this section must be further segregated between domestic and foreign activities for each significant category of assets and liabilities disclosed pursuant to paragraph (a)."
+    }
+  ],
+  "confluenceContentId": "5855445568",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

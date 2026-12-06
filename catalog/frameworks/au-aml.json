@@ -1,0 +1,17 @@
+{
+  "frameworkId": "au-aml",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.au/C2006A00169/latest/text",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.au/C2006A00169/latest/text",
+  "excerpts": [],
+  "confluenceContentId": "5855806180",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

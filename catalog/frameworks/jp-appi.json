@@ -1,0 +1,22 @@
+{
+  "frameworkId": "jp-appi",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ppc.go.jp/en/legal/",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.ppc.go.jp/files/pdf/Act_on_the_Protection_of_Personal_Information.pdf",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856166540",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

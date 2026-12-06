@@ -1,0 +1,17 @@
+{
+  "frameworkId": "my-csa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.nacsa.gov.my/",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856362925",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

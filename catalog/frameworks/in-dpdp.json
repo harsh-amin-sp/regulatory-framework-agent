@@ -1,0 +1,26 @@
+{
+  "frameworkId": "in-dpdp",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+  "excerpts": [
+    {
+      "citation": "Background",
+      "text": "Explanation.—For the purpose of this sub-section, the expression “consent of the parent” includes the consent of lawful guardian, wherever applicable."
+    },
+    {
+      "citation": "24 of 1997.",
+      "text": "X, an individual, while blogging her views, has publicly made available her personal data on social media."
+    }
+  ],
+  "confluenceContentId": "5856100901",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

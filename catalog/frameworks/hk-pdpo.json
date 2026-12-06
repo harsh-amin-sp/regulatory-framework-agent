@@ -1,0 +1,17 @@
+{
+  "frameworkId": "hk-pdpo",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.elegislation.gov.hk/hk/cap486",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856362955",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,17 @@
+{
+  "frameworkId": "cn-csl",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.gov.cn/xinwen/2016-11/07/content_5129723.htm",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856624710",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,17 @@
+{
+  "frameworkId": "br-bcb",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.bcb.gov.br/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856002624",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

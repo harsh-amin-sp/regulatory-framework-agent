@@ -1,0 +1,17 @@
+{
+  "frameworkId": "sg-pdpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856068192",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

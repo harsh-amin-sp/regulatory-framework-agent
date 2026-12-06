@@ -1,0 +1,38 @@
+{
+  "frameworkId": "eu-mifid2",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0065",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0065",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Background",
+      "text": "(12) The purpose of this Directive is to cover undertakings the regular occupation or business of which is to provide investment services and/or perform investment activities on a professional basis."
+    },
+    {
+      "citation": "Article 9",
+      "text": "Member States shall ensure that the management body of an investment firm defines, oversees and is accountable for the implementation of the governance arrangements that ensure effective and prudent management of the investment firm including the segregation of duties in the investment firm and the prevention of conflicts of interest, and in a manner that promotes the integrity of the market and the interest of clients."
+    },
+    {
+      "citation": "Article 45",
+      "text": "Member States shall ensure that the management body of a market operator defines and oversees the implementation of the governance arrangements that ensure effective and prudent management of an organisation, including the segregation of duties in the organisation and the prevention of conflicts of interest, and in a manner that promotes the integrity of the market."
+    },
+    {
+      "citation": "Article 63",
+      "text": "Member States shall ensure that the management body of a data reporting services provider defines and oversees the implementation of the governance arrangements that ensure effective and prudent management of an organisation including the segregation of duties in the organisation and the prevention of conflicts of interest, and in a manner that promotes the integrity of the market and the interest of its clients."
+    }
+  ],
+  "confluenceContentId": "5856035851",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

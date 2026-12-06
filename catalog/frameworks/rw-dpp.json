@@ -1,0 +1,22 @@
+{
+  "frameworkId": "rw-dpp",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.risa.gov.rw/",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.risa.gov.rw/fileadmin/user_upload/RISA/Publications/3.Orders/Rwanda_Information_Society_Authority_Organizational_Structure_2024.pdf",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856526412",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

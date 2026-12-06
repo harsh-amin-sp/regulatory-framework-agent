@@ -1,0 +1,17 @@
+{
+  "frameworkId": "sa-nca",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://nca.gov.sa/en/ecc/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855838955",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

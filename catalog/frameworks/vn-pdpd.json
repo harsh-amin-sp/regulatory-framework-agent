@@ -1,0 +1,17 @@
+{
+  "frameworkId": "vn-pdpd",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://vanban.chinhphu.vn/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://vanban.chinhphu.vn/",
+  "excerpts": [],
+  "confluenceContentId": "5855511278",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,32 @@
+{
+  "frameworkId": "eu-nis2",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32022L2555.ENG",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022L2555",
+      "tier": "official-summary",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856493726",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

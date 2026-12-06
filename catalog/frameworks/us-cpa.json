@@ -1,0 +1,17 @@
+{
+  "frameworkId": "us-cpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://leg.colorado.gov/agencies/office-legislative-legal-services/colorado-privacy-act",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856591937",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

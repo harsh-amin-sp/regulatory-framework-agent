@@ -1,0 +1,17 @@
+{
+  "frameworkId": "uk-dspt",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.dsptoolkit.nhs.uk/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856526363",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,17 @@
+{
+  "frameworkId": "au-cps234",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.apra.gov.au/information-security",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856591907",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

@@ -1,0 +1,39 @@
+{
+  "frameworkId": "us-dfars",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-48/chapter-2/subchapter-H/part-252/section-252.204-7012",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-19/title-48.xml?part=252",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-19/title-48.xml?part=252",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Department of Health and Human Services"
+    },
+    {
+      "citation": "Background",
+      "text": "For purpose of this price revision, the proportion of the contract unit price attributable to costs of labor not otherwise included in the price of the steel item identified under the base steel index definition in paragraph (a) shall be ______ percent, and the proportion of the contract unit price attributable to the cost of steel shall be ______ percent."
+    },
+    {
+      "citation": "56 FR 36479, July 31, 1991, unless otherwise noted.",
+      "text": "Control of Government Personnel Work Product (APR 1992) The Contractor's procedures for protecting against unauthorized disclosure of information shall not require Department of Defense employees or members of the Armed Forces to relinquish control of their work products, whether classified or not, to the contractor."
+    },
+    {
+      "citation": "4 Corporation, individual, or other person, as appropriate.",
+      "text": "Even though the progress payments clause is included in the contract, the clause shall be inoperative during any time the contractor's accounting system and controls are determined by the Government to be inadequate for segregation and accumulation of contract costs."
+    }
+  ],
+  "confluenceContentId": "5856068142",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

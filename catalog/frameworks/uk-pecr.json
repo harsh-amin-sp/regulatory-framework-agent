@@ -1,0 +1,37 @@
+{
+  "frameworkId": "uk-pecr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2003/2426",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2003/2426/enacted/data.htm",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2003/2426/made/data.htm",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2003/2426/data.xml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/uksi/2003/2426",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    }
+  ],
+  "confluenceContentId": "5856362875",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

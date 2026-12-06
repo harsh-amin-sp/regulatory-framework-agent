@@ -1,0 +1,22 @@
+{
+  "frameworkId": "in-rbi-it",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12569",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12569",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Reserve Bank of India"
+    }
+  ],
+  "confluenceContentId": "5855478222",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

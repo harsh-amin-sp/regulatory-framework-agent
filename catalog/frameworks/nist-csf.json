@@ -1,0 +1,31 @@
+{
+  "frameworkId": "nist-csf",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.nist.gov/cyberframework",
+      "tier": "official-text",
+      "opened": true
+    },
+    {
+      "url": "https://doi.org/10.6028/NIST.CSWP.29",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://doi.org/10.6028/NIST.CSWP.29",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "National Institute of Standards and Technology"
+    },
+    {
+      "citation": "[INFO GAP]",
+      "text": "Outcomes covered by this Function include identity management, authentication, and access control; awareness and training; data security;"
+    }
+  ],
+  "confluenceContentId": "5856591947",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

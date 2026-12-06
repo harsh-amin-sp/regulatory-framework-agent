@@ -1,0 +1,22 @@
+{
+  "frameworkId": "za-fs-cyber",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.fsca.co.za/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.fsca.co.za/",
+  "excerpts": [
+    {
+      "citation": "Background",
+      "text": "The purpose of this retirement funds statistical report is to provide stakeholders with an overview of the aggregate data for the retirement funds industry as well as focusing on a few key trends and benchmarks."
+    }
+  ],
+  "confluenceContentId": "5856002741",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

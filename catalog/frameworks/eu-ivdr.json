@@ -1,0 +1,42 @@
+{
+  "frameworkId": "eu-ivdr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0746",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0746",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Background",
+      "text": "(26) For the purpose of this Regulation, the activities of distributors should be deemed to include acquisition, holding and supplying of devices."
+    },
+    {
+      "citation": "Article 13",
+      "text": "Importers, upon request by a competent authority of the Member State in which the importer has its registered place of business, shall provide samples of the device free of charge or, where that is impracticable, grant access to the device."
+    },
+    {
+      "citation": "Article 14",
+      "text": "Distributors, upon request by a competent authority, shall provide free samples of the device or, where that is impracticable, grant access to the device."
+    },
+    {
+      "citation": "Article 68",
+      "text": "Appropriate technical and organisational measures shall be implemented to protect information and personal data processed against unauthorised or unlawful access, disclosure, dissemination, alteration, or destruction or accidental loss, in particular where the processing involves transmission over a network."
+    },
+    {
+      "citation": "Article 110",
+      "text": "Manufacturers shall set out minimum requirements concerning hardware, IT networks characteristics and IT security measures, including protection against unauthorised access, necessary to run the software as intended."
+    }
+  ],
+  "confluenceContentId": "5856624700",
+  "versionMessage": "official-text 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

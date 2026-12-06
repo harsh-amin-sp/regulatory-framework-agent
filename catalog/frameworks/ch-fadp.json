@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ch-fadp",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.fedlex.admin.ch/eli/cc/2022/491/en",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856002731",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

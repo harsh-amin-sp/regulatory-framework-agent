@@ -1,0 +1,17 @@
+{
+  "frameworkId": "in-it",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.meity.gov.in/content/information-technology-act-2000",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856559139",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}

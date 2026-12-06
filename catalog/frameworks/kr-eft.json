@@ -1,0 +1,17 @@
+{
+  "frameworkId": "kr-eft",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://elaw.klri.re.kr/eng_service/main.do",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855511220",
+  "versionMessage": "verification-pending 2026-12-06",
+  "updatedAt": "2026-12-06"
+}
