@@ -1,0 +1,47 @@
+{
+  "frameworkId": "au-aml",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.au/C2006A00169/latest/text",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2006A00169/2026-11-27/2026-11-27/text/original/epub/OEBPS/document_1/document_1.html",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.au/C2006A00169/2026-11-27/2026-11-27/text/original/epub/OEBPS/document_1/document_1.html",
+  "excerpts": [
+    {
+      "citation": "Opened page",
+      "text": "Civil penalty (4) Subsections (1), (2) and (3) are civil penalty provisions. 35G Access to verification information A credit reporting body or a reporting entity in possession or control of personal information, or other information of a kind referred to in subsection 35E(1), that relates to a verification request or an assessment in relation to an individual must take reasonable steps to ensure that the individual can obtain access to the information. 35H Unauthorised access to verification information—offence (1) A person commits an offence if: (a) the person obtains access to information;"
+    },
+    {
+      "citation": "Section 43",
+      "text": "(3) A report under subsection (2) must: (a) be in the approved form; and (aa) if the reporting entity reasonably believes that information required to be contained in the report about the transaction is privileged from being given on the ground of legal professional privilege—be accompanied by an LPP form in relation to the information; and (b) contain such information relating to the transaction as is specified in the AML/CTF Rules."
+    },
+    {
+      "citation": "Section 137",
+      "text": "Legal professional privilege (6A) If: (a) a person is given a notice under subsection (2) in relation to information or a document; and (b) the person reasonably believes that the information or document is privileged from being given or produced on the ground of legal professional privilege; the person must give the AUSTRAC CEO an LPP form in relation to the information or document within the period specified in the notice."
+    },
+    {
+      "citation": "Section 145",
+      "text": "(2) The AUSTRAC CEO must not appoint a person to be an authorised officer unless the person satisfies the conditions (if any) specified in the regulations."
+    },
+    {
+      "citation": "Section 145",
+      "text": "(3) In exercising powers or performing functions as an authorised officer, an authorised officer must comply with any directions of the AUSTRAC CEO. 146 Identity cards (1) The AUSTRAC CEO must issue an identity card to an authorised officer."
+    },
+    {
+      "citation": "Section 146",
+      "text": "(2) The identity card must (a) be in a form approved in writing by the AUSTRAC CEO; and (b) contain a recent photograph of the authorised officer."
+    }
+  ],
+  "confluenceContentId": "5855806180",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

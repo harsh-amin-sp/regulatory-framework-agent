@@ -1,0 +1,46 @@
+{
+  "frameworkId": "us-hipaa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Department of Health and Human Services"
+    },
+    {
+      "citation": "§ 164.316",
+      "text": "( 3 ) When a standard adopted in § 164.308 , § 164.310 , § 164.312 , § 164.314 , or § 164.316 includes addressable implementation specifications, a covered entity or business associate must— ( i ) Assess whether each implementation specification is a reasonable and appropriate safeguard in its environment, when analyzed with reference to the likely contribution to protecting electronic protected health information;"
+    },
+    {
+      "citation": "Opened page",
+      "text": "A covered entity or business associate must review and modify the security measures implemented under this subpart as needed to continue provision of reasonable and appropriate protection of electronic protected health information, and update documentation of such security measures in accordance with § 164.316(b)(2)(iii) . [ 68 FR 8376 , Feb. 20, 2003; 68 FR 17153 , Apr. 8, 2003; 78 FR 5693 , Jan. 25, 2013] § 164.308 Administrative safeguards."
+    },
+    {
+      "citation": "Opened page",
+      "text": "If a health care clearinghouse is part of a larger organization, the clearinghouse must implement policies and procedures that protect the electronic protected health information of the clearinghouse from unauthorized access by the larger organization."
+    },
+    {
+      "citation": "§ 164.312",
+      "text": "A covered entity or business associate must, in accordance with § 164.306 : ( a ) ( 1 ) Standard: Access control."
+    },
+    {
+      "citation": "§ 164.308",
+      "text": "Except when the only electronic protected health information disclosed to a plan sponsor is disclosed pursuant to § 164.504(f)(1)(ii) or (iii) , or as authorized under § 164.508 , a group health plan must ensure that its plan documents provide that the plan sponsor will reasonably and appropriately safeguard electronic protected health information created, received, maintained, or transmitted to or by the plan sponsor on behalf of the group health plan."
+    },
+    {
+      "citation": "§ 164.508",
+      "text": "The plan documents of the group health plan must be amended to incorporate provisions to require the plan sponsor to— ( i ) Implement administrative, physical, and technical safeguards that reasonably and appropriately protect the confidentiality, integrity, and availability of the electronic protected health information that it creates, receives, maintains, or transmits on behalf of the group health plan;"
+    }
+  ],
+  "confluenceContentId": "5856068152",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

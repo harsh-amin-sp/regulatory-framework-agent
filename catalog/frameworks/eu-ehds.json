@@ -1,0 +1,50 @@
+{
+  "frameworkId": "eu-ehds",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0327",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0327",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Objective",
+      "text": "This Regulation lays down the necessary conditions and safeguards for the processing of electronic health data in electronic health data access services, such as electronic identification of natural persons accessing such services."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Member States shall establish the rules and specific safeguards regarding such restriction mechanisms."
+    },
+    {
+      "citation": "Article 10",
+      "text": "If a Member State provides for a right referred to in paragraph 1 of this Article, it shall establish the rules and specific safeguards regarding the opt-out mechanism."
+    },
+    {
+      "citation": "Article 16",
+      "text": "The Commission shall, by means of implementing acts, determine the requirements for the interoperable, cross-border identification and authentication mechanism for natural persons and health professionals, in accordance with Regulation (EU) No 910/2014."
+    },
+    {
+      "citation": "Article 25",
+      "text": "EHR systems shall include a European interoperability software component for EHR systems and a European logging software component for EHR systems (the ‘harmonised software components of EHR systems’), in accordance with the provisions laid down in this Chapter. 2."
+    },
+    {
+      "citation": "Article 73",
+      "text": "In particular, the secure processing environment shall comply with the following security measures: (a) the restriction of access to the secure processing environment to authorised natural persons listed in the data permit issued pursuant to Article 68; (b) the minimisation of the risk of the unauthorised reading, copying, modification or removal of electronic health data hosted in the secure processing environment through state-of-the-art technical and organisational measures;"
+    },
+    {
+      "citation": "Article 96",
+      "text": "In addition to its role in making available electronic health data held by Union institutions, bodies, offices or agencies, in accordance with Article 55, Article 56 and Article 75(2), and its tasks under Chapter III, in particular Article 40, the Commission shall develop, maintain, host and operate the infrastructures and central services required to support the functioning of the EHDS, for all relevant connected entities, by means of: (a) an interoperable, cross-border identification and authentication mechanism for natural persons and health professionals, in accordance with Article 16(3) and (4);"
+    }
+  ],
+  "confluenceContentId": "5856493698",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

@@ -1,0 +1,50 @@
+{
+  "frameworkId": "eu-cra",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Objective",
+      "text": "For example, this Regulation sets out categories of important products with digital elements which are defined by their core functionality as firewalls or intrusion detection or prevention systems in class II."
+    },
+    {
+      "citation": "Article 18",
+      "text": "The obligations laid down in Article 13(1) to (11), Article 13(12), first subparagraph, and Article 13(14) shall not form part of the authorised representative’s mandate. 3."
+    },
+    {
+      "citation": "Article 18",
+      "text": "An authorised representative shall perform the tasks specified in the mandate received from the manufacturer."
+    },
+    {
+      "citation": "Article 35",
+      "text": "Member States shall notify the Commission and the other Member States of bodies authorised to carry out conformity assessments in accordance with this Regulation. 2."
+    },
+    {
+      "citation": "Article 37",
+      "text": "A notifying authority shall be organised and shall function so as to safeguard the objectivity and impartiality of its activities. 3."
+    },
+    {
+      "citation": "Opened page",
+      "text": "A notifying authority shall safeguard the confidentiality of the information it obtains. 6."
+    },
+    {
+      "citation": "Article 63",
+      "text": "All parties involved in the application of this Regulation shall respect the confidentiality of information and data obtained in carrying out their tasks and activities in such a manner as to protect, in particular: (a) intellectual property rights and confidential business information or trade secrets of a natural or legal person, including source code, except the cases referred to in Article 5 of Directive (EU) 2016/943 of the European Parliament and of the Council ( 37 ) ;"
+    }
+  ],
+  "confluenceContentId": "5855674992",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

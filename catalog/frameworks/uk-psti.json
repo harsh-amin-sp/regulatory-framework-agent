@@ -1,0 +1,30 @@
+{
+  "frameworkId": "uk-psti",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2022/46",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/ukpga/2022/46",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "present Parliament assembled"
+    },
+    {
+      "citation": "Opened page",
+      "text": "(2) The authorised representative must contact the manufacturer about the compliance failure (or potential compliance failure) as soon as possible."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(3) The authorised representative must notify the enforcement authority of the compliance failure (or potential compliance failure) as soon as possible after the authorised representative has contacted (or attempted to contact) the manufacturer in accordance with subsection (2)."
+    }
+  ],
+  "confluenceContentId": "5856362895",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

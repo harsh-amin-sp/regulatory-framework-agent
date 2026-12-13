@@ -1,0 +1,34 @@
+{
+  "frameworkId": "tw-pdpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=I0050021",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=I0050021",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Personal Data Protection Commission"
+    },
+    {
+      "citation": "Opened page",
+      "text": "Personnel participating in audits pursuant to the preceding article and this article shall bear a duty of confidentiality regarding any information learned or received in the course of performing such audits."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Except where confidentiality is required by law, the government agency and its relevant personnel shall cooperate with the inspections."
+    },
+    {
+      "citation": "Article 51",
+      "text": "Article 50 The representative, manager, or any other authorized representative of a non-government agency shall be fined the same amount imposed on the non-government agency for a violation of any of the preceding three articles, unless said person proves that he/she has exercised due care to prevent such violation."
+    }
+  ],
+  "confluenceContentId": "5855740516",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

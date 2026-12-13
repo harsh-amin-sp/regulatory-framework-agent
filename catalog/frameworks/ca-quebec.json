@@ -1,0 +1,26 @@
+{
+  "frameworkId": "ca-quebec",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1",
+  "excerpts": [
+    {
+      "citation": "Opened page",
+      "text": "Any person carrying on an enterprise who has cause to believe that a confidentiality incident involving personal information the person holds has occurred must take reasonable measures to reduce the risk of injury and to prevent new incidents of the same nature."
+    },
+    {
+      "citation": "Opened page",
+      "text": "In assessing the risk of injury to a person whose personal information is concerned by a confidentiality incident, a person carrying on an enterprise must consider, in particular, the sensitivity of the information concerned, the anticipated consequences of its use and the likelihood that such information will be used for injurious purposes."
+    }
+  ],
+  "confluenceContentId": "5855838913",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

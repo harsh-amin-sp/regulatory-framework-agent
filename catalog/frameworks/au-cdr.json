@@ -1,0 +1,35 @@
+{
+  "frameworkId": "au-cdr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.au/C2010A00051/latest/text",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2010A00051/2010-11-01/2010-11-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.au/C2010A00051/2010-11-01/2010-11-01/text/original/epub/OEBPS/document_1/document_1.html",
+  "excerpts": [
+    {
+      "citation": "Objective",
+      "text": "3 Part II Repeal the Part, substitute: Part II — Information publication scheme Division 1 — Guide to this Part 7A Information publication scheme—guide This Part establishes an information publication scheme for agencies."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(4) The authorised person must leave the premises if the consenting person asks the authorised person to do so."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(2) If this subsection applies, the authorised person must not enter, or carry on an investigation, unless: (a) the Minister administering that Act, or another Minister acting for and on behalf of the Minister, has, in writing, approved the entry or carrying on of the investigation; and (b) the authorised person complies with any conditions specified in the approval."
+    }
+  ],
+  "confluenceContentId": "5855806190",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

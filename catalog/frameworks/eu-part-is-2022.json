@@ -1,0 +1,39 @@
+{
+  "frameworkId": "eu-part-is-2022",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1645",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32022R1645.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/celex/32022R1645.ENG",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Objective",
+      "text": "100 Scope This Part establishes the requirements to be met by the organisations referred to in Article 2 of this Regulation."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Article 3 Definitions For the purpose of this Regulation, the following definitions shall apply: (1) ‘information security’ means the preservation of confidentiality, integrity, authenticity and availability of network and information systems; (2) ‘information security event’ means an identified occurrence of a system, service or network state indicating a possible breach of the information security policy or failure of information security controls, or a previously unknown situation that can be relevant for information security;"
+    },
+    {
+      "citation": "Opened page",
+      "text": "(b) As part of its management system, the aerodrome operator shall establish a security management system to ensure the security of operational data it receives, or produces, or otherwise employs, so that access to that operational data is restricted only to those authorised."
+    }
+  ],
+  "confluenceContentId": "5855675041",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

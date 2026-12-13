@@ -1,0 +1,30 @@
+{
+  "frameworkId": "uk-osa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/50",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/ukpga/2023/50",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "present Parliament assembled"
+    },
+    {
+      "citation": "Opened page",
+      "text": "(3) Before exercising a power of entry under this paragraph, an authorised person must, if requested to do so by a person on the premises— (a) produce evidence of the authorised person’s identity, and (b) outline the purpose for which the power is exercised."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(2) If neither the occupier nor any other person appearing to the authorised person to be in charge of the premises is present, the authorised person must leave a copy of the warrant in a prominent place on the premises.."
+    }
+  ],
+  "confluenceContentId": "5856035774",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

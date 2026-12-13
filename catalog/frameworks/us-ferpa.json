@@ -1,0 +1,46 @@
+{
+  "frameworkId": "us-ferpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99",
+  "excerpts": [
+    {
+      "citation": "Objective",
+      "text": "2 What is the purpose of these regulations? The purpose of this part is to set out requirements for the protection of privacy of parents and students under section 444 of the General Education Provisions Act, as amended."
+    },
+    {
+      "citation": "§ 99.7",
+      "text": "( 2 ) The notice must inform parents or eligible students that they have the right to— ( i ) Inspect and review the student's education records; ( ii ) Seek amendment of the student's education records that the parent or eligible student believes to be inaccurate, misleading, or otherwise in violation of the student's privacy rights; ( iii ) Consent to disclosures of personally identifiable information contained in the student's education records, except to the extent that the Act and § 99.31 authorize disclosure without consent;"
+    },
+    {
+      "citation": "§ 99.36",
+      "text": "( b ) ( 1 ) Except as provided in paragraph (b)(2) of this section, if an educational agency or institution discloses personally identifiable information from education records with the understanding authorized under § 99.33(b) , the record of the disclosure required under this section must include: ( i ) The names of the additional parties to which the receiving party may disclose the information on behalf of the educational agency or institution;"
+    },
+    {
+      "citation": "Opened page",
+      "text": "( 3 ) The State or local educational authority or agency headed by an official listed in § 99.31(a)(3) must use a written agreement to designate any authorized representative, other than an employee."
+    },
+    {
+      "citation": "§ 99.31",
+      "text": "The written agreement must— ( i ) Designate the individual or entity as an authorized representative; ( ii ) Specify— ( A ) The personally identifiable information from education records to be disclosed; ( B ) That the purpose for which the personally identifiable information from education records is disclosed to the authorized representative is to carry out an audit or evaluation of Federal- or State-supported education programs, or to enforce or to comply with Federal legal requirements that relate to those programs;"
+    },
+    {
+      "citation": "§ 99.31",
+      "text": "and ( C ) A description of the activity with sufficient specificity to make clear that the work falls within the exception of § 99.31(a)(3) , including a description of how the personally identifiable information from education records will be used; ( iii ) Require the authorized representative to destroy personally identifiable information from education records when the information is no longer needed for the purpose specified; ( iv ) Specify the time period in which the information must be destroyed;"
+    },
+    {
+      "citation": "Opened page",
+      "text": "( b ) Information that is collected under paragraph (a) of this section must— ( 1 ) Be protected in a manner that does not permit personal identification of individuals by anyone other than the State or local educational authority or agency headed by an official listed in § 99.31(a)(3) and their authorized representatives, except that the State or local educational authority or agency headed by an official listed in § 99.31(a)(3) may make further disclosures of personally identifiable information from education records on behalf of the educational agency or institution in accordance with the requirements of § 99.33(b) ;"
+    }
+  ],
+  "confluenceContentId": "5855511249",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

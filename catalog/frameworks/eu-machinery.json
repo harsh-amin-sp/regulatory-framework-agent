@@ -1,0 +1,46 @@
+{
+  "frameworkId": "eu-machinery",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1230",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1230",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Article 12",
+      "text": "The obligations laid down in Article 10(1) and Article 11(1) and the obligation to draw up the technical documentation set out in Annex IV shall not form part of the authorised representative’s mandate. 2."
+    },
+    {
+      "citation": "Article 12",
+      "text": "An authorised representative shall perform the tasks specified in the mandate received from the manufacturer."
+    },
+    {
+      "citation": "Article 28",
+      "text": "A notifying authority shall be organised and operated so as to safeguard the objectivity and impartiality of its activities. 3."
+    },
+    {
+      "citation": "Opened page",
+      "text": "A notifying authority shall safeguard the confidentiality of the information it obtains. 6."
+    },
+    {
+      "citation": "Article 49",
+      "text": "All parties shall respect the confidentiality of the following information and data obtained in carrying out their tasks in accordance with this Regulation: (a) personal data; (b) commercially confidential information and trade secrets of a natural or legal person, including intellectual property rights, unless disclosure is in the public interest. 2."
+    },
+    {
+      "citation": "Opened page",
+      "text": "The device shall: (a) have clearly identifiable, clearly visible and quickly accessible control devices; (b) stop the hazardous process as quickly as possible, without creating additional risks; (c) where necessary, trigger or permit the triggering of certain safeguard movements."
+    }
+  ],
+  "confluenceContentId": "5856526422",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

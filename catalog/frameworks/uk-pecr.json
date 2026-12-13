@@ -1,0 +1,30 @@
+{
+  "frameworkId": "uk-pecr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2003/2426",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/uksi/2003/2426",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Secretary of State"
+    },
+    {
+      "citation": "Opened page",
+      "text": "(3) Where, notwithstanding the taking of measures as required by paragraph (1), there remains a significant risk to the security of the public electronic communications service, the service provider shall inform the subscribers concerned of— (a) the nature of that risk; (b) any appropriate measures that the subscriber may take to safeguard against that risk; and (c) the likely costs to the subscriber involved in the taking of such measures."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(4) For the purposes of paragraph (1), a measure shall only be taken to be appropriate if, having regard to— (a) the state of technological developments, and (b) the cost of implementing it, it is proportionate to the risks against which it would safeguard."
+    }
+  ],
+  "confluenceContentId": "5856362875",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

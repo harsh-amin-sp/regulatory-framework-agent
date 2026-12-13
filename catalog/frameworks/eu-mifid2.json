@@ -1,0 +1,55 @@
+{
+  "frameworkId": "eu-mifid2",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0065",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32014L0065.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/celex/32014L0065.ENG",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "EUROPEAN PARLIAMENT AND OF THE COUNCIL"
+    },
+    {
+      "citation": "Objective",
+      "text": "ANNEX II PROFESSIONAL CLIENTS FOR THE PURPOSE OF THIS DIRECTIVE Professional client is a client who possesses the experience, knowledge and expertise to make its own investment decisions and properly assess the risks that it incurs."
+    },
+    {
+      "citation": "Article 9",
+      "text": "The following provisions shall also apply to investment firms and to credit institutions authorised under Directive 2013/36/EU when selling or advising clients in relation to structured deposits: (a) Article 9(3), Article 14, and Article 16(2), (3) and (6); (b) Articles 23 to 26, Article 28 and Article 29, excluding the second subparagraph of paragraph 2 thereof, and Article 30; and (c) Articles 67 to 75. 5."
+    },
+    {
+      "citation": "Article 9",
+      "text": "Article 17(1) to (6) shall also apply to members or participants of regulated markets and MTFs who are not required to be authorised under this Directive pursuant to points (a), (e), (i) and (j) of Article 2(1). 6."
+    },
+    {
+      "citation": "Article 5",
+      "text": "Each Member State shall require that the provision of investment services and/or the performance of investment activities as a regular occupation or business on a professional basis be subject to prior authorisation in accordance with this Chapter."
+    },
+    {
+      "citation": "Article 5",
+      "text": "Such authorisation shall be granted by the home Member State competent authority designated in accordance with Article 67. 2."
+    },
+    {
+      "citation": "Opened page",
+      "text": "An investment firm shall have sound administrative and accounting procedures, internal control mechanisms, effective procedures for risk assessment, and effective control and safeguard arrangements for information processing systems."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Without prejudice to the ability of competent authorities to require access to communications in accordance with this Directive and Regulation (EU) No 600/2014, an investment firm shall have sound security mechanisms in place to guarantee the security and authentication of the means of transfer of information, minimise the risk of data corruption and unauthorised access and to prevent information leakage maintaining the confidentiality of the data at all times. 6."
+    }
+  ],
+  "confluenceContentId": "5856035851",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

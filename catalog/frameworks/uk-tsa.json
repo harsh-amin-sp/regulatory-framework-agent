@@ -1,0 +1,30 @@
+{
+  "frameworkId": "uk-tsa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2021/31",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/ukpga/2021/31",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "present Parliament assembled"
+    },
+    {
+      "citation": "Opened page",
+      "text": "(2) For sections 105A to 105D substitute— “ 105A Duty to take security measures (1) The provider of a public electronic communications network or a public electronic communications service must take such measures as are appropriate and proportionate for the purposes of— (a) identifying the risks of security compromises occurring; (b) reducing the risks of security compromises occurring; and (c) preparing for the occurrence of security compromises."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(c) withdraw a code of practice issued under this section. 105F Issuing codes of practice about security measures (1) Before issuing a code of practice under section 105E the Secretary of State— (a) must publish a draft of— (i) the code; or (ii) where relevant, the revisions of the existing code; (b) must consult the following about the draft— (i) OFCOM; (ii) providers of public electronic communications networks to whom the draft would apply; (iii) providers of public electronic communications services to whom the draft would apply;"
+    }
+  ],
+  "confluenceContentId": "5856002644",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

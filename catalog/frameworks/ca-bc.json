@@ -1,0 +1,30 @@
+{
+  "frameworkId": "ca-bc",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+  "excerpts": [
+    {
+      "citation": "Objective",
+      "text": "Purpose 2 The purpose of this Act is to govern the collection, use and disclosure of personal information by organizations in a manner that recognizes both the right of individuals to protect their personal information and the need of organizations to collect, use or disclose personal information for purposes that a reasonable person would consider appropriate in the circumstances."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Protection of personal information 34 An organization must protect personal information in its custody or under its control by making reasonable security arrangements to prevent unauthorized access, collection, use, disclosure, copying, modification or disposal or similar risks."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(2) If the inquiry is into a decision of an organization to give or to refuse to give access to all or part of an individual's personal information, the commissioner must, by order, do one of the following: (a) require the organization (i) to give the individual access to all or part of his or her personal information under the control of the organization, (ii) to disclose to the individual the ways in which the personal information has been used, (iii) to disclose to the individual names of the individuals and organizations to whom the personal information has been disclosed by the organization, or (iv) if the organization is a credit reporting agency, to disclose to the individual the names of the sources from which it received personal information about the individual, if the commissioner determines that the organization is not authorized or required to refuse access by the individual to the personal information;"
+    }
+  ],
+  "confluenceContentId": "5856002664",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}
