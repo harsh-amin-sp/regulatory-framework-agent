@@ -1,0 +1,50 @@
+{
+  "frameworkId": "eu-eecc",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018L1972",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018L1972",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Objective",
+      "text": "This Directive establishes a harmonised framework for the regulation of electronic communications networks, electronic communications services, associated facilities and associated services, and certain aspects of terminal equipment."
+    },
+    {
+      "citation": "Article 94",
+      "text": "Specific obligations which may be imposed on undertakings providing electronic communications networks and services under Article 61(1) and (5) and Articles 62, 68 and 83 or on those designated to provide universal service under this Directive shall be legally separate from the rights and obligations under the general authorisation."
+    },
+    {
+      "citation": "Article 94",
+      "text": "In order to achieve transparency, the criteria and procedures for imposing such specific obligations on individual undertakings shall be referred to in the general authorisation. 3."
+    },
+    {
+      "citation": "Article 15",
+      "text": "Undertakings subject to the general authorisation pursuant to Article 12, shall have the right to: (a) provide electronic communications networks and services; (b) have their application for the necessary rights to install facilities considered in accordance with Article 43; (c) use, subject to Articles 13, 46 and 55, radio spectrum in relation to electronic communications networks and services; (d) have their application for the necessary rights of use for numbering resources considered in accordance with Article 94. 2."
+    },
+    {
+      "citation": "Article 16",
+      "text": "Any administrative charges imposed on undertakings providing electronic communications networks or services under the general authorisation or to which a right of use has been granted shall: (a) cover, in total, only the administrative costs incurred in the management, control and enforcement of the general authorisation system and of the rights of use and of specific obligations as referred to in Article 13(2), which may include costs for international cooperation, harmonisation and standardisation, market analysis, monitoring compliance and other market control, as well as regulatory work involving preparation and enforcement of secondary legislation and administrative decisions, such as decisions on access and interconnection;"
+    },
+    {
+      "citation": "Article 40",
+      "text": "In particular, measures, including encryption where appropriate, shall be taken to prevent and minimise the impact of security incidents on users and on other networks and services."
+    },
+    {
+      "citation": "Article 81",
+      "text": "The national regulatory authority shall ensure that the decommissioning or replacement process includes a transparent timetable and conditions, including an appropriate notice period for transition, and establishes the availability of alternative products of at least comparable quality providing access to the upgraded network infrastructure substituting the replaced elements if necessary to safeguard competition and the rights of end-users."
+    }
+  ],
+  "confluenceContentId": "5856166560",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

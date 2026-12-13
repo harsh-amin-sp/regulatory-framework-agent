@@ -1,0 +1,27 @@
+{
+  "frameworkId": "eu-nccs",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1366",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32024R1366.ENG",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024R1366",
+      "tier": "official-summary",
+      "opened": false
+    }
+  ],
+  "openedTier": "verification-pending",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856362945",
+  "versionMessage": "verification-pending 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

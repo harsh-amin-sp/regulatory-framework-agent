@@ -1,0 +1,46 @@
+{
+  "frameworkId": "eu-eprivacy",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Opened page",
+      "text": "Such measures must be appropriate, strictly proportionate to the intended purpose and necessary within a democratic society and should be subject to adequate safeguards in accordance with the European Convention for the Protection of Human Rights and Fundamental Freedoms."
+    },
+    {
+      "citation": "Article 4",
+      "text": "The provider of a publicly available electronic communications service must take appropriate technical and organisational measures to safeguard security of its services, if necessary in conjunction with the provider of the public communications network with respect to network security."
+    },
+    {
+      "citation": "Article 5",
+      "text": "Member States shall ensure the confidentiality of communications and the related traffic data by means of a public communications network and publicly available electronic communications services, through national legislation."
+    },
+    {
+      "citation": "Article 5",
+      "text": "In particular, they shall prohibit listening, tapping, storage or other kinds of interception or surveillance of communications and the related traffic data by persons other than users, without the consent of the users concerned, except when legally authorised to do so in accordance with Article 15(1)."
+    },
+    {
+      "citation": "Article 15",
+      "text": "This paragraph shall not prevent technical storage which is necessary for the conveyance of a communication without prejudice to the principle of confidentiality. 2."
+    },
+    {
+      "citation": "Article 15",
+      "text": "Paragraph 1 shall not affect any legally authorised recording of communications and the related traffic data when carried out in the course of lawful business practice for the purpose of providing evidence of a commercial transaction or of any other business communication. 3."
+    }
+  ],
+  "confluenceContentId": "5856395578",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

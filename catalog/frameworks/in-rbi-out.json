@@ -1,0 +1,30 @@
+{
+  "frameworkId": "in-rbi-out",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+      "tier": "regulator-guidance",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Reserve Bank of India"
+    },
+    {
+      "citation": "Opened page",
+      "text": "(ii) “Material Outsourcing of IT Services” are those which: if disrupted or compromised shall have the potential to significantly impact the RE’s business operations; or may have material impact on the RE’s customers in the event of any unauthorised access, loss or theft of customer information."
+    },
+    {
+      "citation": "Opened page",
+      "text": "In instances where service provider acts as an outsourcing agent for multiple REs, care shall be taken to build adequate safeguards so that there is no combining of information, documents, records and assets 5 ."
+    }
+  ],
+  "confluenceContentId": "5855511200",
+  "versionMessage": "regulator-guidance 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

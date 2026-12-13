@@ -1,0 +1,51 @@
+{
+  "frameworkId": "us-bsa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-10/title-31.xml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-10/title-31.xml",
+  "excerpts": [
+    {
+      "citation": "Objective",
+      "text": "For the purpose of this part— (a) The term Department means the Department of the Treasury and includes the separate statutory agencies thereof."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(b) Employees shall not use government vehicles for unofficial purposes, including to transport unauthorized passengers."
+    },
+    {
+      "citation": "§ 240.4",
+      "text": "Any financial institution that creates a substitute check or electronic check shall prevent unauthorized access to the original or substitute check that was truncated by storing the check, until it is destroyed, in a manner consistent with federal banking agency guidelines for safeguarding customer information. § 240.4 Presentment guarantees."
+    },
+    {
+      "citation": "§ 353.13",
+      "text": "but, notwithstanding any other provision of this section, the right to demand and receive all assets credited to the account of an employee shall not be construed to require the distribution of assets in kind when it would not be possible or practicable to make such a distribution; for example, Series EE bonds may not be reissued in unauthorized denominations."
+    },
+    {
+      "citation": "§ 355.11",
+      "text": "The payee or endorsee must execute an affidavit that there has been a forged or unauthorized endorsement."
+    },
+    {
+      "citation": "§ 360.13",
+      "text": "but, notwithstanding any other provision of this section, the right to demand and receive all assets credited to the account of an employee shall not be construed to require the distribution of assets in kind when it would not be possible or practicable to make such a distribution; for example, Series I bonds may not be reissued in unauthorized denominations."
+    },
+    {
+      "citation": "§ 1010.380",
+      "text": "(2) For purposes of paragraph (f)(1) of this section, unauthorized use shall include accessing information without authorization, and shall include any violation of the requirements described in paragraph (d) of this section in connection with any access. [88 FR 88808, Dec. 22, 2023] § 1010.960 Disclosure."
+    }
+  ],
+  "confluenceContentId": "5855511210",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

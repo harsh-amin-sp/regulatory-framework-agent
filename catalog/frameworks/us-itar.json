@@ -1,0 +1,51 @@
+{
+  "frameworkId": "us-itar",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-M",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-10/title-22.xml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-10/title-22.xml",
+  "excerpts": [
+    {
+      "citation": "Objective",
+      "text": "” It is the purpose of this regulation to specify the officer of the Department of State who shall be responsible for receiving notification of foreign officials under the Act and determining whether persons are “duly notified” to the United States and who shall be responsible for processing official guest designations by the Secretary of State."
+    },
+    {
+      "citation": "§ 9.4",
+      "text": "(1) Top Secret shall be applied to information the unauthorized disclosure of which reasonably could be expected to cause exceptionally grave damage to the national security that the original classification authority is able to identify or describe."
+    },
+    {
+      "citation": "§ 9.4",
+      "text": "(2) Secret shall be applied to information the unauthorized disclosure of which reasonably could be expected to cause serious damage to the national security that the original classification authority is able to identify or describe."
+    },
+    {
+      "citation": "§ 22.2",
+      "text": "Requests by the file subject or the individual's authorized agent for services involving U.S. passport applications and related records, including consular birth, marriage and death records and authentication of other passport file documents, as well as records of births, marriages and deaths within the former Canal Zone of Panama recorded and maintained by the Canal Zone Government from 1904 to September 30, 1979, shall be addressed to Passport Services, Correspondence Branch, Department of State, Washington, D.C. 20524."
+    },
+    {
+      "citation": "§ 40.5",
+      "text": "To protect applicants' privacy, authorized Department personnel must secure all NCIC criminal history records, automated or otherwise, to prevent access by unauthorized persons."
+    },
+    {
+      "citation": "§ 46.3",
+      "text": "The departure from the United States of any alien within one or more of the following categories shall be deemed prejudicial to the interest of the United States: (a) Any alien who is in possession of, and who is believed likely to disclose to unauthorized persons, information concerning the plans, preparations, equipment, or establishments for the national defense and security of the United States."
+    },
+    {
+      "citation": "§ 61.4",
+      "text": "(b) Upon an affirmative determination by the Department that the submitted materials satisfy the Certification and Authentication Criteria set forth in § 502.3 of this part, a Certificate shall be issued."
+    }
+  ],
+  "confluenceContentId": "5856591967",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

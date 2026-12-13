@@ -1,0 +1,47 @@
+{
+  "frameworkId": "au-privacy",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.au/C2004A03712/latest/text",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2004A03712/2026-06-04/2026-06-04/text/original/epub/OEBPS/document_1/document_1.html",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.au/C2004A03712/2026-06-04/2026-06-04/text/original/epub/OEBPS/document_1/document_1.html",
+  "excerpts": [
+    {
+      "citation": "Section 6L",
+      "text": "(2) An individual must not authorise a person under subparagraph (1)(b)(ii) if the person is: (a) a credit provider; or (b) a mortgage insurer; or (c) a trade insurer; or (d) a person who is prevented from being a credit provider by subsection 6G(5) or (6)."
+    },
+    {
+      "citation": "Section 20L",
+      "text": "(2) Subsection (1) does not apply if the adoption of the government related identifier is required or authorised by or under an Australian law or a court/tribunal order. 20M Use or disclosure of credit reporting information that is de ‑ identified Use or disclosure (1) If: (a) a credit reporting body holds credit reporting information; and (b) the information (the de ‑ identified information ) is de ‑ identified; the body must not use or disclose the de ‑ identified information."
+    },
+    {
+      "citation": "Section 20P",
+      "text": "Civil penalty: 2,000 penalty units. 20Q Security of credit reporting information (1) If a credit reporting body holds credit reporting information, the body must take such steps as are reasonable in the circumstances to protect the information: (a) from misuse, interference and loss; and (b) from unauthorised access, modification or disclosure."
+    },
+    {
+      "citation": "Section 20Q",
+      "text": "(2) Without limiting subsection (1), a credit reporting body must: (a) enter into agreements with credit providers that require the providers to protect credit reporting information that is disclosed to them under this Division: (i) from misuse, interference and loss; and (ii) from unauthorised access, modification or disclosure; and (b) ensure that regular audits are conducted by an independent person to determine whether those agreements are being complied with; and (c) identify and deal with suspected breaches of those agreements."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Civil penalty: 2,000 penalty units. 21S Security of credit eligibility information (1) If a credit provider holds credit eligibility information, the provider must take such steps as are reasonable in the circumstances to protect the information: (a) from misuse, interference and loss; and (b) from unauthorised access, modification or disclosure."
+    },
+    {
+      "citation": "Section 31",
+      "text": "(2) If the Commissioner thinks that the proposed law would require or authorise acts or practices of an entity that would be interferences with the privacy of individuals, the Commissioner shall: (a) report to the Minister about the proposed law; and (b) include in the report any recommendations he or she wishes to make for amendment of the proposed law to ensure that it would not require or authorise such acts or practices."
+    }
+  ],
+  "confluenceContentId": "5855904376",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

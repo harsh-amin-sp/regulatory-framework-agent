@@ -1,0 +1,30 @@
+{
+  "frameworkId": "us-dfars",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-48/chapter-2/subchapter-H/part-252/section-252.204-7012",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/current/title-48/chapter-2/subchapter-H/part-252/section-252.204-7012",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "Department of Defense"
+    },
+    {
+      "citation": "Opened page",
+      "text": "(C) If the DoD CIO has previously adjudicated the contractor's requests indicating that a requirement is not applicable or that an alternative security measure is equally effective, a copy of that approval shall be provided to the Contracting Officer when requesting its recognition under this contract."
+    },
+    {
+      "citation": "Opened page",
+      "text": "The Government shall protect against the unauthorized use or release of information obtained from the contractor (or derived from information obtained from the contractor) under this clause that includes contractor attributional/proprietary information, including such information submitted in accordance with paragraph (c)."
+    }
+  ],
+  "confluenceContentId": "5856068142",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

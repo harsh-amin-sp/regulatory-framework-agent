@@ -1,0 +1,38 @@
+{
+  "frameworkId": "uk-fsma-2023",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2023/29",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/ukpga/2023/29",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "present Parliament assembled"
+    },
+    {
+      "citation": "Section 312L",
+      "text": "(3) The Treasury must have regard to the following factors when forming an opinion for the purposes of subsection (2)— (a) the materiality of the services provided to the delivery, by any person, of essential activities, services or operations (wherever carried out); (b) the number and type of authorised persons, relevant service providers or FMI entities to which the person provides services."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(9) For the purposes of this section the objectives of a relevant regulator are as described in section 312M(2). 312S Procedure and right to refer to Tribunal (1) If a relevant regulator proposes to publish a statement or notice under section 312Q or 312R, it must give the critical third party, authorised persons, relevant service providers or FMI entities to whom the statement or notice would relate a warning notice."
+    },
+    {
+      "citation": "Section 312S",
+      "text": "(3) If a relevant regulator decides to publish a statement or notice under section 312Q or 312R it must give the critical third party, authorised persons, relevant service providers or FMI entities to whom the statement or notice relates a decision notice."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(6) If a relevant regulator decides to act under section 312R a critical third party, authorised person, relevant service provider or FMI entity who is aggrieved may refer the matter to the Tribunal. 312T Statement of policy relating to disciplinary measures (1) The relevant regulators must prepare and publish a statement of policy with respect to the exercise of powers under section 312Q and section 312R."
+    }
+  ],
+  "confluenceContentId": "5856591897",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

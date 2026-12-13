@@ -1,0 +1,34 @@
+{
+  "frameworkId": "ca-alberta",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.qp.alberta.ca/documents/Acts/P06P5.pdf",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.qp.alberta.ca/documents/Acts/P06P5.pdf",
+  "excerpts": [
+    {
+      "citation": "Objective",
+      "text": "5 PERSONAL INFORMATION PROTECTION ACT 8 Part 1 Purpose and Application Purpose 3 The purpose of this Act is to govern the collection, use and disclosure of personal information by organizations in a manner that recognizes both the right of an individual to have his or her personal information protected and the need of organizations to collect, use or disclose personal information for purposes that are reasonable."
+    },
+    {
+      "citation": "Section 6",
+      "text": "(2) If an organization uses a service provider outside Canada to collect, use, disclose or store personal information for or on behalf of the organization, the policies and practices referred to in subsection (1) must include information regarding (a) the countries outside Canada in which the collection, use, disclosure or storage is occurring or may occur, and (b) the purposes for which the service provider outside Canada has been authorized to collect, use or disclose personal information for or on behalf of the organization."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Notification of loss or unauthorized access or disclosure 34.1(1) An organization having personal information under its control must, without unreasonable delay, provide notice to the 2003 Section 35 Chapter P-6.5 PERSONAL INFORMATION PROTECTION ACT 37 Commissioner of any incident involving the loss of or unauthorized access to or disclosure of the personal information where a reasonable person would consider that there exists a real risk of significant harm to an individual as a result of the loss or unauthorized access or disclosure."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(3) The Commissioner must establish an expedited process for determining whether to require an organization to notify individuals under subsection (1) in circumstances where the real risk of significant harm to an individual as a result of the loss or unauthorized access or disclosure is obvious and immediate."
+    }
+  ],
+  "confluenceContentId": "5856100942",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

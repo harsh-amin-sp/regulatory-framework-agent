@@ -1,0 +1,34 @@
+{
+  "frameworkId": "uk-dpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2018/12",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/ukpga/2018/12",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "present Parliament assembled"
+    },
+    {
+      "citation": "Opened page",
+      "text": "The sixth data protection principle is that personal data processed for any of the law enforcement purposes must be so processed in a manner that ensures appropriate security of the personal data, using appropriate technical or organisational measures (and, in this principle, “ appropriate security ” includes protection against unauthorised or unlawful processing and against accidental loss, destruction or damage).."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(1) Subject to subsection (3), where a significant decision taken by or on behalf of a controller in relation to a data subject is— (a) based entirely or partly on personal data, and (b) based solely on automated processing, the controller must ensure that safeguards for the data subject’s rights, freedoms and legitimate interests are in place which comply with subsection (2) and any regulations under section 50D(4)."
+    },
+    {
+      "citation": "Article 89",
+      "text": "(2) After sub-paragraph (b) insert— “ (ba) “ relevant requirement ” means the requirement under Article 89 of the GDPR, read with section 19 of the Data Protection Act 2018, that personal data processed for Article 89 GDPR purposes must be subject to appropriate safeguards. ” (3) Omit sub-paragraphs (c) and (d).."
+    }
+  ],
+  "confluenceContentId": "5855806210",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

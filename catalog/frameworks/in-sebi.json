@@ -1,0 +1,17 @@
+{
+  "frameworkId": "in-sebi",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.sebi.gov.in/",
+      "tier": "regulator-guidance",
+      "opened": false
+    }
+  ],
+  "openedTier": "verification-pending",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856068132",
+  "versionMessage": "verification-pending 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

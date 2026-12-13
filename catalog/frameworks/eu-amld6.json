@@ -1,0 +1,46 @@
+{
+  "frameworkId": "eu-amld6",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/1640/oj/eng",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/eli/dir/2024/1640/oj/eng",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Opened page",
+      "text": "Those checks shall adhere at least to the following safeguards: (a) with respect to natural persons, where the business premises or registered office are the same as the natural person’s private residence, the on-site inspection shall be subject to prior judicial authorisation; (b) any procedural safeguard in place in the Member State to protect the legal privilege shall be respected and no information protected by legal privilege shall be accessed."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Where a longer period of suspension or withholding of consent is laid down, Member States shall ensure that FIUs exercise their function subject to appropriate national safeguards, such as the possibility for the person whose transaction has been suspended to challenge that suspension before a court."
+    },
+    {
+      "citation": "Article 37",
+      "text": "Where, for reasons of overriding general interest, Member States have introduced specific authorisations requirements for obliged entities to operate in their territory under the freedom to provide services, they shall ensure that the activities carried out by the obliged entities under those specific authorisations are subject to supervision by their national supervisors, regardless of whether the authorised activities are carried out through an infrastructure in their territory or remotely."
+    },
+    {
+      "citation": "Article 68",
+      "text": "With the exception of cases covered by Article 70(2) of Regulation (EU) 2024/1624, Member States shall authorise the exchange of information between: (a) supervisors and the public authorities overseeing self-regulatory bodies pursuant to Chapter IV of this Directive, whether in the same Member State or in different Member States; (b) supervisors and the authorities responsible by law for the supervision of financial markets in the discharge of their respective supervisory functions;"
+    },
+    {
+      "citation": "Article 70",
+      "text": "To the extent that it is necessary for the purposes of this Directive, competent authorities may process special categories of personal data referred to in Article 9(1) of Regulation (EU) 2016/679 and personal data relating to criminal convictions and offences referred to in Article 10 of that Regulation subject to appropriate safeguards for the rights and freedoms of the data subject, in addition to the following safeguards: (a) processing of such data shall be performed only on a case-by-case basis by the staff of each competent authority that have been specifically designated and authorised to perform those tasks;"
+    },
+    {
+      "citation": "Article 70",
+      "text": "(b) staff of the competent authorities shall maintain high professional standards of confidentiality and data protection, they shall be of high integrity and are appropriately skilled, including in relation to the ethical handling of big data sets; (c) technical and organisational measures shall be in place to ensure the security of the data to high technological standards. 2."
+    }
+  ],
+  "confluenceContentId": "5855871735",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

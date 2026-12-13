@@ -1,0 +1,50 @@
+{
+  "frameworkId": "eu-ivdr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0746",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0746",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Objective",
+      "text": "This Regulation lays down rules concerning the placing on the market, making available on the market or putting into service of in vitro diagnostic medical devices for human use and accessories for such devices in the Union."
+    },
+    {
+      "citation": "Article 11",
+      "text": "The designation shall constitute the authorised representative's mandate, it shall be valid only when accepted in writing by the authorised representative and shall be effective at least for all devices of the same generic device group. 3."
+    },
+    {
+      "citation": "Article 11",
+      "text": "The authorised representative shall perform the tasks specified in the mandate agreed between it and the manufacturer."
+    },
+    {
+      "citation": "Article 13",
+      "text": "In order to place a device on the market, importers shall verify that: (a) the device has been CE marked and that the EU declaration of conformity of the device has been drawn up; (b) a manufacturer is identified and that an authorised representative in accordance with Article 11 has been designated by the manufacturer; (c) the device is labelled in accordance with this Regulation and accompanied by the required instructions for use; (d) where applicable, a UDI has been assigned by the manufacturer in accordance with Article 24."
+    },
+    {
+      "citation": "Article 31",
+      "text": "The authority responsible for notified bodies shall be established, organised and operated so as to safeguard the objectivity and impartiality of its activities and to avoid any conflicts of interests with conformity assessment bodies. 3."
+    },
+    {
+      "citation": "Opened page",
+      "text": "The authority responsible for notified bodies shall safeguard the confidential aspects of the information it obtains."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Appropriate technical and organisational measures shall be implemented to protect information and personal data processed against unauthorised or unlawful access, disclosure, dissemination, alteration, or destruction or accidental loss, in particular where the processing involves transmission over a network. 5."
+    }
+  ],
+  "confluenceContentId": "5856624700",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

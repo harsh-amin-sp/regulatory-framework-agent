@@ -1,0 +1,46 @@
+{
+  "frameworkId": "eu-ipr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/886/oj/eng",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/eli/reg/2024/886/oj/eng",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Article 5c",
+      "text": "The payer’s PSP shall perform the service ensuring verification immediately after the payer provides relevant information about the payee and before the payer is offered the possibility of authorising that credit transfer."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Where they do not match, the payer’s PSP shall, based on information provided by the payee’s PSP, notify the payer thereof and inform the payer that authorising the credit transfer might lead to transferring the funds to a payment account not held by the payee indicated by the payer."
+    },
+    {
+      "citation": "Article 10",
+      "text": "Member States or competent authorities shall require payment institutions which provide payment services as referred to in points (1) to (6) of Annex I to this Directive and electronic money institutions as defined in Article 2, point (1), of Directive 2009/110/EC to safeguard all funds which have been received from the payment service users or through another payment service provider for the execution of payment transactions, in either of the following ways: (a) funds shall not be commingled at any time with the funds of any natural or legal person other than payment service users on whose behalf the funds are held and, where they are still held by the payment institution or electronic money institution and not yet delivered to the payee or transferred to another payment service provider by the end of the business day following the day when the funds have been received, they shall be deposited in a separate account in a credit institution or in a central bank at the discretion of that central bank, or invested in secure, liquid low-risk assets as defined by the competent authorities of the home Member State;"
+    },
+    {
+      "citation": "Article 35",
+      "text": "Member States shall ensure that where a participant in a payment system designated under Directive 98/26/EC of the European Parliament and of the Council ( *5 ) allows an authorised or registered payment service provider that is not a participant in the system to pass transfer orders through the system that participant shall, when requested, give the same opportunity in an objective, proportionate and non-discriminatory manner to other authorised or registered payment service providers in line with paragraph 1 of this Article."
+    },
+    {
+      "citation": "Article 35a",
+      "text": "By way of safeguard for the stability and integrity of payment systems, payment institutions and electronic money institutions requesting participation and participating in systems designated under Directive 98/26/EC shall have in place the following: (a) a description of the measures taken for safeguarding payment service users’ funds;"
+    },
+    {
+      "citation": "Opened page",
+      "text": "For the purposes of the first subparagraph, point (a), of this paragraph: (a) where the payment institution or electronic money institution safeguards payment service users’ funds by depositing funds in a separate account in a credit institution or by means of an investment in secure, liquid, low-risk assets as defined by the competent authorities of the home Member State, the description of the measures taken for such safeguarding shall contain, as applicable: (i) a description of the investment policy to ensure that the assets that are chosen are liquid, secure and low-risk;"
+    }
+  ],
+  "confluenceContentId": "5855675031",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}

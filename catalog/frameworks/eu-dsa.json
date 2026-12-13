@@ -1,0 +1,42 @@
+{
+  "frameworkId": "eu-dsa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065",
+  "excerpts": [
+    {
+      "citation": "Authority",
+      "text": "European Parliament and of the Council"
+    },
+    {
+      "citation": "Objective",
+      "text": "This Regulation lays down harmonised rules on the provision of intermediary services in the internal market."
+    },
+    {
+      "citation": "Opened page",
+      "text": "If the Commission considers that a crisis protocol fails to effectively address the crisis situation, or to safeguard the exercise of fundamental rights as referred to in paragraph 4, point (e), it shall request the participants to revise the crisis protocol, including by taking additional measures."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Member States shall lay down specific rules and procedures for the exercise of the powers pursuant to paragraphs 1, 2 and 3 and shall ensure that any exercise of those powers is subject to adequate safeguards laid down in the applicable national law in compliance with the Charter and with the general principles of Union law."
+    },
+    {
+      "citation": "Article 55",
+      "text": "The Digital Services Coordinators shall make the annual reports available to the public in a machine-readable format, subject to the applicable rules on the confidentiality of information pursuant to Article 84, and shall communicate them to the Commission and to the Board. 2."
+    },
+    {
+      "citation": "Article 69",
+      "text": "The officials and other accompanying persons authorised by the Commission to conduct an inspection shall be empowered to: (a) enter any premises, land and means of transport of the provider of the very large online platform or of the very large online search engine concerned or of the other person concerned; (b) examine the books and other records related to the provision of the service concerned, irrespective of the medium on which they are stored; (c) take or obtain in any form copies of or extracts from such books or other records;"
+    }
+  ],
+  "confluenceContentId": "5855675011",
+  "versionMessage": "official-text 2026-12-13",
+  "updatedAt": "2026-12-13"
+}
