@@ -1,0 +1,30 @@
+{
+  "frameworkId": "ca-bc",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+  "excerpts": [
+    {
+      "citation": "Section 18",
+      "text": "Protection of personal information 34 An organization must protect personal information in its custody or under its control by making reasonable security arrangements to prevent unauthorized access, collection, use, disclosure, copying, modification or disposal or similar risks."
+    },
+    {
+      "citation": "Section 18",
+      "text": "(5) If an organization is able to remove the information referred to in subsection (3) (a), (b) or (c) or (4) from a document that contains personal information about the individual who requested it, the organization must provide the individual with access to the personal information after the information referred to in subsection (3) (a), (b) or (c) or (4) is removed."
+    },
+    {
+      "citation": "Section 29",
+      "text": "(7) Subject to subsection (8), after completing a review, investigating a complaint, or conducting an audit, the commissioner must return a document, or a copy of a document, produced by the individual or organization."
+    }
+  ],
+  "confluenceContentId": "5856002664",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

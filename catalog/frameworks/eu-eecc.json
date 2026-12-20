@@ -1,0 +1,42 @@
+{
+  "frameworkId": "eu-eecc",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018L1972",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018L1972",
+  "excerpts": [
+    {
+      "citation": "Article 102",
+      "text": "This facility shall include access to timely information on the level of consumption of services included in a tariff plan."
+    },
+    {
+      "citation": "Article 102",
+      "text": "The information shall, upon request, be provided in an accessible format for end-users with disabilities in accordance with Union law harmonising accessibility requirements for products and services. 2. The information referred to in paragraphs 1, 3 and 5 shall also be provided to end-users that are microenterprises or small enterprises or not-for-profit organisations, unless they have explicitly agreed to waive all or parts of those provisions. 3. Providers of publicly available electronic communications services other than transmission services used for the provision of machine-to-machine services shall provide consumers with a concise and easily readable contract summary."
+    },
+    {
+      "citation": "Article 103",
+      "text": "Third parties shall have a right to use, free of charge and in open data formats, the information published by providers of internet access services or publicly available interpersonal communications services, for the purposes of making available such independent comparison tools. 4. Member States may require that providers of internet access services or publicly available number-based interpersonal communications services, or both, distribute public interest information free of charge to existing and new end-users, where appropriate, by the means that they ordinarily use in their communications with end-users."
+    },
+    {
+      "citation": "Article 104",
+      "text": "The measures to ensure quality of service shall comply with Regulation (EU) 2015/2120. 2. National regulatory authorities in coordination with other competent authorities shall specify, taking utmost account of BEREC guidelines, the quality of service parameters to be measured, the applicable measurement methods, and the content, form and manner of the information to be published, including possible quality certification mechanisms."
+    },
+    {
+      "citation": "Article 106",
+      "text": "The transferring provider shall continue to provide its internet access service on the same terms until the receiving provider activates its internet access service."
+    },
+    {
+      "citation": "Article 106",
+      "text": "The receiving provider shall ensure that the activation of the internet access service occurs within the shortest possible time on the date and within the timeframe expressly agreed with the end-user."
+    }
+  ],
+  "confluenceContentId": "5856166560",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

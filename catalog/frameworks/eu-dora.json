@@ -1,0 +1,42 @@
+{
+  "frameworkId": "eu-dora",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554",
+  "excerpts": [
+    {
+      "citation": "Article 12",
+      "text": "The ICT systems shall be securely protected from any unauthorised access or ICT corruption and allow for the timely restoration of services making use of data and system backups as necessary."
+    },
+    {
+      "citation": "Article 35",
+      "text": "The right of access to the file shall not extend to confidential information or to the Lead Overseer\u2019s internal preparatory documents."
+    },
+    {
+      "citation": "Article 14",
+      "text": "Communication policies for staff shall take into account the need to differentiate between staff involved in ICT risk management, in particular the staff responsible for response and recovery, and staff that needs to be informed. 3. At least one person in the financial entity shall be tasked with implementing the communication strategy for ICT-related incidents and fulfil the public and media function for that purpose."
+    },
+    {
+      "citation": "Article 2",
+      "text": "The Commission shall make that information publicly available on its website or other easily accessible means."
+    },
+    {
+      "citation": "Article 23",
+      "text": "Article 23 Operational or security payment-related incidents concerning credit institutions, payment institutions, account information service providers, and electronic money institutions The requirements laid down in this Chapter shall also apply to operational or security payment-related incidents and to major operational or security payment-related incidents, where they concern credit institutions, payment institutions, account information service providers, and electronic money institutions."
+    },
+    {
+      "citation": "Article 28",
+      "text": "When developing those draft regulatory technical standards, the ESAs shall take into account the size and the overall risk profile of the financial entity, and the nature, scale and complexity of its services, activities and operations."
+    }
+  ],
+  "confluenceContentId": "5855511240",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

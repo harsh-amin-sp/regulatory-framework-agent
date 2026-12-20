@@ -1,0 +1,43 @@
+{
+  "frameworkId": "us-ferpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-34.xml?part=99",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-34.xml?part=99",
+  "excerpts": [
+    {
+      "citation": "\u00a7 99.31",
+      "text": "(c) An educational agency or institution must use reasonable methods to identify and authenticate the identity of parents, students, school officials, and any other parties to whom the agency or institution discloses personally identifiable information from education records."
+    },
+    {
+      "citation": "\u00a7 99.31",
+      "text": "An educational agency or institution that does not use physical or technological access controls must ensure that its administrative policy for controlling access to education records is effective and that it remains in compliance with the legitimate educational interest requirement in paragraph (a)(1)(i)(A) of this section."
+    },
+    {
+      "citation": "\u00a7 99.10",
+      "text": "(b) The educational agency or institution, or SEA or its component, shall comply with a request for access to records within a reasonable period of time, but not more than 45 days after it has received the request."
+    },
+    {
+      "citation": "\u00a7 99.10",
+      "text": "(f) While an education agency or institution is not required to give an eligible student access to treatment records under paragraph (b)(4) of the definition of Education records in \u00a7 99.3, the student may have those records reviewed by a physician or other appropriate professional of the student's choice."
+    },
+    {
+      "citation": "\u00a7 99.32",
+      "text": "(a)(1) An educational agency or institution must maintain a record of each request for access to and each disclosure of personally identifiable information from the education records of each student, as well as the names of State and local educational authorities and Federal officials and agencies listed in \u00a7 99.31(a)(3) that may make further disclosures of personally identifiable information from the student's education records without consent under \u00a7 99.33(b)."
+    }
+  ],
+  "confluenceContentId": "5855511249",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

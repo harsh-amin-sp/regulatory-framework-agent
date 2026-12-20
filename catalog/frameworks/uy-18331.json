@@ -1,0 +1,26 @@
+{
+  "frameworkId": "uy-18331",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.impo.com.uy/bases/leyes/18331-2008",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.impo.com.uy/bases/leyes/18331-2008",
+  "excerpts": [
+    {
+      "citation": "Opened page",
+      "text": "Los datos deber\u00e1n ser almacenados de modo que permitan el ejercicio del derecho de acceso de su titular."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Una vez cumplida la prestaci\u00f3n contractual los datos personales tratados deber\u00e1n ser destruidos, salvo que medie autorizaci\u00f3n expresa de aqu\u00e9l por cuenta de quien se prestan tales servicios cuando razonablemente se presuma la posibilidad de ulteriores encargos, en cuyo caso se podr\u00e1 almacenar con las debidas condiciones de seguridad por un per\u00edodo de hasta dos a\u00f1os."
+    }
+  ],
+  "confluenceContentId": "5856362935",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

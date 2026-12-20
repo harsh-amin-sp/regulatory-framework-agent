@@ -1,0 +1,17 @@
+{
+  "frameworkId": "rw-dpp",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.risa.gov.rw/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.risa.gov.rw/",
+  "excerpts": [],
+  "confluenceContentId": "5856526412",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

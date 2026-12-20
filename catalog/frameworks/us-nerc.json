@@ -1,0 +1,17 @@
+{
+  "frameworkId": "us-nerc",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.nerc.com/pa/Stand/Pages/ReliabilityStandards.aspx",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.nerc.com/pa/Stand/Pages/ReliabilityStandards.aspx",
+  "excerpts": [],
+  "confluenceContentId": "5856035841",
+  "versionMessage": "regulator-guidance 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

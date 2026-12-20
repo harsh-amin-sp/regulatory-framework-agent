@@ -1,0 +1,26 @@
+{
+  "frameworkId": "eu-machinery",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1230",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1230",
+  "excerpts": [
+    {
+      "citation": "Article 10",
+      "text": "Adequate account shall be taken of changes in the production process or in the design or characteristics of the machinery or related product, and changes in the harmonised standards, in other technical specifications, or in the common specifications referred to in Article 20 by reference to which the conformity of the machinery or related product is declared."
+    },
+    {
+      "citation": "Article 12",
+      "text": "The obligations laid down in Article 10(1) and Article 11(1) and the obligation to draw up the technical documentation set out in Annex IV shall not form part of the authorised representative\u2019s mandate. 2. An authorised representative shall perform the tasks specified in the mandate received from the manufacturer."
+    }
+  ],
+  "confluenceContentId": "5856526422",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

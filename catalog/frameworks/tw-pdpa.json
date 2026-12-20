@@ -1,0 +1,38 @@
+{
+  "frameworkId": "tw-pdpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=I0050021",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=I0050021",
+  "excerpts": [
+    {
+      "citation": "Article 18",
+      "text": "Government agencies shall not impose unfavorable disciplinary actions or take management measures against personnel for lawfully performing personal data protection duties."
+    },
+    {
+      "citation": "Article 18",
+      "text": "Government agencies shall designate personnel to handle the security and maintenance of personal data files, preventing the theft, alteration, damage, loss, or leakage of personal data."
+    },
+    {
+      "citation": "Article 21",
+      "text": "After review, the auditing agency shall forward the report along with the audit findings to the competent authority."
+    },
+    {
+      "citation": "Article 21",
+      "text": "Except where confidentiality is required by law, the government agency and its relevant personnel shall cooperate with the inspections."
+    },
+    {
+      "citation": "Article 22",
+      "text": "Personnel participating in the inspection shall bear a duty of confidentiality regarding any information learned or received during the inspection and shall take care to preserve the reputation of the inspected party."
+    }
+  ],
+  "confluenceContentId": "5855740516",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

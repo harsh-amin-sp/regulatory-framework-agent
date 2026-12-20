@@ -1,0 +1,30 @@
+{
+  "frameworkId": "br-lgpd",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+  "excerpts": [
+    {
+      "citation": "\u00a7 1",
+      "text": "Se\u00e7\u00e3o II Do Encarregado pelo Tratamento de Dados Pessoais Art. 41. O controlador dever\u00e1 indicar encarregado pelo tratamento de dados pessoais. \u00a7 1\u00ba A identidade e as informa\u00e7\u00f5es de contato do encarregado dever\u00e3o ser divulgadas publicamente, de forma clara e objetiva, preferencialmente no s\u00edtio eletr\u00f4nico do controlador."
+    },
+    {
+      "citation": "\u00a7 2",
+      "text": "(Revogado) . (Reda\u00e7\u00e3o dada pela Lei n\u00ba 13.853, de 2019) Vig\u00eancia \u00a7 3\u00ba O tratamento de dados pessoais cujo acesso \u00e9 p\u00fablico deve considerar a finalidade, a boa-f\u00e9 e o interesse p\u00fablico que justificaram sua disponibiliza\u00e7\u00e3o."
+    },
+    {
+      "citation": "\u00a7 2",
+      "text": "Art. 25. Os dados dever\u00e3o ser mantidos em formato interoper\u00e1vel e estruturado para o uso compartilhado, com vistas \u00e0 execu\u00e7\u00e3o de pol\u00edticas p\u00fablicas, \u00e0 presta\u00e7\u00e3o de servi\u00e7os p\u00fablicos, \u00e0 descentraliza\u00e7\u00e3o da atividade p\u00fablica e \u00e0 dissemina\u00e7\u00e3o e ao acesso das informa\u00e7\u00f5es pelo p\u00fablico em geral."
+    }
+  ],
+  "confluenceContentId": "5856362885",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

@@ -1,0 +1,43 @@
+{
+  "frameworkId": "us-hipaa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-11/title-45.xml?part=164",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-11/title-45.xml?part=164",
+  "excerpts": [
+    {
+      "citation": "\u00a7 164.308",
+      "text": "If a health care clearinghouse is part of a larger organization, the clearinghouse must implement policies and procedures that protect the electronic protected health information of the clearinghouse from unauthorized access by the larger organization."
+    },
+    {
+      "citation": "\u00a7 164.310",
+      "text": "A covered entity or business associate must, in accordance with \u00a7 164.306: (a)(1) Standard: Facility access controls."
+    },
+    {
+      "citation": "\u00a7 164.312",
+      "text": "A covered entity or business associate must, in accordance with \u00a7 164.306: (a)(1) Standard: Access control."
+    },
+    {
+      "citation": "\u00a7 164.304",
+      "text": "(This definition applies to \u201caccess\u201d as used in this subpart, not as used in subparts D or E of this part.) Administrative safeguards are administrative actions, and policies and procedures, to manage the selection, development, implementation, and maintenance of security measures to protect electronic protected health information and to manage the conduct of the covered entity's or business associate's workforce in relation to the protection of that information."
+    },
+    {
+      "citation": "\u00a7 164.306",
+      "text": "(2) In deciding which security measures to use, a covered entity or business associate must take into account the following factors: (i) The size, complexity, and capabilities of the covered entity or business associate."
+    }
+  ],
+  "confluenceContentId": "5856068152",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

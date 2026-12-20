@@ -1,0 +1,17 @@
+{
+  "frameworkId": "sg-mas-trm",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+  "excerpts": [],
+  "confluenceContentId": "5856068182",
+  "versionMessage": "regulator-guidance 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

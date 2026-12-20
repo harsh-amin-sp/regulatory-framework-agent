@@ -1,0 +1,22 @@
+{
+  "frameworkId": "gh-dpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.dataprotection.org.gh/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.dataprotection.org.gh/",
+  "excerpts": [
+    {
+      "citation": "Opened page",
+      "text": "Be informed Access Correct Consent Object Complain Know your rights under Act 843 Pause animation Most-used services Register with the Commission Every data controller and processor in Ghana must register before processing personal data."
+    }
+  ],
+  "confluenceContentId": "5856002751",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

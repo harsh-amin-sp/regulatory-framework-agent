@@ -1,0 +1,26 @@
+{
+  "frameworkId": "in-rbi-out",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+  "excerpts": [
+    {
+      "citation": "Opened page",
+      "text": "Access to data at RE\u2019s location / data centre by service providers shall be on need-to-know basis, with appropriate controls to prevent security breaches and/or data misuse."
+    },
+    {
+      "citation": "Opened page",
+      "text": "(ii) \u201cMaterial Outsourcing of IT Services\u201d are those which: if disrupted or compromised shall have the potential to significantly impact the RE\u2019s business operations; or may have material impact on the RE\u2019s customers in the event of any unauthorised access, loss or theft of customer information."
+    }
+  ],
+  "confluenceContentId": "5855511200",
+  "versionMessage": "regulator-guidance 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

@@ -1,0 +1,38 @@
+{
+  "frameworkId": "eu-cra",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847",
+  "excerpts": [
+    {
+      "citation": "Article 13",
+      "text": "The matters to be taken into account in order to determine the support period shall be considered in a manner that ensures proportionality."
+    },
+    {
+      "citation": "Article 13",
+      "text": "That cybersecurity risk assessment shall comprise at least an analysis of cybersecurity risks based on the intended purpose and reasonably foreseeable use, as well as the conditions of use, of the product with digital elements, such as the operational environment or the assets to be protected, taking into account the length of time the product is expected to be in use."
+    },
+    {
+      "citation": "Article 14",
+      "text": "The notification shall be submitted using the electronic notification end-point of the CSIRT designated as coordinator of the Member State where the manufacturers have their main establishment in the Union and shall be simultaneously accessible to ENISA. For the purposes of this Regulation, a manufacturer shall be considered to have its main establishment in the Union in the Member State where the decisions related to the cybersecurity of its products with digital elements are predominantly taken."
+    },
+    {
+      "citation": "Article 18",
+      "text": "The authorised representative shall provide a copy of the mandate to the market surveillance authorities upon request."
+    },
+    {
+      "citation": "Article 18",
+      "text": "Article 18 Authorised representatives 1. A manufacturer may, by a written mandate, appoint an authorised representative. 2. The obligations laid down in Article 13(1) to (11), Article 13(12), first subparagraph, and Article 13(14) shall not form part of the authorised representative\u2019s mandate. 3. An authorised representative shall perform the tasks specified in the mandate received from the manufacturer."
+    }
+  ],
+  "confluenceContentId": "5855674992",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

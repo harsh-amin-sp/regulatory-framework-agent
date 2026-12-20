@@ -1,0 +1,42 @@
+{
+  "frameworkId": "ca-quebec",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1",
+  "excerpts": [
+    {
+      "citation": "Opened page",
+      "text": "If the incident presents a risk of serious injury, the person carrying on an enterprise must promptly notify the Commission d\u2019acc\u00e8s \u00e0 l\u2019information established by section 103 of the Act respecting Access to documents held by public bodies and the Protection of personal information ( chapter A-2.1 )."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Such policies and practices must, in particular, provide a framework for the keeping and destruction of the information, define the roles and responsibilities of the members of its personnel throughout the life cycle of the information and provide a process for dealing with complaints regarding the protection of the information."
+    },
+    {
+      "citation": "\u00a7 1",
+      "text": "The information must also be communicated, at the applicant\u2019s request, to any person or body authorized by law to collect such information."
+    },
+    {
+      "citation": "\u00a7 1",
+      "text": "The regulation must include provisions to ensure the accessibility of the Commission and the quality and promptness of its decision-making process."
+    },
+    {
+      "citation": "\u00a7 1.1",
+      "text": "2006, c. 22, s. 138 . 80.2 . In the exercise of its oversight functions, the Commission may authorize members of its personnel or any other persons to act as inspectors. 2006, c. 22, s. 138 . 80.3 . Persons acting as inspectors may ( 1 ) enter the establishment of a body or person subject to the oversight of the Commission at any reasonable time; ( 2 ) request a person on the site to present any information or document required to exercise the Commission\u2019s oversight function; and ( 3 ) examine and make copies of such documents. 2006, c. 22, s. 138 . 80.4 . Persons acting as inspectors must, on request, identify themselves and produce a certificate of authority."
+    },
+    {
+      "citation": "\u00a7 2",
+      "text": "The authorized person shall report annually to the Commission on the implementation of the authorization."
+    }
+  ],
+  "confluenceContentId": "5855838913",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

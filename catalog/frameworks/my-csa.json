@@ -1,0 +1,22 @@
+{
+  "frameworkId": "my-csa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.nacsa.gov.my/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.nacsa.gov.my/",
+  "excerpts": [
+    {
+      "citation": "Opened page",
+      "text": "MyKriptografi Action Plan 2026\u20132030 The National Cyber Security Agency (NACSA) has developed the MyKriptografi Action Plan 2026\u20132030 to operationalise the National Cryptography Policy (MyKriptografi) into a structured and measurable implementation roadmap."
+    }
+  ],
+  "confluenceContentId": "5856362925",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

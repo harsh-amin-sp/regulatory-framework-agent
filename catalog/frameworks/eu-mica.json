@@ -1,0 +1,38 @@
+{
+  "frameworkId": "eu-mica",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114",
+  "excerpts": [
+    {
+      "citation": "Article 135",
+      "text": "The right of access to EBA\u2019s file shall not extend to confidential information or to EBA\u2019s internal preparatory documents."
+    },
+    {
+      "citation": "Article 109",
+      "text": "ESMA shall include such information in the register. 7. Any withdrawal of an authorisation of an issuer of an asset-referenced token, of an issuer of an e-money token, or of a crypto-asset service provider, and any measure notified in accordance with paragraph 6, shall remain published in the register for five years. 8. ESMA shall develop draft regulatory technical standards to further specify the data necessary for the classification, by type of crypto-asset, of crypto-asset white papers, including the legal entity identifiers, in the register and specify the practical arrangements to ensure that such data is machine-readable."
+    },
+    {
+      "citation": "Article 110",
+      "text": "Article 110 Register of non-compliant entities providing crypto-asset services 1. ESMA shall establish a non-exhaustive register of entities that provide crypto-asset services in violation of Article 59 or 61. 2. The register shall contain at least the commercial name or the website of a non-compliant entity and the name of the competent authority that submitted the information. 3. The register shall be publicly available on ESMA\u2019s website in a machine-readable format and shall be updated on a regular basis to take into account any changes of circumstances or any information that is brought to ESMA\u2019s attention concerning the registered non-compliant entities."
+    },
+    {
+      "citation": "Article 114",
+      "text": "The publication shall include at least information on the type and nature of the infringement and the identity of the natural or legal persons responsible."
+    },
+    {
+      "citation": "Article 115",
+      "text": "That database shall be only accessible to EBA, ESMA and the competent authorities and it shall be updated based on the information provided by the competent authorities."
+    }
+  ],
+  "confluenceContentId": "5855838951",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

@@ -1,0 +1,42 @@
+{
+  "frameworkId": "eu-solvency2",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0138",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0138",
+  "excerpts": [
+    {
+      "citation": "Article 293",
+      "text": "No formal authentication of that translation or other similar formality shall be required. 2. Administrators and liquidators shall be entitled to exercise within the territory of all the Member States all the powers which they are entitled to exercise within the territory of the home Member State."
+    },
+    {
+      "citation": "Article 101",
+      "text": "Operational risk as referred to in point (f) of the first subparagraph shall include legal risks, and exclude risks arising from strategic decisions, as well as reputation risks. 5. When calculating the Solvency Capital Requirement, insurance and reinsurance undertakings shall take account of the effect of risk-mitigation techniques, provided that credit risk and other risks arising from the use of such techniques are properly reflected in the Solvency Capital Requirement."
+    },
+    {
+      "citation": "Article 105",
+      "text": "It shall take appropriate account of collateral or other security held by or for the account of the insurance or reinsurance undertaking and the risks associated therewith."
+    },
+    {
+      "citation": "Article 105",
+      "text": "It shall take account of the uncertainty in the results of insurance and reinsurance undertakings related to the existing insurance and reinsurance obligations as well as to the new business expected to be written over the following 12 months."
+    },
+    {
+      "citation": "Article 108",
+      "text": "That adjustment shall take account of the risk mitigating effect provided by future discretionary benefits of insurance contracts, to the extent insurance and reinsurance undertakings can establish that a reduction in such benefits may be used to cover unexpected losses when they arise."
+    },
+    {
+      "citation": "Article 114",
+      "text": "Article 114 Implementing measures The Commission shall adopt implementing measures setting out the following: (1) the procedure to be followed for the approval of an internal model; (2) the adaptations to be made to the standards set out in Articles 120 to 125 in order to take account of the limited scope of the application of the partial internal model."
+    }
+  ],
+  "confluenceContentId": "5856395636",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

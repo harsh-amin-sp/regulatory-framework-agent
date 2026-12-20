@@ -1,0 +1,26 @@
+{
+  "frameworkId": "eu-ipr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/886/oj/eng",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/eli/reg/2024/886/oj/eng",
+  "excerpts": [
+    {
+      "citation": "Article 1",
+      "text": "Competent authorities shall inform the Commission on an annual basis of prior permissions and extensions granted in accordance with this paragraph."
+    },
+    {
+      "citation": "Article 1",
+      "text": "That limit shall be set by the competent authorities and shall not be lower than EUR 25 000. Competent authorities may grant prior permission at the request of the PSP for a period of one year."
+    }
+  ],
+  "confluenceContentId": "5855675031",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

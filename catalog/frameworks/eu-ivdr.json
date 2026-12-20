@@ -1,0 +1,34 @@
+{
+  "frameworkId": "eu-ivdr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0746",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0746",
+  "excerpts": [
+    {
+      "citation": "Article 10",
+      "text": "They shall inform the distributors of the device in question and, where applicable, the authorised representative and importers accordingly."
+    },
+    {
+      "citation": "Article 10",
+      "text": "Changes in product design or characteristics and changes in the harmonised standards or CS by reference to which the conformity of a product is declared shall be adequately taken into account in a timely manner."
+    },
+    {
+      "citation": "Article 11",
+      "text": "The authorised representative shall provide a copy of the mandate to the competent authority, upon request."
+    },
+    {
+      "citation": "Article 11",
+      "text": "Article 11 Authorised representative 1. Where the manufacturer of a device is not established in a Member State, the device may only be placed on the Union market if the manufacturer designates a sole authorised representative. 2. The designation shall constitute the authorised representative's mandate, it shall be valid only when accepted in writing by the authorised representative and shall be effective at least for all devices of the same generic device group. 3. The authorised representative shall perform the tasks specified in the mandate agreed between it and the manufacturer."
+    }
+  ],
+  "confluenceContentId": "5856624700",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

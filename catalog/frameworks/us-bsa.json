@@ -1,0 +1,47 @@
+{
+  "frameworkId": "us-bsa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-06/title-31.xml?chapter=X",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-06/title-31.xml?chapter=X",
+  "excerpts": [
+    {
+      "citation": "\u00a7 1.22",
+      "text": "( See 5 U.S.C. 552a(e)(10).) (i) System managers, with the approval of the head of their offices within a component, shall establish administrative and physical controls, consistent with Department regulations in this part, to insure the protection of records systems from unauthorized access or disclosure and from physical damage or destruction."
+    },
+    {
+      "citation": "\u00a7 15.737-21",
+      "text": "Official documents, records and papers of the Department shall be admissible in evidence without the production of an officer or employee to authenticate them."
+    },
+    {
+      "citation": "\u00a7 205.29",
+      "text": "We, the Comptroller General, and the Inspector General or other representative of a Federal Program Agency must have the right of access to, and may require submission of, all records for the purpose of verifying interest calculations, clearance patterns, interest calculation cost claims, and the State's accounting for Federal funds."
+    },
+    {
+      "citation": "\u00a7 210.4",
+      "text": "(2) Unless authorized in writing, or similarly authenticated, by an agency, no person or entity shall initiate or transmit a debit entry to that agency, other than a reversal of a credit entry previously sent to the agency."
+    },
+    {
+      "citation": "\u00a7 224.5",
+      "text": "In addition, the surety corporation must provide the clerk of the United States District Court at the main office in each judicial district with the required number of authenticated copies of the power of attorney for each divisional office of the court within that judicial district."
+    },
+    {
+      "citation": "\u00a7 225.7",
+      "text": "A custodian shall authenticate instructions received from a bond official and shall act in accordance with such authenticated instructions."
+    }
+  ],
+  "confluenceContentId": "5855511210",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

@@ -1,0 +1,22 @@
+{
+  "frameworkId": "uk-dspt",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.dsptoolkit.nhs.uk/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.dsptoolkit.nhs.uk/",
+  "excerpts": [
+    {
+      "citation": "Opened page",
+      "text": "All organisations that have access to NHS patient data and systems must use the toolkit to provide assurance that appropriate data security measures are in place and that personal information is handled safely, securely and in accordance with relevant requirements."
+    }
+  ],
+  "confluenceContentId": "5856526363",
+  "versionMessage": "regulator-guidance 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

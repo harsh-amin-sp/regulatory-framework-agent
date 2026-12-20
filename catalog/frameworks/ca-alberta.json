@@ -1,0 +1,38 @@
+{
+  "frameworkId": "ca-alberta",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.qp.alberta.ca/documents/Acts/P06P5.pdf",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.qp.alberta.ca/documents/Acts/P06P5.pdf",
+  "excerpts": [
+    {
+      "citation": "Section 32",
+      "text": "Notification of loss or unauthorized access or disclosure 34.1(1) An organization having personal information under its control must, without unreasonable delay, provide notice to the 2003"
+    },
+    {
+      "citation": "Section 14",
+      "text": "(3) An organization referred to in subsection (1) or (2) must, before or at the time of collecting or transferring the information, notify the individual in writing or orally of (a) the way in which the individual may obtain access to written information about the organization\u2019s policies and practices with respect to service providers outside Canada, and (b) the name or position name or title of a person who is able to answer on behalf of the organization the individual\u2019s questions about the collection, use, disclosure or storage of personal information by service providers outside Canada for or on behalf of the organization."
+    },
+    {
+      "citation": "Section 23",
+      "text": "(1.1) Subject to subsections (2) to (4), on the request of an applicant made under subsection (1)(a) and taking into consideration what is reasonable, an organization must provide the applicant with access to the applicant\u2019s personal information where 2003"
+    },
+    {
+      "citation": "Section 25",
+      "text": "(3) An organization shall not provide access to personal information under subsection (1) if (a) the disclosure of the information could reasonably be expected to threaten the life or security of another individual; (b) the information would reveal personal information about another individual; (c) the information would reveal the identity of an individual who has in confidence provided an opinion about another individual and the individual providing the opinion does not consent to disclosure of his or her identity."
+    },
+    {
+      "citation": "Section 25",
+      "text": "(4) If an organization is reasonably able to sever the information referred to in subsection (2)(b) or (3)(a), (b) or (c) from a copy of the record that contains personal information about the applicant, the organization must provide the applicant with access to the part of the record containing the personal information after the information referred to in subsection (2)(b) or (3)(a), (b) or (c) has been severed. 2003 cP-6.5 s24;2009 c50 s15 Right to request correction 25(1) An individual may, in accordance with section 26, request an organization to correct an error or omission in the personal information about the individual that is under the control of the organization."
+    }
+  ],
+  "confluenceContentId": "5856100942",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}
