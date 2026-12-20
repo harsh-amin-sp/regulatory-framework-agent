@@ -1,0 +1,27 @@
+{
+  "frameworkId": "uk-psti",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2022/46",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2022/46/data.xml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/ukpga/2022/46/data.xml",
+  "excerpts": [
+    {
+      "citation": "Section 37",
+      "text": "37 1 A penalty imposed by a penalty notice must be of an amount that the Secretary of State considers to be\u2014 a appropriate, and b proportionate to the relevant breach in respect of which it is imposed. 2 In determining the amount of a penalty to be imposed by a penalty notice on a person, the Secretary of State must take into account the following matters (among others)\u2014 a the effects of the relevant breach in respect of which the penalty is imposed; b any action taken by the person to remedy the relevant breach or mitigate its effects. 3 In this section \u201c relevant breach \u201d has the same meaning as in section 36. The relevant maximum"
+    }
+  ],
+  "confluenceContentId": "5856362895",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

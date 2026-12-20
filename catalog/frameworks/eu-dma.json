@@ -1,0 +1,42 @@
+{
+  "frameworkId": "eu-dma",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1925",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1925",
+  "excerpts": [
+    {
+      "citation": "Article 34",
+      "text": "In particular, the right of access shall not extend to correspondence between the Commission and the competent authorities of the Member States."
+    },
+    {
+      "citation": "Article 34",
+      "text": "The right of access to the file of the Commission shall not extend to confidential information and internal documents of the Commission or the competent authorities of the Member States."
+    },
+    {
+      "citation": "Article 10",
+      "text": "Such a request may be made and granted at any time pending the assessment of the Commission pursuant to paragraph 1. 5. In assessing the request referred to in paragraphs 1 and 4, the Commission shall take into account, in particular, the impact of the compliance with the specific obligation on the grounds in paragraph 3, as well as the effects on the gatekeeper concerned and on third parties."
+    },
+    {
+      "citation": "Article 14",
+      "text": "The Commission shall take account of the legitimate interest of undertakings in the protection of their business secrets. 5. The competent authorities of the Member States may use the information received under paragraph 1 of this Article to request the Commission to examine the concentration pursuant to Article 22 of Regulation (EC) No 139/2004."
+    },
+    {
+      "citation": "Article 15",
+      "text": "Article 15 Obligation of an audit 1. Within 6 months after its designation pursuant to Article 3, a gatekeeper shall submit to the Commission an independently audited description of any techniques for profiling of consumers that the gatekeeper applies to or across its core platform services listed in the designation decision pursuant to Article 3(9)."
+    },
+    {
+      "citation": "Article 15",
+      "text": "The Commission shall transmit that audited description to the European Data Protection Board. 2. The Commission may adopt an implementing act referred to in Article 46(1), point (g), to develop the methodology and procedure of the audit. 3. The gatekeeper shall make publicly available an overview of the audited description referred to in paragraph 1. In doing so, the gatekeeper shall be entitled to take account of the need to respect its business secrets."
+    }
+  ],
+  "confluenceContentId": "5856559199",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

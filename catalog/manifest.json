@@ -145,15 +145,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855511240",
       "batch": 3,
       "copyFromContentId": "5794070765",
       "authority": "European Parliament and the Council",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022R2554"
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022R2554",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-nis2",
@@ -170,15 +171,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856493726",
       "batch": 3,
       "copyFromContentId": "5793644811",
       "authority": "European Parliament and the Council",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022L2555"
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022L2555",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-gdpr",
@@ -195,15 +197,16 @@
       "interregion": "GDPR can apply outside the Union. It does not replace a local privacy statute.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855511259",
       "batch": 3,
       "copyFromContentId": "5793906866",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32016R0679"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32016R0679",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-eidas",
@@ -220,15 +223,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1183",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856002684",
       "batch": 3,
       "copyFromContentId": "5794136555",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024R1183"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024R1183",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-cra",
@@ -245,15 +249,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855674992",
       "batch": 3,
       "copyFromContentId": "5794431288",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024R2847"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024R2847",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-ai-act",
@@ -295,15 +300,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0881",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855871765",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32019R0881"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32019R0881",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-machinery",
@@ -320,15 +326,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1230",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856526422",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32023R1230"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32023R1230",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-red",
@@ -345,15 +352,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R0030",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855445578",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022R0030"
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022R0030",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-data-act",
@@ -370,15 +378,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2854",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856493678",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32023R2854"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32023R2854",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-dga",
@@ -395,15 +404,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R0868",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856559189",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022R0868"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022R0868",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-ehds",
@@ -420,15 +430,16 @@
       "interregion": "Health data access can involve a cross-border health data access body. Confirm the role before reuse outside the Union.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0327",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856493698",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32025R0327"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32025R0327",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-cer",
@@ -445,15 +456,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2557",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855806200",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022L2557"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022L2557",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-nccs",
@@ -470,15 +482,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1366",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856362945",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024R1366"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024R1366",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-part-is-2022",
@@ -495,15 +508,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1645",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855675041",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022R1645"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022R1645",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-part-is-2023",
@@ -520,15 +534,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0203",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856395626",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32023R0203"
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32023R0203",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-r155",
@@ -551,9 +566,10 @@
       "batch": 3,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "eu-r156",
@@ -576,9 +592,10 @@
       "batch": 3,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "eu-solvency2",
@@ -595,15 +612,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0138",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856395636",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32009L0138"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32009L0138",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-psd2",
@@ -620,15 +638,16 @@
       "interregion": "A payment provider can be passported across Member States. Successor proposals are tracked separately.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855904386",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32015L2366"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32015L2366",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-psd3",
@@ -651,9 +670,10 @@
       "batch": 3,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "eu-psr",
@@ -676,9 +696,10 @@
       "batch": 3,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "eu-mifid2",
@@ -695,15 +716,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0065",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856035851",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32014L0065"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32014L0065",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-dsa",
@@ -720,15 +742,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855675011",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022R2065"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022R2065",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-dma",
@@ -745,15 +768,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1925",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856559199",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022R1925"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32022R1925",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-eprivacy",
@@ -770,15 +794,16 @@
       "interregion": "National transposition differs. Confirm the Member State text before an audit.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856395578",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32002L0058"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32002L0058",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-amlr",
@@ -795,15 +820,16 @@
       "interregion": "The Regulation is directly applicable. Group-wide due diligence can still leave a local-entity duty.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1624",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855478232",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024R1624"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024R1624",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-amld6",
@@ -820,15 +846,16 @@
       "interregion": "Beneficial-ownership access can be requested across Member States. Confirm the national transposition.",
       "officialUrl": "https://eur-lex.europa.eu/eli/dir/2024/1640/oj/eng",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855871735",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024L1640"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024L1640",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-mica",
@@ -845,15 +872,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855838951",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32023R1114"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32023R1114",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-tfr",
@@ -870,15 +898,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1113",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855904396",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32023R1113"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32023R1113",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-mdr",
@@ -895,15 +924,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0745",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855806220",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32017R0745"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32017R0745",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-ivdr",
@@ -920,15 +950,16 @@
       "interregion": "Confirm whether the duty applies to an EU establishment, an offering into the Union, or a third-country ICT provider.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0746",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856624700",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32017R0746"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32017R0746",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-eecc",
@@ -945,15 +976,16 @@
       "interregion": "Security duties overlap NIS 2 for many providers. Read both before you scope an entity.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018L1972",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856166560",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32018L1972"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32018L1972",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-eudpr",
@@ -970,15 +1002,16 @@
       "interregion": "This regulation applies to Union institutions. A private company usually looks to GDPR instead.",
       "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1725",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856100952",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32018R1725"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32018R1725",
+      "sourceTier": "official-text"
     },
     {
       "id": "eu-ipr",
@@ -995,15 +1028,16 @@
       "interregion": "Applicability dates differ for euro-area and non-euro providers. Read the official text for the date that applies.",
       "officialUrl": "https://eur-lex.europa.eu/eli/reg/2024/886/oj/eng",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855675031",
       "batch": 3,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024R0886"
+      "authority": "European Parliament and the Council",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024R0886",
+      "sourceTier": "official-text"
     },
     {
       "id": "uk-dpa",
@@ -1020,15 +1054,16 @@
       "interregion": "A UK group entity can also face EU instruments when it offers services into the Union or supports an in-scope EU affiliate.",
       "officialUrl": "https://www.legislation.gov.uk/ukpga/2018/12",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855806210",
       "batch": 4,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "authority": "Parliament of the United Kingdom",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "uk-pecr",
@@ -1045,15 +1080,16 @@
       "interregion": "A UK group entity can also face EU instruments when it offers services into the Union or supports an in-scope EU affiliate.",
       "officialUrl": "https://www.legislation.gov.uk/uksi/2003/2426",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856362875",
       "batch": 4,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "authority": "Secretary of State (United Kingdom)",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "uk-nis",
@@ -1070,15 +1106,16 @@
       "interregion": "The UK regime is not the EU NIS 2 transposition. Read the UK instrument for a UK entity.",
       "officialUrl": "https://www.legislation.gov.uk/uksi/2018/506",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855904366",
       "batch": 4,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "authority": "Secretary of State (United Kingdom)",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "uk-psti",
@@ -1095,15 +1132,16 @@
       "interregion": "UK product-security duties are separate from the EU Cyber Resilience Act.",
       "officialUrl": "https://www.legislation.gov.uk/ukpga/2022/46",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856362895",
       "batch": 4,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "authority": "Parliament of the United Kingdom",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "uk-tsa",
@@ -1120,15 +1158,16 @@
       "interregion": "A UK group entity can also face EU instruments when it offers services into the Union or supports an in-scope EU affiliate.",
       "officialUrl": "https://www.legislation.gov.uk/ukpga/2021/31",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856002644",
       "batch": 4,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "authority": "Parliament of the United Kingdom",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "uk-mlr",
@@ -1145,15 +1184,16 @@
       "interregion": "A UK group entity can also face EU instruments when it offers services into the Union or supports an in-scope EU affiliate.",
       "officialUrl": "https://www.legislation.gov.uk/uksi/2017/692",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856100921",
       "batch": 4,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "authority": "The Treasury (United Kingdom)",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "uk-psr",
@@ -1170,15 +1210,16 @@
       "interregion": "The UK regulations are the retained regime. They are not the EU PSD3 proposal.",
       "officialUrl": "https://www.legislation.gov.uk/uksi/2017/752",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856002632",
       "batch": 4,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "authority": "The Treasury (United Kingdom)",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "uk-osa",
@@ -1195,15 +1236,16 @@
       "interregion": "A UK group entity can also face EU instruments when it offers services into the Union or supports an in-scope EU affiliate.",
       "officialUrl": "https://www.legislation.gov.uk/ukpga/2023/50",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856035774",
       "batch": 4,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "authority": "Parliament of the United Kingdom",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "uk-fsma-2023",
@@ -1220,15 +1262,16 @@
       "interregion": "This is the UK counterpart topic to DORA third-party oversight. It is a different statute.",
       "officialUrl": "https://www.legislation.gov.uk/ukpga/2023/29",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856591897",
       "batch": 4,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "authority": "Parliament of the United Kingdom",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "uk-opres",
@@ -1251,9 +1294,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "uk-smcr",
@@ -1270,15 +1314,16 @@
       "interregion": "A UK group entity can also face EU instruments when it offers services into the Union or supports an in-scope EU affiliate.",
       "officialUrl": "https://www.fca.org.uk/firms/senior-managers-certification-regime",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856362905",
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "uk-dspt",
@@ -1295,15 +1340,16 @@
       "interregion": "A UK group entity can also face EU instruments when it offers services into the Union or supports an in-scope EU affiliate.",
       "officialUrl": "https://www.dsptoolkit.nhs.uk/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856526363",
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "ch-fadp",
@@ -1326,9 +1372,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ch-finma-op",
@@ -1345,15 +1392,16 @@
       "interregion": "A Swiss entity in an EU financial group can also face DORA through the group or a contractual flow-down.",
       "officialUrl": "https://www.finma.ch/en/documentation/circulars/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856526432",
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "ch-finma-out",
@@ -1370,15 +1418,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.finma.ch/en/documentation/circulars/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856068172",
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "us-hipaa",
@@ -1395,15 +1444,16 @@
       "interregion": "Federal sector rules and state privacy statutes can apply to the same tenant. Map each instrument separately.",
       "officialUrl": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856068152",
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "us-glba",
@@ -1420,15 +1470,16 @@
       "interregion": "Banking agencies have parallel safeguard guidelines. Confirm which regulator applies.",
       "officialUrl": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855675021",
       "batch": 4,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "authority": "Federal Trade Commission",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "us-sox",
@@ -1476,9 +1527,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "us-nerc",
@@ -1495,15 +1547,16 @@
       "interregion": "NERC entities can sit in the United States, Canada, or the cross-border interconnection. Read the applicable standard version.",
       "officialUrl": "https://www.nerc.com/pa/Stand/Pages/ReliabilityStandards.aspx",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856035841",
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "us-nydfs",
@@ -1526,9 +1579,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "us-ccpa",
@@ -1551,9 +1605,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "us-vcdpa",
@@ -1576,9 +1631,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "us-cpa",
@@ -1601,9 +1657,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "us-ctdpa",
@@ -1626,9 +1683,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "us-tdpsa",
@@ -1651,9 +1709,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "us-bipa",
@@ -1676,9 +1735,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "us-shield",
@@ -1701,9 +1761,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "us-201cmr",
@@ -1726,9 +1787,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "us-sec-cyber",
@@ -1745,15 +1807,16 @@
       "interregion": "Federal sector rules and state privacy statutes can apply to the same tenant. Map each instrument separately.",
       "officialUrl": "https://www.ecfr.gov/current/title-17/chapter-II/part-229/subpart-229.100/section-229.106",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855445568",
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "us-dfars",
@@ -1770,15 +1833,16 @@
       "interregion": "Flow-down can apply to subcontractors outside the United States.",
       "officialUrl": "https://www.ecfr.gov/current/title-48/chapter-2/subchapter-H/part-252/section-252.204-7012",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856068142",
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "us-cmmc",
@@ -1795,15 +1859,16 @@
       "interregion": "Federal sector rules and state privacy statutes can apply to the same tenant. Map each instrument separately.",
       "officialUrl": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-G/part-170",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856035784",
       "batch": 4,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "authority": "Department of Defense",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "us-bsa",
@@ -1820,15 +1885,16 @@
       "interregion": "Federal sector rules and state privacy statutes can apply to the same tenant. Map each instrument separately.",
       "officialUrl": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855511210",
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "us-ferpa",
@@ -1845,15 +1911,16 @@
       "interregion": "Federal sector rules and state privacy statutes can apply to the same tenant. Map each instrument separately.",
       "officialUrl": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855511249",
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "us-cjis",
@@ -1876,9 +1943,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "us-itar",
@@ -1895,15 +1963,16 @@
       "interregion": "A remote worker or a cloud region outside the United States can change the analysis. This page does not describe how to move defense articles.",
       "officialUrl": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-M",
       "identityChecked": true,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856591967",
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "us-fda-cyber",
@@ -1926,9 +1995,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "us-circia",
@@ -1951,9 +2021,10 @@
       "batch": 4,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ca-pipeda",
@@ -1970,15 +2041,16 @@
       "interregion": "A Canadian affiliate of a foreign group can face PIPEDA and a foreign privacy statute together.",
       "officialUrl": "https://laws-lois.justice.gc.ca/eng/acts/P-8.6/index.html",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5856624671",
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ca-quebec",
@@ -1995,15 +2067,16 @@
       "interregion": "Quebec duties can apply to an enterprise outside Quebec that collects information from people in Quebec.",
       "officialUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855838913",
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "ca-alberta",
@@ -2020,15 +2093,16 @@
       "interregion": "Provincial and federal privacy statutes can overlap. Confirm which one applies.",
       "officialUrl": "https://www.qp.alberta.ca/documents/Acts/P06P5.pdf",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856100942",
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "ca-bc",
@@ -2045,15 +2119,16 @@
       "interregion": "Confirm whether PIPEDA or this Act applies to the activity.",
       "officialUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856002664",
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "ca-osfi-b13",
@@ -2076,9 +2151,10 @@
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ca-osfi-b10",
@@ -2101,9 +2177,10 @@
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ca-pcmltfa",
@@ -2120,15 +2197,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://laws-lois.justice.gc.ca/eng/acts/P-24.501/index.html",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5855838903",
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ca-phipa",
@@ -2151,9 +2229,10 @@
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ca-rpaa",
@@ -2176,9 +2255,10 @@
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ca-c27",
@@ -2195,15 +2275,16 @@
       "interregion": "If the bill did not pass, PIPEDA remains the federal private-sector statute.",
       "officialUrl": "https://www.parl.ca/legisinfo/en/bill/44-1/c-27",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5855445529",
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "br-lgpd",
@@ -2220,15 +2301,16 @@
       "interregion": "The LGPD can apply to a controller outside Brazil.",
       "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856362885",
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "br-bcb",
@@ -2251,9 +2333,10 @@
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "mx-lfpdppp",
@@ -2270,15 +2353,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856559209",
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "ar-pdpa",
@@ -2301,9 +2385,10 @@
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "cl-pd",
@@ -2326,9 +2411,10 @@
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "co-1581",
@@ -2345,15 +2431,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5856035764",
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "pe-29733",
@@ -2376,9 +2463,10 @@
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "uy-18331",
@@ -2395,15 +2483,16 @@
       "interregion": "Confirm the current EU adequacy position before a transfer to Uruguay.",
       "officialUrl": "https://www.impo.com.uy/bases/leyes/18331-2008",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856362935",
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "au-privacy",
@@ -2420,15 +2509,16 @@
       "interregion": "The Act can apply to an organization carrying on business in Australia even if it is not incorporated there.",
       "officialUrl": "https://www.legislation.gov.au/C2004A03712/latest/text",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5855904376",
       "batch": 5,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "authority": "Parliament of Australia",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "au-soci",
@@ -2445,15 +2535,16 @@
       "interregion": "Foreign owners of Australian assets can have reporting duties.",
       "officialUrl": "https://www.legislation.gov.au/C2018A00029/latest/text",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856559169",
       "batch": 5,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "authority": "Parliament of Australia",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "au-cps234",
@@ -2476,9 +2567,10 @@
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "au-cps230",
@@ -2495,15 +2587,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.apra.gov.au/operational-risk-management",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856166530",
       "batch": 5,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "authority": "Australian Prudential Regulation Authority",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "au-aml",
@@ -2520,15 +2613,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.legislation.gov.au/C2006A00169/latest/text",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5855806180",
       "batch": 5,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "authority": "Parliament of Australia",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "au-cdr",
@@ -2545,15 +2639,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.legislation.gov.au/C2010A00051/latest/text",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5855806190",
       "batch": 5,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "authority": "Parliament of Australia",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "au-ism",
@@ -2576,9 +2671,10 @@
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "nz-privacy",
@@ -2601,9 +2697,10 @@
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "nz-aml",
@@ -2626,9 +2723,10 @@
       "batch": 5,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "jp-appi",
@@ -2645,15 +2743,16 @@
       "interregion": "The Act has extraterritorial provisions. Confirm them in the English text the PPC publishes.",
       "officialUrl": "https://www.ppc.go.jp/en/legal/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5856166540",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "jp-fisc",
@@ -2670,15 +2769,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.fisc.or.jp/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5856002654",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "jp-mynumber",
@@ -2695,15 +2795,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.ppc.go.jp/en/legal/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5856166550",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "kr-pipa",
@@ -2720,15 +2821,16 @@
       "interregion": "Overseas controllers can be in scope when they target data subjects in Korea.",
       "officialUrl": "https://www.pipc.go.kr/eng/index.do",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5855675001",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "kr-eft",
@@ -2745,15 +2847,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://elaw.klri.re.kr/eng_service/main.do",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5855511220",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "kr-credit",
@@ -2770,15 +2873,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://elaw.klri.re.kr/eng_service/main.do",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5855871745",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "kr-ismsp",
@@ -2801,9 +2905,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "cn-pipl",
@@ -2826,9 +2931,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "cn-csl",
@@ -2851,9 +2957,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "cn-dsl",
@@ -2876,9 +2983,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "cn-mlps",
@@ -2901,9 +3009,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "cn-genai",
@@ -2920,15 +3029,16 @@
       "interregion": "A service offered into China from abroad can still be in scope. Confirm the measures.",
       "officialUrl": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5855740506",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "hk-pdpo",
@@ -2951,9 +3061,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "hk-spm",
@@ -2976,9 +3087,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "tw-pdpa",
@@ -2995,15 +3107,16 @@
       "interregion": "Taiwan is a separate jurisdiction from mainland China and Hong Kong.",
       "officialUrl": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=I0050021",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5855740516",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "in-dpdp",
@@ -3020,15 +3133,16 @@
       "interregion": "Significant data fiduciaries can have extra duties. The Act can apply to processing outside India.",
       "officialUrl": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856100901",
       "batch": 6,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "authority": "Parliament of India",
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "in-it",
@@ -3051,9 +3165,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "in-spdi",
@@ -3076,9 +3191,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "in-rbi-it",
@@ -3095,15 +3211,16 @@
       "interregion": "A foreign bank's Indian operations can be in scope.",
       "officialUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12569",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5855478222",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "Reserve Bank of India",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "in-rbi-out",
@@ -3120,15 +3237,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5855511200",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "Reserve Bank of India",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "in-certin",
@@ -3151,9 +3269,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "in-aadhaar",
@@ -3176,9 +3295,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "in-sebi",
@@ -3195,15 +3315,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.sebi.gov.in/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856068132",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "sg-pdpa",
@@ -3226,9 +3347,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "sg-mas-trm",
@@ -3245,15 +3367,16 @@
       "interregion": "An MAS-regulated entity can outsource to a provider outside Singapore and remain accountable.",
       "officialUrl": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856068182",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "sg-csa",
@@ -3270,15 +3393,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://sso.agc.gov.sg/Act/CA2018",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856559219",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "sg-psa",
@@ -3295,15 +3419,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://sso.agc.gov.sg/Act/PSA2019",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856395616",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "my-pdpa",
@@ -3320,15 +3445,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.pdp.gov.my/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5855445549",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "my-csa",
@@ -3345,15 +3471,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.nacsa.gov.my/",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856362925",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "my-rmit",
@@ -3376,9 +3503,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "id-pdp",
@@ -3401,9 +3529,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "th-pdpa",
@@ -3426,9 +3555,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "th-cyber",
@@ -3451,9 +3581,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ph-dpa",
@@ -3476,9 +3607,10 @@
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "vn-pdpd",
@@ -3495,15 +3627,16 @@
       "interregion": "Cross-border transfer conditions are specific. Do not treat a GDPR mechanism as a substitute.",
       "officialUrl": "https://vanban.chinhphu.vn/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5855511278",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "vn-csl",
@@ -3520,15 +3653,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://vanban.chinhphu.vn/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5856100962",
       "batch": 6,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ae-pdpl",
@@ -3545,15 +3679,16 @@
       "interregion": "Choose the federal law, DIFC law, or ADGM regulations based on the establishment. They are not interchangeable.",
       "officialUrl": "https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5855674952",
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "ae-difc",
@@ -3576,9 +3711,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ae-adgm",
@@ -3601,9 +3737,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ae-ia",
@@ -3620,15 +3757,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.tdra.gov.ae/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5855871715",
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "sa-pdpl",
@@ -3651,9 +3789,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "sa-sama",
@@ -3676,9 +3815,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "sa-nca",
@@ -3701,9 +3841,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "qa-pdppl",
@@ -3726,9 +3867,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "bh-pdpl",
@@ -3751,9 +3893,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "il-ppl",
@@ -3776,9 +3919,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "tr-kvkk",
@@ -3820,15 +3964,16 @@
       "interregion": "POPIA can apply to a responsible party outside South Africa in the situations it states.",
       "officialUrl": "https://www.gov.za/documents/protection-personal-information-act",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856559229",
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "za-fs-cyber",
@@ -3845,15 +3990,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.fsca.co.za/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856002741",
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "ng-ndpa",
@@ -3870,15 +4016,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://ndpc.gov.ng/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856526383",
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "ke-dpa",
@@ -3901,9 +4048,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "eg-pdpl",
@@ -3926,9 +4074,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "gh-dpa",
@@ -3945,15 +4094,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.dataprotection.org.gh/",
       "identityChecked": false,
-      "checkedOn": "",
-      "pageStatus": "verification-pending",
+      "checkedOn": "2026-12-20",
+      "pageStatus": "checked",
       "confluenceContentId": "5856002751",
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
-      "mappingExtracted": false,
-      "summaryUrl": ""
+      "lastRunOn": "2026-12-20",
+      "mappingExtracted": true,
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "rw-dpp",
@@ -3970,15 +4120,16 @@
       "interregion": "A local entity, a parent group, and a foreign vendor can each carry a different duty for the same account.",
       "officialUrl": "https://www.risa.gov.rw/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856526412",
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "ru-152",
@@ -3995,15 +4146,16 @@
       "interregion": "Localization and cross-border transfer rules are specific. Do not treat a GDPR mechanism as compliance.",
       "officialUrl": "http://www.kremlin.ru/acts/bank/24154",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856395588",
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "official-text"
     },
     {
       "id": "kz-pd",
@@ -4026,9 +4178,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "ua-pd",
@@ -4051,9 +4204,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "iso-27001",
@@ -4076,9 +4230,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "nist-csf",
@@ -4095,15 +4250,16 @@
       "interregion": "Many contracts incorporate the framework. The contract, not the framework alone, creates the duty.",
       "officialUrl": "https://www.nist.gov/cyberframework",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
-      "pageStatus": "checked",
+      "checkedOn": "",
+      "pageStatus": "verification-pending",
       "confluenceContentId": "5856591947",
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "nist-800-53",
@@ -4120,15 +4276,16 @@
       "interregion": "A contractor can inherit a baseline through a federal contract.",
       "officialUrl": "https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5855740526",
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "pci-dss",
@@ -4145,15 +4302,16 @@
       "interregion": "A multinational merchant can have one cardholder-data environment and several privacy statutes.",
       "officialUrl": "https://www.pcisecuritystandards.org/document_library/",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856002693",
       "batch": 7,
       "copyFromContentId": "",
-      "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "authority": "PCI Security Standards Council",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     },
     {
       "id": "swift-cscf",
@@ -4176,9 +4334,10 @@
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": ""
     },
     {
       "id": "basel-opres",
@@ -4195,15 +4354,16 @@
       "interregion": "Local adoption differs. DORA, CPS 230, and PRA operational resilience are separate instruments.",
       "officialUrl": "https://www.bis.org/bcbs/publ/d516.htm",
       "identityChecked": true,
-      "checkedOn": "2026-12-03",
+      "checkedOn": "2026-12-20",
       "pageStatus": "checked",
       "confluenceContentId": "5856002614",
       "batch": 7,
       "copyFromContentId": "",
       "authority": "[INFO GAP]",
-      "lastRunOn": "2026-12-03",
+      "lastRunOn": "2026-12-20",
       "mappingExtracted": false,
-      "summaryUrl": ""
+      "summaryUrl": "",
+      "sourceTier": "regulator-guidance"
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "frameworkId": "eu-amld6",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/1640/oj/eng",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/eli/dir/2024/1640/oj/eng",
+  "excerpts": [
+    {
+      "citation": "Article 10",
+      "text": "A specific mention of the fact that there are discrepancies reported shall be included in the central registers until the discrepancy is resolved and be visible to any person or entity granted access under Articles 11 and 12 of this Directive."
+    },
+    {
+      "citation": "Article 10",
+      "text": "Those checks shall adhere at least to the following safeguards: (a) with respect to natural persons, where the business premises or registered office are the same as the natural person\u2019s private residence, the on-site inspection shall be subject to prior judicial authorisation; (b) any procedural safeguard in place in the Member State to protect the legal privilege shall be respected and no information protected by legal privilege shall be accessed."
+    },
+    {
+      "citation": "Article 11",
+      "text": "The Commission shall make the information on the access by competent authorities and obliged entities, including any change to it, available to the other Member States."
+    },
+    {
+      "citation": "Article 11",
+      "text": "Member States shall update that notification when there are any changes to the list of competent authorities or categories of obliged entities or to the extent of access granted to obliged entities."
+    },
+    {
+      "citation": "Article 12",
+      "text": "In addition, Member States shall ensure that entities in charge of the central registers refrain from disclosing the identity of any third-country counterpart of Union AML/CFT competent authorities referred to in Article 2(1), point 44(a) and (c), of Regulation (EU) 2024/1624, for as long as necessary to protect the analyses or investigations of that authority."
+    },
+    {
+      "citation": "Article 12",
+      "text": "Member States shall ensure that, where central registers do not disclose the identity of the entity having consulted the beneficial ownership information, any extension of that period shall only be granted on the basis of a justified request by the authority in the third country, for a maximum period of 1 year, after which a new justified request for extension shall be submitted by that authority."
+    }
+  ],
+  "confluenceContentId": "5855871735",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

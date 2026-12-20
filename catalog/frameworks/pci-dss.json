@@ -1,0 +1,17 @@
+{
+  "frameworkId": "pci-dss",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.pcisecuritystandards.org/document_library/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.pcisecuritystandards.org/document_library/",
+  "excerpts": [],
+  "confluenceContentId": "5856002693",
+  "versionMessage": "regulator-guidance 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

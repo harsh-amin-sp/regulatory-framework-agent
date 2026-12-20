@@ -1,0 +1,31 @@
+{
+  "frameworkId": "au-privacy",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.au/C2004A03712/latest/text",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2004A03712/2026-12-10/2026-12-10/text/original/epub/OEBPS/document_1/document_1.html",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.au/C2004A03712/2026-12-10/2026-12-10/text/original/epub/OEBPS/document_1/document_1.html",
+  "excerpts": [
+    {
+      "citation": "Opened page",
+      "text": "Civil penalty: 2,000 penalty units. 20Q Security of credit reporting information (1) If a credit reporting body holds credit reporting information, the body must take such steps as are reasonable in the circumstances to protect the information: (a) from misuse, interference and loss; and (b) from unauthorised access, modification or disclosure."
+    },
+    {
+      "citation": "Opened page",
+      "text": "Note: See section 21NA. 26WD Exception\u2014notification under the My Health Records Act 2012 If: (a) an unauthorised access to information; or (b) an unauthorised disclosure of information; or (c) a loss of information; has been, or is required to be, notified under section 75 of the My Health Records Act 2012 , this Part does not apply in relation to the access, disclosure or loss."
+    }
+  ],
+  "confluenceContentId": "5855904376",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

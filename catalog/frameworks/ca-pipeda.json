@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ca-pipeda",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/P-8.6/index.html",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856624671",
+  "versionMessage": "verification-pending 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

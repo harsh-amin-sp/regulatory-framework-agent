@@ -1,0 +1,22 @@
+{
+  "frameworkId": "za-fs-cyber",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.fsca.co.za/",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.fsca.co.za/",
+  "excerpts": [
+    {
+      "citation": "Opened page",
+      "text": "Open Finance is thus a framework to allow consumers and companies to access and share their financial data with third-party providers who can then use that data to develop innovative products, provided there is explicit and informed customer consent."
+    }
+  ],
+  "confluenceContentId": "5856002741",
+  "versionMessage": "regulator-guidance 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

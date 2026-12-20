@@ -1,0 +1,39 @@
+{
+  "frameworkId": "uk-pecr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2003/2426",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2003/2426/data.xml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/uksi/2003/2426/data.xml",
+  "excerpts": [
+    {
+      "citation": "Regulation 23",
+      "text": "23 A person shall neither transmit, nor instigate the transmission of, a communication for the purposes of direct marketing by means of electronic mail\u2014 a where the identity of the person on whose behalf the communication has been sent has been disguised or concealed; ... b where a valid address to which the recipient of the communication may send a request that such communications cease has not been provided; c where that electronic mail would contravene regulation 7 of the Electronic Commerce ( EC Directive) Regulations 2002; or d where that electronic mail encourages recipients to visit websites which contravene that regulation."
+    },
+    {
+      "citation": "Regulation 29A",
+      "text": "29A 1 Where regulations 28 and 29 apply, communications providers must establish and maintain internal procedures for responding to requests for access to users\u2019 personal data. 2 Communications providers shall on demand provide the Information Commission with information about\u2014 a those procedures; b the number of requests received; c the legal justification for the request; and d the communications provider\u2019s response."
+    },
+    {
+      "citation": "Regulation 34",
+      "text": "34 In regulation 3 of the Telecommunications (Lawful Business Practice) (Interception of Communications) Regulations 2000 , for paragraph (3), there shall be substituted\u2014 3 Conduct falling within paragraph (1)(a)(i) above is authorised only to the extent that Article 5 of Directive 2002/58/EC of the European Parliament and of the Council of 12 July 2002 concerning the processing of personal data and the protection of privacy in the electronic communications sector so permits. . Amendment to the Electronic Communications (Universal Service) Order 2003"
+    },
+    {
+      "citation": "Regulation 5A",
+      "text": "The inventory shall only include information necessary for this purpose. 9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Personal data breach: audit"
+    }
+  ],
+  "confluenceContentId": "5856362875",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

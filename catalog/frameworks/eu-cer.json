@@ -1,0 +1,38 @@
+{
+  "frameworkId": "eu-cer",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2557",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2557",
+  "excerpts": [
+    {
+      "citation": "Article 10",
+      "text": "That support may include developing guidance materials and methodologies, supporting the organisation of exercises to test their resilience and providing advice and training to the personnel of critical entities."
+    },
+    {
+      "citation": "Article 14",
+      "text": "They shall be carried out for the sole purpose of evaluating a potential security risk to the critical entity concerned. 3. A background check as referred to in paragraph 1 shall, at least: (a) corroborate the identity of the person who is the subject of the background check; (b) check the criminal records of that person with regards to offences which would be relevant for a specific position."
+    },
+    {
+      "citation": "Article 15",
+      "text": "In order to determine the significance of a disruption, the following parameters shall, in particular, be taken into account: (a) the number and proportion of users affected by the disruption; (b) the duration of the disruption; (c) the geographical area affected by the disruption, taking into account whether the area is geographically isolated."
+    },
+    {
+      "citation": "Article 17",
+      "text": "Member States shall notify the Commission, without undue delay, of the identity of such critical entities and of the information they provide under this paragraph."
+    },
+    {
+      "citation": "Article 21",
+      "text": "Those orders shall take into account, in particular, the seriousness of the infringement. 4. Member State shall ensure that the powers provided for in paragraphs 1, 2 and 3 can only be exercised subject to appropriate safeguards."
+    }
+  ],
+  "confluenceContentId": "5855806200",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

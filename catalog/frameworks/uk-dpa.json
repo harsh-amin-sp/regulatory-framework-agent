@@ -1,0 +1,39 @@
+{
+  "frameworkId": "uk-dpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2018/12",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2018/12/data.xml",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.uk/ukpga/2018/12/data.xml",
+  "excerpts": [
+    {
+      "citation": "Section 91",
+      "text": "91 1 The sixth data protection principle is that personal data must be processed in a manner that includes taking appropriate security measures as regards risks that arise from processing personal data. 2 The risks referred to in subsection (1) include (but are not limited to) accidental or unauthorised access to, or destruction, loss, use, modification or disclosure of, personal data."
+    },
+    {
+      "citation": "Section 106",
+      "text": "106 A processor, and any person acting under the authority of a controller or processor, who has access to personal data may not process the data except\u2014 a on instructions from the controller, or b to comply with a legal obligation."
+    },
+    {
+      "citation": "Section 131",
+      "text": "131 1 No enactment or rule of law prohibiting or restricting the disclosure of information precludes a person from providing the Commission with information necessary for the discharge of the Commission's functions. 2 But this section does not authorise the making of a disclosure which is prohibited by any of Parts 1 to 7 or Chapter 1 of Part 9 of the Investigatory Powers Act 2016. 3 Until the repeal of Part 1 of the Regulation of Investigatory Powers Act 2000 by paragraphs 45 and 54 of Schedule 10 to the Investigatory Powers Act 2016 is fully in force, subsection (2) has effect as if it included a reference to that Part."
+    },
+    {
+      "citation": "Section 134",
+      "text": "134 The Commission may require a person other than a data subject or a data protection officer to pay a reasonable fee for a service provided to the person, or at the person's request, which the Commission is required or authorised to provide under the data protection legislation."
+    }
+  ],
+  "confluenceContentId": "5855806210",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

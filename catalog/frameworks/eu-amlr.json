@@ -1,0 +1,42 @@
+{
+  "frameworkId": "eu-amlr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1624",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1624",
+  "excerpts": [
+    {
+      "citation": "Article 11",
+      "text": "Obliged entities shall ensure that the persons directly or indirectly participating in implementation of this Regulation, Regulation (EU) 2023/1113 and any administrative act issued by any supervisor, have access to all information and data necessary to perform their tasks. 6. The compliance manager shall regularly report on the implementation of the obliged entity\u2019s internal policies, procedures and controls to the management body."
+    },
+    {
+      "citation": "Article 16",
+      "text": "Obliged entities within the group shall implement those group-wide policies, procedures and controls, taking into account their specificities and the risks to which they are exposed."
+    },
+    {
+      "citation": "Article 16",
+      "text": "For the purposes of the first subparagraph, where a group has establishments in more than one Member State and, for groups whose head office is located in the Union, in third countries, parent undertakings shall take into account the information published by the authorities of all the Member States or third countries where the group\u2019s establishments are located. 2. Compliance functions shall be established at the level of the group."
+    },
+    {
+      "citation": "Article 19",
+      "text": "When developing the draft regulatory technical standards referred to in the first subparagraph, AMLA shall take due account of the inherent levels of risks of the business models of the different types of obliged entities and of the risk assessment at Union level conducted by the Commission pursuant to Article 7 of Directive (EU) 2024/1640. 10. Power is delegated to the Commission to supplement this Regulation by adopting the regulatory technical standards referred to in paragraph 9 of this Article in accordance with Articles 49 to 52 of Regulation (EU) 2024/1620."
+    },
+    {
+      "citation": "Article 20",
+      "text": "Where situations of lower risk are identified, obliged entities may apply simplified due diligence measures pursuant to Section 3 of this Chapter. 3. By 10 July 2026, AMLA shall issue guidelines on the risk variables and risk factors to be taken into account by obliged entities when entering into business relationships or carrying out occasional transactions. 4. Obliged entities shall at all times be able to demonstrate to their supervisors that the measures taken are appropriate in view of the risks of money laundering and terrorist financing that have been identified."
+    },
+    {
+      "citation": "Article 22",
+      "text": "Where the performance of identity verification referred to in the second subparagraph may tip off the customer that the obliged entity has doubts regarding the beneficial ownership of the legal entity, the obliged entity shall abstain from verifying the senior managing officials\u2019 identity, and shall instead record the steps taken to ascertain the identity of the beneficial owners and senior managing officials."
+    }
+  ],
+  "confluenceContentId": "5855478232",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

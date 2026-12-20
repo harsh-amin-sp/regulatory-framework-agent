@@ -1,0 +1,38 @@
+{
+  "frameworkId": "eu-mifid2",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0065",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0065",
+  "excerpts": [
+    {
+      "citation": "Article 1",
+      "text": "Any investment firms which, on an organised, frequent, systematic and substantial basis, deal on own account when executing client orders outside a regulated market, an MTF or an OTF shall operate in accordance with Title III of Regulation (EU) No 600/2014. Without prejudice to Articles 23 and 28 of Regulation (EU) No 600/2014, all transactions in financial instruments as referred to in the first and the second subparagraphs which are not concluded on multilateral systems or systematic internalisers shall comply with the relevant provisions of Title III of Regulation (EU) No 600/2014."
+    },
+    {
+      "citation": "Article 10",
+      "text": "The competent authorities shall refuse authorisation if, taking into account the need to ensure the sound and prudent management of an investment firm, they are not satisfied as to the suitability of the shareholders or members that have qualifying holdings."
+    },
+    {
+      "citation": "Article 10",
+      "text": "Article 10 Shareholders and members with qualifying holdings 1. The competent authorities shall not authorise the provision of investment services or performance of investment activities by an investment firm until they have been informed of the identities of the shareholders or members, whether direct or indirect, natural or legal persons, that have qualifying holdings and the amounts of those holdings."
+    },
+    {
+      "citation": "Article 11",
+      "text": "A decision by the competent authority that has authorised the investment firm in which the acquisition is proposed shall indicate any views or reservations expressed by the competent authority responsible for the proposed acquirer. 3. Member States shall require that, if an investment firm becomes aware of any acquisitions or disposals of holdings in its capital that cause holdings to exceed or fall below any of the thresholds referred to in the first subparagraph of paragraph 1, that investment firm is to inform the competent authority without delay."
+    },
+    {
+      "citation": "Article 14",
+      "text": "Article 14 Membership of an authorised investor compensation scheme The competent authority shall verify that any entity seeking authorisation as an investment firm meets its obligations under Directive 97/9/EC at the time of authorisation."
+    }
+  ],
+  "confluenceContentId": "5856035851",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

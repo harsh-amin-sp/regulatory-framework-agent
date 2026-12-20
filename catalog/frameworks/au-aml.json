@@ -1,0 +1,27 @@
+{
+  "frameworkId": "au-aml",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.au/C2006A00169/latest/text",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2006A00169/2026-11-27/2026-11-27/text/original/epub/OEBPS/document_1/document_1.html",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.au/C2006A00169/2026-11-27/2026-11-27/text/original/epub/OEBPS/document_1/document_1.html",
+  "excerpts": [
+    {
+      "citation": "Opened page",
+      "text": "(1) A report to the AUSTRAC CEO by a person under this Act, or a report to a customs officer or a police officer by a person under section 53 or 54, must be: (a) signed by the person; or (b) otherwise authenticated by the person in an approved way."
+    }
+  ],
+  "confluenceContentId": "5855806180",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

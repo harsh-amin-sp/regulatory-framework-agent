@@ -1,0 +1,17 @@
+{
+  "frameworkId": "nist-csf",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.nist.gov/cyberframework",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856591947",
+  "versionMessage": "verification-pending 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

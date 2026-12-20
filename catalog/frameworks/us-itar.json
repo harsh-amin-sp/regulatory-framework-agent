@@ -1,0 +1,47 @@
+{
+  "frameworkId": "us-itar",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-M",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-22.xml?chapter=I",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-22.xml?chapter=I",
+  "excerpts": [
+    {
+      "citation": "\u00a7 1101.11",
+      "text": "(c) Special and additional services provided at the request of the individual, such as certification or authentication, will be charged to the individual in accordance with other published regulations of the Section pursuant to statute (for example, 22 CFR part 1102\u2014Freedom of Information Act.) (d) Remittances shall be in the form of either a personal check or bank draft drawn on a bank in the United States, a postal money order, or cash."
+    },
+    {
+      "citation": "\u00a7 1101.6",
+      "text": "In the case of the parent of a minor, the proof of identity shall be a certified or authenticated copy of the minor's birth certificate."
+    },
+    {
+      "citation": "\u00a7 1101.6",
+      "text": "In the case of a legal guardian of an individual who has been declared incompetent due to physical or mental incapacity or age by a court of competent jurisdiction, the proof of identity shall be a certified or authenticated copy of the court's order."
+    },
+    {
+      "citation": "\u00a7 123.14",
+      "text": "In such cases, U.S. exporters must submit both an export license application (the completed Form DSP-5) and the original Import Certificate, which must be provided and authenticated by the government of the importing country."
+    },
+    {
+      "citation": "\u00a7 131.2",
+      "text": "The Authentication Officer shall request such additional information as may be necessary to establish that the requested authentication will serve the interests of justice and is not contrary to public policy."
+    },
+    {
+      "citation": "\u00a7 1503.3",
+      "text": "(b) The seal shall be kept in the custody of the General Counsel, or any other person he authorizes, and should be affixed by him, the Chairman of the Board of Directors, or the President of the African Development Foundation to authenticate records of the Foundation and for other official purposes."
+    }
+  ],
+  "confluenceContentId": "5856591967",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

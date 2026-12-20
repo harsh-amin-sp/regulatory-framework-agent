@@ -1,0 +1,47 @@
+{
+  "frameworkId": "us-cmmc",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-G/part-170",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-17/title-32.xml?part=170",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-17/title-32.xml?part=170",
+  "excerpts": [
+    {
+      "citation": "\u00a7 170.10",
+      "text": "(15) Neither disclose nor allow any CAICO training support service providers, as applicable, to disclose CMMC data or metrics related to authorization or certification activities to any entity other than the Accreditation Body and DoD, except as required by law."
+    },
+    {
+      "citation": "\u00a7 170.12",
+      "text": "(10) Not disclose any CMMC-related data or metrics that is PII, FCI, or CUI to anyone without prior coordination with and approval from DoD. (11) Notify the Accreditation Body or the CAICO if required by law or authorized by contractual commitments to release confidential information."
+    },
+    {
+      "citation": "\u00a7 170.14",
+      "text": "(xii) PS.L3-3.9.2e Ensure that organizational systems are protected if adverse information develops or is obtained about individuals with access to CUI. (xiii) RA.L3-3.11.1e Employ threat intelligence, at a minimum from open or commercial sources, and any DoD-provided sources, as part of a risk assessment to guide and inform the development of organizational systems, security architectures, selection of security solutions, monitoring, threat hunting, and response and recovery activities."
+    },
+    {
+      "citation": "\u00a7 170.17",
+      "text": "The OSC must obtain a Level 2 certification assessment from an authorized or accredited C3PAO following the procedures outlined in paragraph (c) of this section."
+    },
+    {
+      "citation": "\u00a7 170.17",
+      "text": "(c) Procedures \u2014(1) Level 2 certification assessment of the OSC. An authorized or accredited C3PAO must perform a Level 2 certification assessment in accordance with NIST SP 800-171A Jun2018 (incorporated by reference, see \u00a7 170.2) and the CMMC Level 2 scoping requirements set forth in \u00a7 170.19(a) and (c) for the information systems within the CMMC Assessment Scope."
+    },
+    {
+      "citation": "\u00a7 170.18",
+      "text": "If the CSP's product or service offering is not FedRAMP Authorized at the FedRAMP Moderate (or higher) baseline, the product or service offering must meet security requirements equivalent to those established by the FedRAMP Moderate (or higher) baseline in accordance with DoD Policy."
+    }
+  ],
+  "confluenceContentId": "5856035784",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

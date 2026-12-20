@@ -1,0 +1,38 @@
+{
+  "frameworkId": "eu-tfr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1113",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1113",
+  "excerpts": [
+    {
+      "citation": "Article 13",
+      "text": "Article 13 Assessment and reporting The intermediary payment service provider shall take into account missing information on the payer or the payee as a factor when assessing whether a transfer of funds, or any related transaction, is suspicious, and whether it is to be reported to the FIU in accordance with Directive (EU) 2015/849. CHAPTER III Obligations on crypto-asset service providers Section 1 Obligations on the crypto-asset service provider of the originator"
+    },
+    {
+      "citation": "Article 15",
+      "text": "Article 15 Batch file transfers of crypto-assets In the case of a batch file transfer of crypto-assets from a single originator, Article 14(1) shall not apply to the individual transfers bundled together therein, provided that the batch file contains the information referred to in Article 14(1), (2) and (3), that that information has been verified in accordance with Article 14(6) and (7), and that the individual transfers carry the distributed ledger address of the originator, where Article 14(2), point (b), applies, the crypto-asset account number of the originator, where Article 14(2), point (c), applies, or the unique transaction identifier, where Article 14(3) applies."
+    },
+    {
+      "citation": "Article 18",
+      "text": "Article 18 Assessment and reporting The crypto-asset service provider of the beneficiary shall take into account missing or incomplete information on the originator or the beneficiary as a factor when assessing whether a transfer of crypto-assets, or any related transaction, is suspicious and whether it is to be reported to the FIU in accordance with Directive (EU) 2015/849. Section 3 Obligations on intermediary crypto-asset service providers"
+    },
+    {
+      "citation": "Article 2",
+      "text": "This Regulation shall not apply to a transfer of funds where any of the following conditions is met: (a) it involves the payer withdrawing cash from the payer\u2019s own payment account; (b) it constitutes a transfer of funds to a public authority as payment for taxes, fines or other levies within a Member State; (c) both the payer and the payee are payment service providers acting on their own behalf; (d) it is carried out through cheque images exchanges, including truncated cheques."
+    },
+    {
+      "citation": "Article 22",
+      "text": "Article 22 Assessment and reporting The intermediary crypto-asset service provider shall take into account missing information on the originator or the beneficiary as a factor when assessing whether a transfer of crypto-assets, or any related transaction, is suspicious, and whether it is to be reported to the FIU in accordance with Directive (EU) 2015/849. CHAPTER IV Common measures applicable by payment service providers and crypto-asset service providers"
+    }
+  ],
+  "confluenceContentId": "5855904396",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}

@@ -1,0 +1,30 @@
+{
+  "frameworkId": "eu-nis2",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+  "excerpts": [
+    {
+      "citation": "Article 12",
+      "text": "All stakeholders shall be provided access to the information about the vulnerabilities contained in the European vulnerability database."
+    },
+    {
+      "citation": "Article 21",
+      "text": "Taking into account the state-of-the-art and, where applicable, relevant European and international standards, as well as the cost of implementation, the measures referred to in the first subparagraph shall ensure a level of security of network and information systems appropriate to the risks posed."
+    },
+    {
+      "citation": "Article 22",
+      "text": "Article 22 Union level coordinated security risk assessments of critical supply chains 1. The Cooperation Group, in cooperation with the Commission and ENISA, may carry out coordinated security risk assessments of specific critical ICT services, ICT systems or ICT products supply chains, taking into account technical and, where relevant, non-technical risk factors. 2. The Commission, after consulting the Cooperation Group and ENISA, and, where necessary, relevant stakeholders, shall identify the specific critical ICT services, ICT systems or ICT products that may be subject to the coordinated security risk assessment referred to in paragraph 1."
+    }
+  ],
+  "confluenceContentId": "5856493726",
+  "versionMessage": "official-text 2026-12-20",
+  "updatedAt": "2026-12-20"
+}
