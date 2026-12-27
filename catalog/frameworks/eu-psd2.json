@@ -1,0 +1,55 @@
+{
+  "frameworkId": "eu-psd2",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32015L2366.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/celex/32015L2366.ENG",
+  "excerpts": [
+    {
+      "citation": "Recital",
+      "text": "This Directive lays down rules on the execution of payment transactions where the funds are electronic money as defined in Directive 2009/110/EC."
+    },
+    {
+      "citation": "Article 2",
+      "text": "This Directive applies to payment services provided within the Union. 2."
+    },
+    {
+      "citation": "Article 1",
+      "text": "This Directive establishes the rules in accordance with which Member States shall distinguish between the following categories of payment service provider: (a) credit institutions as defined in point (1) of Article 4(1) of Regulation (EU) No 575/2013 of the European Parliament and of the Council ( 28 ) , including branches thereof within the meaning of point (17) Article 4(1) of that Regulation where such branches are located in the Union, whether the head offices of those branches are located within the Union or, in accordance with Article 47 of Directive 2013/36/EU and with national law, outside the Union; (b) electronic money institutions within the meaning of point (1) of Article 2 of Directive 2009/110/EC, including, in accordance with Article 8 of that Directive and with national law, branches thereof, where such branches are located within the Union and their head offices are located outside the Union, in as far as the payment services provided by those branches are linked to the issuance of electronic money; (c) post office giro institutions which are entitled under national law to provide payment services; (d) payment institutions; (e) the ECB and national central banks when not acting in their capacity as monetary authority or other public authorities; (f) Member States or their regional or local authorities when not acting in their capacity as public authorities. 2."
+    },
+    {
+      "citation": "Article 19",
+      "text": "Where a payment institution intends to provide payment services through an agent it shall communicate the following information to the competent authorities in its home Member State: (a) the name and address of the agent; (b) a description of the internal control mechanisms that will be used by the agent in order to comply with the obligations in relation to money laundering and terrorist financing under Directive (EU) 2015/849, to be updated without delay in the event of material changes to the particulars communicated at the initial notification; (c) the identity of directors and persons responsible for the management of the agent to be used in the provision of payment services and, for agents other than payment service providers, evidence that they are fit and proper persons; (d) the payment services of the payment institution for which the agent is mandated; and (e) where applicable, the unique identification code or number of the agent. 2."
+    },
+    {
+      "citation": "Article 66",
+      "text": "The payment initiation service provider shall: (a) not hold at any time the payer’s funds in connection with the provision of the payment initiation service; (b) ensure that the personalised security credentials of the payment service user are not, with the exception of the user and the issuer of the personalised security credentials, accessible to other parties and that they are transmitted by the payment initiation service provider through safe and efficient channels; (c) ensure that any other information about the payment service user, obtained when providing payment initiation services, is only provided to the payee and only with the payment service user’s explicit consent; (d) every time a payment is initiated, identify itself towards the account servicing payment service provider of the payer and communicate with the account servicing payment service provider, the payer and the payee in a secure way, in accordance with point (d) of Article 98(1); (e) not store sensitive payment data of the payment service user; (f) not request from the payment service user any data other than those necessary to provide the payment initiation service; (g) not use, access or store any data for purposes other than for the provision of the payment initiation service as explicitly requested by the payer; (h) not modify the amount, the payee or any other feature of the transaction. 4."
+    },
+    {
+      "citation": "Article 67",
+      "text": "The account information service provider shall: (a) provide services only where based on the payment service user’s explicit consent; (b) ensure that the personalised security credentials of the payment service user are not, with the exception of the user and the issuer of the personalised security credentials, accessible to other parties and that when they are transmitted by the account information service provider, this is done through safe and efficient channels; (c) for each communication session, identify itself towards the account servicing payment service provider(s) of the payment service user and securely communicate with the account servicing payment service provider(s) and the payment service user, in accordance with point (d) of Article 98(1); (d) access only the information from designated payment accounts and associated payment transactions; (e) not request sensitive payment data linked to the payment accounts; (f) not use, access or store any data for purposes other than for performing the account information service explicitly requested by the payment service user, in accordance with data protection rules. 3."
+    },
+    {
+      "citation": "Article 69",
+      "text": "For the purposes of point (a) of paragraph 1, the payment service user shall, in particular, as soon as in receipt of a payment instrument, take all reasonable steps to keep its personalised security credentials safe."
+    },
+    {
+      "citation": "Article 70",
+      "text": "The payment service provider issuing a payment instrument shall: (a) make sure that the personalised security credentials are not accessible to parties other than the payment service user that is entitled to use the payment instrument, without prejudice to the obligations on the payment service user set out in Article 69; (b) refrain from sending an unsolicited payment instrument, except where a payment instrument already given to the payment service user is to be replaced; (c) ensure that appropriate means are available at all times to enable the payment service user to make a notification pursuant to point (b) of Article 69(1) or to request unblocking of the payment instrument pursuant to Article 68(4); on request, the payment service provider shall provide the payment service user with the means to prove, for 18 months after notification, that the payment service user made such a notification; (d) provide the payment service user with an option to make a notification pursuant to point (b) of Article 69(1) free of charge and to charge, if at all, only replacement costs directly attributed to the payment instrument; (e) prevent all use of the payment instrument once notification pursuant to point (b) of Article 69(1) has been made. 2."
+    }
+  ],
+  "confluenceContentId": "5855904386",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

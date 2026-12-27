@@ -1,0 +1,31 @@
+{
+  "frameworkId": "eu-tfr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1113",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32023R1113.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/celex/32023R1113.ENG",
+  "excerpts": [
+    {
+      "citation": "Article 6",
+      "text": "In the case of a batch file transfer from a single payer where the payment service providers of the payees are established outside the Union, Article 4(1) shall not apply to the individual transfers bundled together therein, provided that the batch file contains the information referred to in Article 4(1), (2) and (3), that that information has been verified in accordance with Article 4(4) and (5), and that the individual transfers carry the payment account number of the payer or, where Article 4(3) applies, the unique transaction identifier. 2."
+    },
+    {
+      "citation": "Recital",
+      "text": "The authorities responsible for combating money laundering or terrorist financing in third countries should be granted access to complete information on the payer and the payee or on the originator and the beneficiary, as applicable, only for the purposes of preventing, detecting and investigating money laundering and terrorist financing."
+    }
+  ],
+  "confluenceContentId": "5855904396",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

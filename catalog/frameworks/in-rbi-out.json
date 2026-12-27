@@ -1,0 +1,26 @@
+{
+  "frameworkId": "in-rbi-out",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+      "tier": "regulator-guidance",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+  "excerpts": [
+    {
+      "citation": "Master Directions",
+      "text": "Access to data at RE’s location / data centre by service providers shall be on need-to-know basis, with appropriate controls to prevent security breaches and/or data misuse."
+    },
+    {
+      "citation": "Master Directions",
+      "text": "Access to customer information by staff of the service provider shall be on need-to-know basis."
+    }
+  ],
+  "confluenceContentId": "5855511200",
+  "versionMessage": "regulator-guidance 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

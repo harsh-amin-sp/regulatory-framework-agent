@@ -1,0 +1,17 @@
+{
+  "frameworkId": "sa-nca",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://nca.gov.sa/en/ecc/",
+      "tier": "regulator-guidance",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://nca.gov.sa/en/ecc/",
+  "excerpts": [],
+  "confluenceContentId": "5855838955",
+  "versionMessage": "regulator-guidance 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

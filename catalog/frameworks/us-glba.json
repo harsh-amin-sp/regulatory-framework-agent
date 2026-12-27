@@ -1,0 +1,34 @@
+{
+  "frameworkId": "us-glba",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314",
+  "excerpts": [
+    {
+      "citation": "§ 314.1",
+      "text": "This part applies to the handling of customer information by all financial institutions over which the Federal Trade Commission (“FTC” or “Commission”) has jurisdiction."
+    },
+    {
+      "citation": "§ 314.4",
+      "text": "( 2 ) You shall periodically perform additional risk assessments that reexamine the reasonably foreseeable internal and external risks to the security, confidentiality, and integrity of customer information that could result in the unauthorized disclosure, misuse, alteration, destruction, or other compromise of such information, and reassess the sufficiency of any safeguards in place to control these risks. ( c ) Design and implement safeguards to control the risks you identify through risk assessment, including by: ( 1 ) Implementing and periodically reviewing access controls, including technical and, as appropriate, physical controls to: ( i ) Authenticate and permit access only to authorized users to protect against the unauthorized acquisition of customer information; and ( ii ) Limit authorized users' access only to customer information that they need to perform their duties and functions, or, in the case of customers, to access their own information ( 2 ) Identify and manage the data, personnel, devices, systems, and facilities that enable you to achieve business purposes in accordance with their relative importance to business objectives and your risk strategy ( 3 ) Protect by encryption all customer information held or transmitted by you both in transit over external networks and at rest."
+    },
+    {
+      "citation": "§ 314.3",
+      "text": "( 2 ) Protect against any anticipated threats or hazards to the security or integrity of such information; and ( 3 ) Protect against unauthorized access to or use of such information that could result in substantial harm or inconvenience to any customer."
+    },
+    {
+      "citation": "§ 314.4",
+      "text": "( 4 ) Adopt secure development practices for in-house developed applications utilized by you for transmitting, accessing, or storing customer information and procedures for evaluating, assessing, or testing the security of externally developed applications you utilize to transmit, access, or store customer information ( 5 ) Implement multi-factor authentication for any individual accessing any information system, unless your Qualified Individual has approved in writing the use of reasonably equivalent or more secure access controls ( i ) Develop, implement, and maintain procedures for the secure disposal of customer information in any format no later than two years after the last date the information is used in connection with the provision of a product or service to the customer to which it relates, unless such information is necessary for business operations or for other legitimate business purposes, is otherwise required to be retained by law or regulation, or where targeted disposal is not reasonably feasible due to the manner in which the information is maintained; and ( ii ) Periodically review your data retention policy to minimize the unnecessary retention of data ( 8 ) Implement policies, procedures, and controls designed to monitor and log the activity of authorized users and detect unauthorized access or use of, or tampering with, customer information by such users."
+    }
+  ],
+  "confluenceContentId": "5855675021",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

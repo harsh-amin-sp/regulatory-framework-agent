@@ -1,0 +1,22 @@
+{
+  "frameworkId": "tw-pdpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=I0050021",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=I0050021",
+  "excerpts": [
+    {
+      "citation": "Article Content",
+      "text": "Any person who, with intent to obtain unlawful benefit for themselves or a third party or to cause harm to another’s interests, violates Paragraph 1 of Article 6, Article 15, Article 16, Article 19, Paragraph 1 of Article 20, or an order or decision restricting cross-border transfer under Article 21, thereby causing harm to another, shall be sentenced to imprisonment for up to five (5) years and may also be fined up to NT$1,000,000."
+    }
+  ],
+  "confluenceContentId": "5855740516",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

@@ -1,0 +1,52 @@
+{
+  "frameworkId": "eu-amld6",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/1640/oj/eng",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32024L1640.ENG",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/oj/L_202401640.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/oj/L_202401640.ENG",
+  "excerpts": [
+    {
+      "citation": "Article 7",
+      "text": "The Commission shall conduct an assessment of the risks of money laundering and terrorist financing and of non-implementation and evasion of targeted financial sanctions affecting the internal market and relating to cross-border activities. 2."
+    },
+    {
+      "citation": "Article 10",
+      "text": "The indication referred to in the second subparagraph of this paragraph shall be visible to any person or entity granted access to the information contained in the central registers pursuant to Articles 11 and 12, and shall remain in place until the targeted financial sanctions are lifted. 10."
+    },
+    {
+      "citation": "Article 10",
+      "text": "A specific mention of the fact that there are discrepancies reported shall be included in the central registers until the discrepancy is resolved and be visible to any person or entity granted access under Articles 11 and 12 of this Directive."
+    },
+    {
+      "citation": "Article 11",
+      "text": "By 10 October 2026, Member States shall notify to the Commission the list of competent authorities and self-regulatory bodies and the categories of obliged entities that were granted access to the central registers and the type of information available to obliged entities."
+    },
+    {
+      "citation": "Article 12",
+      "text": "Member States shall ensure that any natural or legal person that can demonstrate a legitimate interest in the prevention and combating of money laundering, its predicate offences and terrorist financing has access to the following information on beneficial owners of legal entities and legal arrangements held in the interconnected central registers referred to in Article 10, without alerting the legal entity or legal arrangement concerned: (a) the name of the beneficial owner; (b) the month and year of birth of the beneficial owner; (c) the country of residence and nationality or nationalities of the beneficial owner; (d) for beneficial owners of legal entities, the nature and extent of the beneficial interest held; (e) for beneficial owners of express trusts or similar legal arrangements, the nature of the beneficial interest."
+    },
+    {
+      "citation": "Article 12",
+      "text": "In addition to the information referred to in the first subparagraph of this paragraph, Member States shall ensure that any natural or legal persons referred to in paragraph 2, points (a), (b) and (e), also has access to historical information on the beneficial ownership of the legal entity or the legal arrangement, including of legal entities or legal arrangements that have been dissolved or ceased to exist in the preceding 5 years, as well as a description of the control or ownership structure."
+    }
+  ],
+  "confluenceContentId": "5855871735",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

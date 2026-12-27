@@ -1,0 +1,60 @@
+{
+  "frameworkId": "eu-nccs",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1366",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32024R1366.ENG",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/oj/L_202401366.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/oj/L_202401366.ENG",
+  "excerpts": [
+    {
+      "citation": "Article 1",
+      "text": "Article 1 Subject matter This Regulation establishes a network code which lays down sector-specific rules for cybersecurity aspects of cross-border electricity flows, including rules on common minimum requirements, planning, monitoring, reporting and crisis management."
+    },
+    {
+      "citation": "Article 2",
+      "text": "This Regulation applies to cybersecurity aspects of cross-border electricity flows in the activities of the following entities, if they are identified as high-impact or critical-impact entities in accordance with Article 24: (a) electricity undertakings as defined in Article 2(57) of Directive (EU) 2019/944; (b) nominated electricity market operators (‘NEMOs’) as defined in Article 2(8) of Regulation (EU) 2019/943; (c) organised market places or ‘organised markets’ as defined in Article 2(4) of Commission Implementing Regulation (EU) No 1348/2014 ( 14 ) that arrange transactions on products relevant to cross-border electricity flows; (d) critical ICT service providers as referred to in Article 3, point (9) of this Regulation; (e) the ENTSO for Electricity established pursuant to Article 28 of Regulation (EU) 2019/943; (f) the EU DSO entity established pursuant to Article 52 of Regulation (EU) 2019/943; (g) balancing responsible parties as defined in Article 2, point (14) of Regulation (EU) 2019/943; (h) operators of recharging points as defined in Annex I to Directive (EU) 2022/2555; (i) regional coordination centres (‘RCCs’) as established pursuant to Article 35 of Regulation (EU) 2019/943; (j) managed security service providers (‘MSSP’) as defined in Article 6(40) of Directive (EU) 2022/2555; (k) any other entity or third party to whom responsibilities have been delegated or assigned pursuant to this Regulation. 2."
+    },
+    {
+      "citation": "Article 1",
+      "text": "Article 1 Subject matter This Regulation establishes a network code which lays down sector-specific rules for cybersecurity aspects of cross-border electricity flows, including rules on common minimum requirements, planning, monitoring, reporting and crisis management."
+    },
+    {
+      "citation": "Article 37",
+      "text": "If a CSIRT becomes aware of an unpatched actively exploited vulnerability, it shall: (a) share it with ENISA via an appropriate secure information exchange channel without delay, unless otherwise specified in other Union law; (b) support the concerned entity to receive from the manufacturer or provider an effective, coordinated and rapid management of the unpatched actively exploited vulnerability or of effective and efficient mitigation measures; (c) share available information with the vendor and request the manufacturer or provider, where possible, to identify a list of CSIRTs in Member States concerned by the unpatched actively exploited vulnerability and that shall be informed; (d) share available information with the CSIRTs identified under the previous point, based on need-to-know principle; (e) share, where they exist, mitigation strategies and measures to the reported unpatched actively exploited vulnerability. 3."
+    },
+    {
+      "citation": "Article 39",
+      "text": "Critical-impact and high-impact entities shall: (a) ensure that their own single point of contact at entity level has access on a need-to-know basis to the information they received from the national single point of contact through their competent authority; (b) unless already done pursuant to Article 3(4) of Directive (EU) 2022/2555, notify the competent authority of the Member State in which they are established and the national single point of contact with a list of their cybersecurity single points of contact at entity level: (i) from which that competent authority and national single point of contact may expect to receive information about reportable cyber-attacks; (ii) to which competent authorities and national single points of contact may have to provide information; (c) establish cyber-attack management procedures for cyber-attacks, including roles and responsibilities, tasks and reactions based on the observable evolution of the cyber-attack within the critical-impact and high-impact perimeters; (d) test the overall cyber-attack management procedures at least every year by testing at least one scenario affecting directly or indirectly cross-border electricity flows."
+    },
+    {
+      "citation": "Article 42",
+      "text": "The ECEAC shall enable ENISA when carrying out the tasks listed in Article 7(7) of Regulation (EU) 2019/881 to: (a) collect voluntary shared information from: (i) CSIRTs, competent authorities; (ii) the entities listed in Article 2 of this Regulation; (iii) any other entity that wants to share relevant information on a voluntary basis; (b) assess and classify collected information; (c) assess the information ENISA has access to for identifying cyber risk conditions and relevant indicators for aspects of cross-border electricity flows; (d) identify conditions and indicators that frequently correlate with cyber-attacks within the electricity sector; (e) define whether further analysis and preventive actions shall be taken through assessment and identification of risk factors; (f) inform the competent authorities on the identified risks and recommended preventive actions specific to the entities concerned; (g) inform all relevant entities listed in Article 2 on the results of the information assessed in accordance with points (b), (c) and (d) of this paragraph; (h) periodically include the relevant information in the situational awareness report, issued in accordance with Article 7(6) of Regulation (EU) 2019/881; (i) derive, where possible, applicable data that indicates that a potential security breach or cyber-attack (‘indicators of compromise’) from the collected information. 3."
+    },
+    {
+      "citation": "Article 46",
+      "text": "The entities listed in Article 2(1) shall ensure that information provided, received, exchanged or transmitted under this Regulation is accessible only on a need-to-know basis and in accordance with relevant Union and national rules on security of information. 2."
+    },
+    {
+      "citation": "Article 46",
+      "text": "The entities listed in Article 2(1) shall ensure that any individual who is granted access to information provided, received, exchanged or transmitted under this Regulation is briefed on the security rules applicable at entity level and on the measures and procedures relevant to the protection of information."
+    }
+  ],
+  "confluenceContentId": "5856362945",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

@@ -1,0 +1,43 @@
+{
+  "frameworkId": "eu-mdr",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0745",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32017R0745.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/celex/32017R0745.ENG",
+  "excerpts": [
+    {
+      "citation": "Article 1",
+      "text": "This Regulation lays down rules concerning the placing on the market, making available on the market or putting into service of medical devices for human use and accessories for such devices in the Union."
+    },
+    {
+      "citation": "Article 10",
+      "text": "A manufacturer with a registered place of business outside the Union shall, in order to allow its authorised representative to fulfil the tasks mentioned in Article 11(3), ensure that the authorised representative has the necessary documentation permanently available. 9."
+    },
+    {
+      "citation": "Article 33",
+      "text": "The Commission, after consulting the MDCG, shall set up, maintain and manage the European database on medical devices (‘Eudamed’) for the following purposes: (a) to enable the public to be adequately informed about devices placed on the market, the corresponding certificates issued by notified bodies and about the relevant economic operators; (b) to enable unique identification of devices within the internal market and to facilitate their traceability; (c) to enable the public to be adequately informed about clinical investigations and to enable sponsors of clinical investigations to comply with obligations under Articles 62 to 80, Article 82, and any acts adopted pursuant to Article 81; (d) to enable manufacturers to comply with the information obligations laid down in Articles 87 to 90 or in any acts adopted pursuant to Article 91; (e) to enable the competent authorities of the Member States and the Commission to carry out their tasks relating to this Regulation on a well-informed basis and to enhance the cooperation between them. 2."
+    },
+    {
+      "citation": "Article 123",
+      "text": "Manufacturers shall set out minimum requirements concerning hardware, IT networks characteristics and IT security measures, including protection against unauthorised access, necessary to run the software as intended. 18."
+    },
+    {
+      "citation": "Article 123",
+      "text": "Devices shall be designed and manufactured in such a way as to protect, as far as possible, against unauthorised access that could hamper the device from functioning as intended. 19."
+    }
+  ],
+  "confluenceContentId": "5855806220",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

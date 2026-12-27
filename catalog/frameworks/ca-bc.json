@@ -1,0 +1,26 @@
+{
+  "frameworkId": "ca-bc",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+  "excerpts": [
+    {
+      "citation": "Purpose",
+      "text": "The purpose of this Act is to govern the collection, use and disclosure of"
+    },
+    {
+      "citation": "Protection of personal information",
+      "text": "control by making reasonable security arrangements to prevent unauthorized access,"
+    }
+  ],
+  "confluenceContentId": "5856002664",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

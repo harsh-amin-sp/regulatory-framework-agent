@@ -1,0 +1,17 @@
+{
+  "frameworkId": "us-ferpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99",
+      "tier": "official-text",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5855511249",
+  "versionMessage": "verification-pending 2026-12-27",
+  "updatedAt": "2026-12-27"
+}
