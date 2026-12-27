@@ -1,0 +1,51 @@
+{
+  "frameworkId": "eu-mifid2",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0065",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32014L0065.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/celex/32014L0065.ENG",
+  "excerpts": [
+    {
+      "citation": "Article 13a",
+      "text": "Article 13a Scope Subject to the exception in the second subparagraph of Article 2(3), this Chapter lays down additional requirements on insurance mediation activities and to direct sales carried out by insurance undertakings when they are carried out in relation to the sale of insurance-based investment products."
+    },
+    {
+      "citation": "Article 75",
+      "text": "Member States shall ensure that those bodies actively cooperate with their counterparts in other Member States in the resolution of cross-border disputes. 3."
+    },
+    {
+      "citation": "Article 9",
+      "text": "Member States shall ensure that the management body of an investment firm defines, oversees and is accountable for the implementation of the governance arrangements that ensure effective and prudent management of the investment firm including the segregation of duties in the investment firm and the prevention of conflicts of interest, and in a manner that promotes the integrity of the market and the interest of clients."
+    },
+    {
+      "citation": "Article 16",
+      "text": "Without prejudice to the ability of competent authorities to require access to communications in accordance with this Directive and Regulation (EU) No 600/2014, an investment firm shall have sound security mechanisms in place to guarantee the security and authentication of the means of transfer of information, minimise the risk of data corruption and unauthorised access and to prevent information leakage maintaining the confidentiality of the data at all times. 6."
+    },
+    {
+      "citation": "Article 45",
+      "text": "Member States shall ensure that the management body of a market operator defines and oversees the implementation of the governance arrangements that ensure effective and prudent management of an organisation, including the segregation of duties in the organisation and the prevention of conflicts of interest, and in a manner that promotes the integrity of the market."
+    },
+    {
+      "citation": "Article 63",
+      "text": "Member States shall ensure that the management body of a data reporting services provider defines and oversees the implementation of the governance arrangements that ensure effective and prudent management of an organisation including the segregation of duties in the organisation and the prevention of conflicts of interest, and in a manner that promotes the integrity of the market and the interest of its clients. 5."
+    },
+    {
+      "citation": "Article 64",
+      "text": "The home Member State shall require the APA to have sound security mechanisms in place designed to guarantee the security of the means of transfer of information, minimise the risk of data corruption and unauthorised access and to prevent information leakage before publication."
+    }
+  ],
+  "confluenceContentId": "5856035851",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

@@ -1,0 +1,17 @@
+{
+  "frameworkId": "sa-sama",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.sama.gov.sa/en-US/RulesInstructions/Pages/CyberSecurity.aspx",
+      "tier": "regulator-guidance",
+      "opened": true
+    }
+  ],
+  "openedTier": "regulator-guidance",
+  "openedUrl": "https://www.sama.gov.sa/en-US/RulesInstructions/Pages/CyberSecurity.aspx",
+  "excerpts": [],
+  "confluenceContentId": "5856002721",
+  "versionMessage": "regulator-guidance 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

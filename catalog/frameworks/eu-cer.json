@@ -1,0 +1,31 @@
+{
+  "frameworkId": "eu-cer",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2557",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32022L2557.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/celex/32022L2557.ENG",
+  "excerpts": [
+    {
+      "citation": "Article 5",
+      "text": "Member State risk assessments shall account for the relevant natural and man-made risks, including those of a cross-sectoral or cross-border nature, accidents, natural disasters, public health emergencies and hybrid threats or other antagonistic threats, including terrorist offences as provided for in Directive (EU) 2017/541 of the European Parliament and of the Council ( 32 ) . 2."
+    },
+    {
+      "citation": "Recital",
+      "text": "Ensuring the protection and resilience of critical entities is of the utmost importance for the railway sector and, when implementing resilience measures under this Directive, critical entities are encouraged to refer to non-binding guidelines and good practices documents developed under sectorial workstreams, such as the EU Rail Passenger Security Platform set up by Commission Decision 2018/C 232/03 ( 18 ) . (32) The risk of employees of critical entities or their contractors misusing, for instance, their access rights within the critical entity’s organisation to harm and cause damage is of increasing concern."
+    }
+  ],
+  "confluenceContentId": "5855806200",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

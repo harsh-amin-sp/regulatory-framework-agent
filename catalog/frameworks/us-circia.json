@@ -1,0 +1,22 @@
+{
+  "frameworkId": "us-circia",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2471",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ103/html/PLAW-117publ103.htm",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.govinfo.gov/content/pkg/PLAW-117publ103/html/PLAW-117publ103.htm",
+  "excerpts": [],
+  "confluenceContentId": "5856591927",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

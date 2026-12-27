@@ -1,0 +1,31 @@
+{
+  "frameworkId": "au-privacy",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legislation.gov.au/C2004A03712/latest/text",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2004A03712/2026-12-10/2026-12-10/text/original/epub/OEBPS/document_1/document_1.html",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legislation.gov.au/C2004A03712/2026-12-10/2026-12-10/text/original/epub/OEBPS/document_1/document_1.html",
+  "excerpts": [
+    {
+      "citation": "Provision",
+      "text": "An Act to make provision to protect the privacy of individuals, and for related purposes"
+    },
+    {
+      "citation": "Provision",
+      "text": "has been, or is required to be, notified under section 75 of the My Health Records Act 2012 , this Part does not apply in relation to the access, disclosure or loss. (i) an APP entity holds personal information relating to one or more individuals; and (ii) the APP entity is required under section 15 not to do an act, or engage in a practice, that breaches Australian Privacy Principle 11.1 in relation to the personal information; or (i) a credit reporting body holds credit reporting information relating to one or more individuals; and (ii) the credit reporting body is required to comply with section 20Q in relation to the credit reporting information; or (i) a credit provider holds credit eligibility information relating to one or more individuals; and (ii) the credit provider is required to comply with subsection 21S(1) in relation to the credit eligibility information; or (i) a file number recipient holds tax file number information relating to one or more individuals; and (ii) the file number recipient is required under section 18 not to do an act, or engage in a practice, that breaches a section 17 rule that relates to the tax file number information. (i) there is unauthorised access to, or unauthorised disclosure of, the information (ii) a reasonable person would conclude that the access or disclosure would be likely to result in serious harm to any of the individuals to whom the information relates; or"
+    }
+  ],
+  "confluenceContentId": "5855904376",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

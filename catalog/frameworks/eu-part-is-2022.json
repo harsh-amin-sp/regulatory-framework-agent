@@ -1,0 +1,31 @@
+{
+  "frameworkId": "eu-part-is-2022",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1645",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32022R1645.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/celex/32022R1645.ENG",
+  "excerpts": [
+    {
+      "citation": "Article 2",
+      "text": "This Regulation applies to the following organisations: (a) production organisations and design organisations subject to Subparts G and J of Section A of Annex I (Part 21) to Regulation (EU) No 748/2012, except design and production organisations that are solely involved in the design and/or production of ELA2 aircraft as defined in Article 1(2), point (j) of Regulation (EU) No 748/2012; (b) aerodrome operators and apron management service providers subject to Annex III ‘Part Organisation Requirements (Part-ADR.OR)’ to Regulation (EU) No 139/2014. 2."
+    },
+    {
+      "citation": "Article 8",
+      "text": "The organisation shall ensure that the records are stored using means to ensure integrity, authenticity and authorised access."
+    }
+  ],
+  "confluenceContentId": "5855675041",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

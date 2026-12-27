@@ -1,0 +1,17 @@
+{
+  "frameworkId": "ar-pdpa",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790",
+  "excerpts": [],
+  "confluenceContentId": "5855674962",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

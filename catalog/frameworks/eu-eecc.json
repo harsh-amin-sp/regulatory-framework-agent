@@ -1,0 +1,39 @@
+{
+  "frameworkId": "eu-eecc",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018L1972",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32018L1972.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/celex/32018L1972.ENG",
+  "excerpts": [
+    {
+      "citation": "Article 1",
+      "text": "It lays down tasks of national regulatory authorities and, where applicable, of other competent authorities, and establishes a set of procedures to ensure the harmonised application of the regulatory framework throughout the Union. 2."
+    },
+    {
+      "citation": "Article 28",
+      "text": "Member States and their competent authorities shall ensure that the use of radio spectrum is organised on their territory in a way that no other Member State is prevented from allowing on its territory the use of harmonised radio spectrum in accordance with Union law, especially due to cross-border harmful interference between Member States."
+    },
+    {
+      "citation": "Article 97",
+      "text": "Member States shall ensure that, where economically feasible, except where a called end-user has chosen for commercial reasons to limit access by calling parties located in specific geographical areas, national regulatory or other competent authorities take all necessary steps to ensure that end-users are able to: (a) access and use services using non-geographic numbers within the Union; and (b) access all numbers provided in the Union, regardless of the technology and devices used by the operator, including those in the national numbering plans of Member States and Universal International Freephone Numbers (UIFN). 2."
+    },
+    {
+      "citation": "Article 73",
+      "text": "National regulatory authorities may require undertakings inter alia: (a) to give third parties access to, and use of, specific physical network elements and associated facilities, as appropriate, including unbundled access to the local loop and sub-loop; (b) to give third parties access to specific active or virtual network elements and services; (c) to negotiate in good faith with undertakings requesting access; (d) not to withdraw access to facilities already granted; (e) to provide specific services on a wholesale basis for resale by third parties; (f) to grant open access to technical interfaces, protocols or other key technologies that are indispensable for the interoperability of services or virtual network services; (g) to provide co-location or other forms of associated facilities sharing; (h) to provide specific services needed to ensure interoperability of end-to-end services to users, or roaming on mobile networks; (i) to provide access to operational support systems or similar software systems necessary to ensure fair competition in the provision of services; (j) to interconnect networks or network facilities; (k) to provide access to associated services such as identity, location and presence service."
+    }
+  ],
+  "confluenceContentId": "5856166560",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

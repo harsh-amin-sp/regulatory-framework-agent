@@ -1,0 +1,32 @@
+{
+  "frameworkId": "eu-eprivacy",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32002L0058.ENG",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/oj/L_200200058.ENG",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32002L0058",
+      "tier": "official-summary",
+      "opened": false
+    }
+  ],
+  "openedTier": "",
+  "openedUrl": "",
+  "excerpts": [],
+  "confluenceContentId": "5856395578",
+  "versionMessage": "verification-pending 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

@@ -1,0 +1,26 @@
+{
+  "frameworkId": "ca-quebec",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1",
+  "excerpts": [
+    {
+      "citation": "p-39.1 - Act respecting the protection of personal information in the private se",
+      "text": "The object of this Act is to establish, for the exercise of the rights conferred by articles 35 to 40 of the Civil Code concerning the protection of personal information, particular rules with respect to personal information relating to other persons which a person collects, holds, uses or communicates to third persons in the course of carrying on an enterprise within the meaning of article 1525 of the Civil Code."
+    },
+    {
+      "citation": "p-39.1 - Act respecting the protection of personal information in the private se",
+      "text": "A person who communicates personal information in accordance with section 21 must first enter into an agreement with the person or body to whom or which the information is to be sent that stipulates, among other things, that the information ( 1 ) may be made accessible only to persons who need to know it to exercise their functions and who have signed a confidentiality agreement ( 2 ) may not be used for purposes other than those specified in the detailed presentation of the research activities ( 3 ) may not be matched with any other information file that has not been provided for in the detailed presentation of the research activities; and ( 4 ) may not be communicated, published or otherwise distributed in a form allowing the persons concerned to be identified. ( 1 ) specify the information that must be provided to the persons concerned if personal information concerning them is used to contact them to participate in the study or research ( 2 ) provide for measures for ensuring the protection of the personal information ( 4 ) set out the obligation to notify the person who communicates the personal information of its destruction; and ( 5 ) provide that the person who communicates the personal information and the Commission must be informed without delay ( b ) of any failure to comply with the protection measures provided for in the agreement; and ( c ) of any event that could breach the confidentiality of the information."
+    }
+  ],
+  "confluenceContentId": "5855838913",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}

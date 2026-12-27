@@ -1,0 +1,60 @@
+{
+  "frameworkId": "eu-eidas",
+  "status": "finished",
+  "urlsTried": [
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1183",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/celex/32024R1183.ENG",
+      "tier": "official-text",
+      "opened": false
+    },
+    {
+      "url": "https://publications.europa.eu/resource/oj/L_202401183.ENG",
+      "tier": "official-text",
+      "opened": true
+    }
+  ],
+  "openedTier": "official-text",
+  "openedUrl": "https://publications.europa.eu/resource/oj/L_202401183.ENG",
+  "excerpts": [
+    {
+      "citation": "Recital",
+      "text": "this Regulation lays down a trust framework including minimal security and liability obligations for the providers of qualified certificates for website authentication and requirements for the issuance of those certificates."
+    },
+    {
+      "citation": "Recital",
+      "text": "This Regulation applies to electronic identification schemes notified by a Member State, to European Digital Identity Wallets provided by a Member State and to trust service providers established in the Union.’; (b) paragraph 3 is replaced by the following: ‘3."
+    },
+    {
+      "citation": "Article 5a",
+      "text": "For the purpose of ensuring that all natural and legal persons in the Union have secure, trusted and seamless cross-border access to public and private services, while having full control over their data, each Member State shall provide at least one European Digital Identity Wallet within 24 months of the date of entry into force of the implementing acts referred to in paragraph 23 of this Article and in Article 5c(6). 2."
+    },
+    {
+      "citation": "Article 5a",
+      "text": "It shall remain possible to access public and private services by other existing identification and authentication means. 16."
+    },
+    {
+      "citation": "Article 5b",
+      "text": "Member States shall provide a common mechanism for allowing the identification and authentication of relying parties, as referred to in Article 5a(5), point (c). 8."
+    },
+    {
+      "citation": "Article 5d",
+      "text": "Without prejudice to Article 5a(18), the information provided by Member States referred to in paragraph 1 of this Article shall include at least: (a) the certificate and certification assessment report of the certified European Digital Identity Wallet; (b) a description of the electronic identification scheme under which the European Digital Identity Wallet is provided; (c) the applicable supervisory regime and information on the liability regime with respect to the party providing the European Digital Identity Wallet; (d) the authority or authorities responsible for the electronic identification scheme; (e) arrangements for suspension or revocation of the electronic identification scheme or authentication or of the compromised parts concerned. 3."
+    },
+    {
+      "citation": "Article 5f",
+      "text": "Where Member States require electronic identification and authentication to access an online service provided by a public sector body, they shall also accept European Digital Identity Wallets that are provided in accordance with this Regulation. 2."
+    },
+    {
+      "citation": "Article 5f",
+      "text": "Where private relying parties that provide services, with the exception of microenterprises and small enterprises as defined in Article 2 of the Annex to Commission Recommendation 2003/361/EC ( *4 ) , are required by Union or national law to use strong user authentication for online identification or where strong user authentication for online identification is required by contractual obligation, including in the areas of transport, energy, banking, financial services, social security, health, drinking water, postal services, digital infrastructure, education or telecommunications, those private relying parties shall, no later than 36 months from the date of entry into force of the implementing acts referred to in Article 5a(23) and Article 5c(6) and only upon the voluntary request of the user, also accept European Digital Identity Wallets that are provided in accordance with this Regulation. 3."
+    }
+  ],
+  "confluenceContentId": "5856002684",
+  "versionMessage": "official-text 2026-12-27",
+  "updatedAt": "2026-12-27"
+}
